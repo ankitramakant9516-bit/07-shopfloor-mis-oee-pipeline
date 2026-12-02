@@ -1,0 +1,4322 @@
+shift_date,shift_id,machine_id,defect_code,scrap_units,rework_units
+2025-10-01,Shift-A,IMM-01,Flash/Burr,14,8
+2025-10-01,Shift-B,IMM-01,Tool Chatter,12,7
+2025-10-01,Shift-C,IMM-01,Surface Sink,28,18
+2025-10-01,Shift-A,IMM-02,Flash/Burr,18,10
+2025-10-01,Shift-B,IMM-02,Flash/Burr,17,9
+2025-10-01,Shift-C,IMM-02,Flash/Burr,16,8
+2025-10-01,Shift-A,IMM-03,Dimensional OOT,13,5
+2025-10-01,Shift-B,IMM-03,Surface Sink,15,8
+2025-10-01,Shift-C,IMM-03,Short Shot,18,7
+2025-10-01,Shift-A,IMM-04,Tool Chatter,7,3
+2025-10-01,Shift-B,IMM-04,Flash/Burr,10,5
+2025-10-01,Shift-C,IMM-04,Surface Sink,13,4
+2025-10-01,Shift-A,CNC-01,Dimensional OOT,3,2
+2025-10-01,Shift-B,CNC-01,Tool Chatter,4,1
+2025-10-01,Shift-C,CNC-01,Short Shot,8,4
+2025-10-01,Shift-A,CNC-02,Flash/Burr,5,2
+2025-10-01,Shift-B,CNC-02,Dimensional OOT,4,2
+2025-10-01,Shift-C,CNC-02,Short Shot,6,3
+2025-10-01,Shift-A,CNC-03,Tool Chatter,14,4
+2025-10-01,Shift-B,CNC-03,Surface Sink,10,3
+2025-10-01,Shift-C,CNC-03,Surface Sink,9,4
+2025-10-01,Shift-A,CNC-04,Dimensional OOT,5,3
+2025-10-01,Shift-B,CNC-04,Tool Chatter,9,3
+2025-10-01,Shift-C,CNC-04,Flash/Burr,6,2
+2025-10-02,Shift-A,IMM-01,Dimensional OOT,17,6
+2025-10-02,Shift-B,IMM-01,Flash/Burr,10,4
+2025-10-02,Shift-C,IMM-01,Surface Sink,15,9
+2025-10-02,Shift-A,IMM-02,Flash/Burr,13,5
+2025-10-02,Shift-B,IMM-02,Surface Sink,10,4
+2025-10-02,Shift-C,IMM-02,Short Shot,17,6
+2025-10-02,Shift-A,IMM-03,Tool Chatter,10,6
+2025-10-02,Shift-B,IMM-03,Tool Chatter,26,12
+2025-10-02,Shift-C,IMM-03,Surface Sink,22,8
+2025-10-02,Shift-A,IMM-04,Short Shot,9,5
+2025-10-02,Shift-B,IMM-04,Flash/Burr,11,6
+2025-10-02,Shift-C,IMM-04,Surface Sink,10,4
+2025-10-02,Shift-A,CNC-01,Flash/Burr,5,2
+2025-10-02,Shift-B,CNC-01,Tool Chatter,3,1
+2025-10-02,Shift-C,CNC-01,Flash/Burr,7,4
+2025-10-02,Shift-A,CNC-02,Flash/Burr,2,1
+2025-10-02,Shift-B,CNC-02,Dimensional OOT,4,2
+2025-10-02,Shift-C,CNC-02,Dimensional OOT,4,2
+2025-10-02,Shift-A,CNC-03,Short Shot,7,2
+2025-10-02,Shift-B,CNC-03,Dimensional OOT,9,5
+2025-10-02,Shift-C,CNC-03,Short Shot,9,6
+2025-10-02,Shift-A,CNC-04,Short Shot,5,2
+2025-10-02,Shift-B,CNC-04,Surface Sink,5,3
+2025-10-02,Shift-C,CNC-04,Short Shot,6,4
+2025-10-03,Shift-A,IMM-01,Flash/Burr,11,7
+2025-10-03,Shift-B,IMM-01,Dimensional OOT,17,9
+2025-10-03,Shift-C,IMM-01,Flash/Burr,19,11
+2025-10-03,Shift-A,IMM-02,Tool Chatter,17,9
+2025-10-03,Shift-B,IMM-02,Tool Chatter,14,5
+2025-10-03,Shift-C,IMM-02,Surface Sink,15,9
+2025-10-03,Shift-A,IMM-03,Short Shot,10,6
+2025-10-03,Shift-B,IMM-03,Tool Chatter,17,10
+2025-10-03,Shift-C,IMM-03,Short Shot,16,9
+2025-10-03,Shift-A,IMM-04,Tool Chatter,9,5
+2025-10-03,Shift-B,IMM-04,Surface Sink,13,7
+2025-10-03,Shift-C,IMM-04,Dimensional OOT,19,6
+2025-10-03,Shift-A,CNC-01,Short Shot,2,1
+2025-10-03,Shift-B,CNC-01,Short Shot,5,2
+2025-10-03,Shift-C,CNC-01,Flash/Burr,5,3
+2025-10-03,Shift-A,CNC-02,Dimensional OOT,5,3
+2025-10-03,Shift-B,CNC-02,Tool Chatter,3,1
+2025-10-03,Shift-C,CNC-02,Short Shot,5,2
+2025-10-03,Shift-A,CNC-03,Flash/Burr,11,7
+2025-10-03,Shift-B,CNC-03,Flash/Burr,12,4
+2025-10-03,Shift-C,CNC-03,Dimensional OOT,13,7
+2025-10-03,Shift-A,CNC-04,Dimensional OOT,6,3
+2025-10-03,Shift-B,CNC-04,Flash/Burr,4,2
+2025-10-03,Shift-C,CNC-04,Dimensional OOT,5,1
+2025-10-04,Shift-A,IMM-01,Tool Chatter,17,10
+2025-10-04,Shift-B,IMM-01,Tool Chatter,23,11
+2025-10-04,Shift-C,IMM-01,Short Shot,16,10
+2025-10-04,Shift-A,IMM-02,Tool Chatter,15,6
+2025-10-04,Shift-B,IMM-02,Tool Chatter,26,7
+2025-10-04,Shift-C,IMM-02,Tool Chatter,16,10
+2025-10-04,Shift-A,IMM-03,Short Shot,19,7
+2025-10-04,Shift-B,IMM-03,Short Shot,21,9
+2025-10-04,Shift-C,IMM-03,Dimensional OOT,23,15
+2025-10-04,Shift-A,IMM-04,Flash/Burr,11,3
+2025-10-04,Shift-B,IMM-04,Short Shot,15,9
+2025-10-04,Shift-C,IMM-04,Short Shot,13,5
+2025-10-04,Shift-A,CNC-01,Short Shot,4,3
+2025-10-04,Shift-B,CNC-01,Dimensional OOT,6,3
+2025-10-04,Shift-C,CNC-01,Flash/Burr,6,4
+2025-10-04,Shift-A,CNC-02,Surface Sink,3,2
+2025-10-04,Shift-B,CNC-02,Short Shot,4,2
+2025-10-04,Shift-C,CNC-02,Surface Sink,5,3
+2025-10-04,Shift-A,CNC-03,Short Shot,9,4
+2025-10-04,Shift-B,CNC-03,Dimensional OOT,11,6
+2025-10-04,Shift-C,CNC-03,Short Shot,8,2
+2025-10-04,Shift-A,CNC-04,Surface Sink,7,4
+2025-10-04,Shift-B,CNC-04,Tool Chatter,6,2
+2025-10-04,Shift-C,CNC-04,Short Shot,4,2
+2025-10-05,Shift-A,IMM-01,Flash/Burr,22,13
+2025-10-05,Shift-B,IMM-01,Short Shot,17,7
+2025-10-05,Shift-C,IMM-01,Dimensional OOT,16,5
+2025-10-05,Shift-A,IMM-02,Dimensional OOT,22,12
+2025-10-05,Shift-B,IMM-02,Surface Sink,9,5
+2025-10-05,Shift-C,IMM-02,Tool Chatter,17,8
+2025-10-05,Shift-A,IMM-03,Dimensional OOT,18,6
+2025-10-05,Shift-B,IMM-03,Tool Chatter,14,8
+2025-10-05,Shift-C,IMM-03,Tool Chatter,22,13
+2025-10-05,Shift-A,IMM-04,Surface Sink,6,2
+2025-10-05,Shift-B,IMM-04,Short Shot,7,3
+2025-10-05,Shift-C,IMM-04,Surface Sink,14,4
+2025-10-05,Shift-A,CNC-01,Flash/Burr,5,2
+2025-10-05,Shift-B,CNC-01,Short Shot,4,2
+2025-10-05,Shift-C,CNC-01,Flash/Burr,2,1
+2025-10-05,Shift-A,CNC-02,Tool Chatter,4,2
+2025-10-05,Shift-B,CNC-02,Flash/Burr,4,2
+2025-10-05,Shift-C,CNC-02,Dimensional OOT,2,1
+2025-10-05,Shift-A,CNC-03,Tool Chatter,10,3
+2025-10-05,Shift-B,CNC-03,Short Shot,12,6
+2025-10-05,Shift-C,CNC-03,Tool Chatter,6,3
+2025-10-05,Shift-A,CNC-04,Short Shot,7,4
+2025-10-05,Shift-B,CNC-04,Surface Sink,5,1
+2025-10-05,Shift-C,CNC-04,Short Shot,4,1
+2025-10-06,Shift-A,IMM-01,Tool Chatter,18,12
+2025-10-06,Shift-B,IMM-01,Surface Sink,25,7
+2025-10-06,Shift-C,IMM-01,Surface Sink,28,9
+2025-10-06,Shift-A,IMM-02,Short Shot,17,11
+2025-10-06,Shift-B,IMM-02,Tool Chatter,16,10
+2025-10-06,Shift-C,IMM-02,Short Shot,12,7
+2025-10-06,Shift-A,IMM-03,Flash/Burr,10,3
+2025-10-06,Shift-B,IMM-03,Flash/Burr,15,7
+2025-10-06,Shift-C,IMM-03,Flash/Burr,16,7
+2025-10-06,Shift-A,IMM-04,Surface Sink,7,2
+2025-10-06,Shift-B,IMM-04,Dimensional OOT,13,6
+2025-10-06,Shift-C,IMM-04,Tool Chatter,13,7
+2025-10-06,Shift-A,CNC-01,Dimensional OOT,3,1
+2025-10-06,Shift-B,CNC-01,Dimensional OOT,2,1
+2025-10-06,Shift-C,CNC-01,Tool Chatter,6,3
+2025-10-06,Shift-A,CNC-02,Flash/Burr,3,1
+2025-10-06,Shift-B,CNC-02,Flash/Burr,4,2
+2025-10-06,Shift-C,CNC-02,Short Shot,4,2
+2025-10-06,Shift-A,CNC-03,Surface Sink,3,1
+2025-10-06,Shift-B,CNC-03,Tool Chatter,13,8
+2025-10-06,Shift-C,CNC-03,Flash/Burr,13,4
+2025-10-06,Shift-A,CNC-04,Tool Chatter,4,1
+2025-10-06,Shift-B,CNC-04,Tool Chatter,5,3
+2025-10-06,Shift-C,CNC-04,Short Shot,7,4
+2025-10-07,Shift-A,IMM-01,Short Shot,14,7
+2025-10-07,Shift-B,IMM-01,Tool Chatter,10,3
+2025-10-07,Shift-C,IMM-01,Surface Sink,31,18
+2025-10-07,Shift-A,IMM-02,Surface Sink,9,4
+2025-10-07,Shift-B,IMM-02,Tool Chatter,17,6
+2025-10-07,Shift-C,IMM-02,Short Shot,10,5
+2025-10-07,Shift-A,IMM-03,Dimensional OOT,15,5
+2025-10-07,Shift-B,IMM-03,Tool Chatter,17,4
+2025-10-07,Shift-C,IMM-03,Dimensional OOT,18,11
+2025-10-07,Shift-A,IMM-04,Tool Chatter,6,3
+2025-10-07,Shift-B,IMM-04,Flash/Burr,9,4
+2025-10-07,Shift-C,IMM-04,Tool Chatter,17,5
+2025-10-07,Shift-A,CNC-01,Surface Sink,4,2
+2025-10-07,Shift-B,CNC-01,Short Shot,4,1
+2025-10-07,Shift-C,CNC-01,Short Shot,7,3
+2025-10-07,Shift-A,CNC-02,Surface Sink,3,1
+2025-10-07,Shift-B,CNC-02,Surface Sink,4,2
+2025-10-07,Shift-C,CNC-02,Dimensional OOT,4,2
+2025-10-07,Shift-A,CNC-03,Short Shot,11,6
+2025-10-07,Shift-B,CNC-03,Tool Chatter,11,5
+2025-10-07,Shift-C,CNC-03,Tool Chatter,8,3
+2025-10-07,Shift-A,CNC-04,Tool Chatter,8,3
+2025-10-07,Shift-B,CNC-04,Tool Chatter,6,2
+2025-10-07,Shift-C,CNC-04,Flash/Burr,6,2
+2025-10-08,Shift-A,IMM-01,Flash/Burr,18,8
+2025-10-08,Shift-B,IMM-01,Short Shot,21,9
+2025-10-08,Shift-C,IMM-01,Dimensional OOT,15,5
+2025-10-08,Shift-A,IMM-02,Tool Chatter,17,5
+2025-10-08,Shift-B,IMM-02,Tool Chatter,20,12
+2025-10-08,Shift-C,IMM-02,Tool Chatter,23,9
+2025-10-08,Shift-A,IMM-03,Short Shot,20,7
+2025-10-08,Shift-B,IMM-03,Tool Chatter,16,5
+2025-10-08,Shift-C,IMM-03,Surface Sink,20,5
+2025-10-08,Shift-A,IMM-04,Flash/Burr,10,5
+2025-10-08,Shift-B,IMM-04,Dimensional OOT,13,6
+2025-10-08,Shift-C,IMM-04,Surface Sink,12,5
+2025-10-08,Shift-A,CNC-01,Surface Sink,5,2
+2025-10-08,Shift-B,CNC-01,Tool Chatter,7,2
+2025-10-08,Shift-C,CNC-01,Flash/Burr,6,2
+2025-10-08,Shift-A,CNC-02,Tool Chatter,2,1
+2025-10-08,Shift-B,CNC-02,Flash/Burr,5,2
+2025-10-08,Shift-C,CNC-02,Tool Chatter,5,2
+2025-10-08,Shift-A,CNC-03,Flash/Burr,12,7
+2025-10-08,Shift-B,CNC-03,Surface Sink,5,3
+2025-10-08,Shift-C,CNC-03,Dimensional OOT,9,3
+2025-10-08,Shift-A,CNC-04,Short Shot,7,3
+2025-10-08,Shift-B,CNC-04,Dimensional OOT,6,2
+2025-10-08,Shift-C,CNC-04,Tool Chatter,6,4
+2025-10-09,Shift-A,IMM-01,Short Shot,19,6
+2025-10-09,Shift-B,IMM-01,Short Shot,22,10
+2025-10-09,Shift-C,IMM-01,Flash/Burr,19,10
+2025-10-09,Shift-A,IMM-02,Short Shot,15,6
+2025-10-09,Shift-B,IMM-02,Tool Chatter,14,7
+2025-10-09,Shift-C,IMM-02,Surface Sink,17,5
+2025-10-09,Shift-A,IMM-03,Dimensional OOT,18,10
+2025-10-09,Shift-B,IMM-03,Surface Sink,10,4
+2025-10-09,Shift-C,IMM-03,Tool Chatter,26,7
+2025-10-09,Shift-A,IMM-04,Surface Sink,14,9
+2025-10-09,Shift-B,IMM-04,Surface Sink,5,3
+2025-10-09,Shift-C,IMM-04,Flash/Burr,7,3
+2025-10-09,Shift-A,CNC-01,Flash/Burr,2,1
+2025-10-09,Shift-B,CNC-01,Surface Sink,4,2
+2025-10-09,Shift-C,CNC-01,Flash/Burr,5,3
+2025-10-09,Shift-A,CNC-02,Short Shot,1,0
+2025-10-09,Shift-B,CNC-02,Flash/Burr,4,2
+2025-10-09,Shift-C,CNC-02,Flash/Burr,4,1
+2025-10-09,Shift-A,CNC-03,Dimensional OOT,3,1
+2025-10-09,Shift-B,CNC-03,Surface Sink,11,3
+2025-10-09,Shift-C,CNC-03,Flash/Burr,7,3
+2025-10-09,Shift-A,CNC-04,Surface Sink,6,3
+2025-10-09,Shift-B,CNC-04,Flash/Burr,5,2
+2025-10-09,Shift-C,CNC-04,Short Shot,4,2
+2025-10-10,Shift-A,IMM-01,Short Shot,14,4
+2025-10-10,Shift-B,IMM-01,Dimensional OOT,14,8
+2025-10-10,Shift-C,IMM-01,Surface Sink,14,5
+2025-10-10,Shift-A,IMM-02,Surface Sink,20,8
+2025-10-10,Shift-B,IMM-02,Tool Chatter,17,10
+2025-10-10,Shift-C,IMM-02,Tool Chatter,25,12
+2025-10-10,Shift-A,IMM-03,Short Shot,19,6
+2025-10-10,Shift-B,IMM-03,Dimensional OOT,21,9
+2025-10-10,Shift-C,IMM-03,Flash/Burr,16,8
+2025-10-10,Shift-A,IMM-04,Surface Sink,13,3
+2025-10-10,Shift-B,IMM-04,Dimensional OOT,14,9
+2025-10-10,Shift-C,IMM-04,Tool Chatter,10,5
+2025-10-10,Shift-A,CNC-01,Dimensional OOT,7,4
+2025-10-10,Shift-B,CNC-01,Tool Chatter,8,2
+2025-10-10,Shift-C,CNC-01,Short Shot,4,2
+2025-10-10,Shift-A,CNC-02,Short Shot,2,1
+2025-10-10,Shift-B,CNC-02,Surface Sink,5,2
+2025-10-10,Shift-C,CNC-02,Dimensional OOT,4,2
+2025-10-10,Shift-A,CNC-03,Dimensional OOT,8,4
+2025-10-10,Shift-B,CNC-03,Dimensional OOT,9,5
+2025-10-10,Shift-C,CNC-03,Short Shot,8,3
+2025-10-10,Shift-A,CNC-04,Dimensional OOT,3,2
+2025-10-10,Shift-B,CNC-04,Tool Chatter,6,2
+2025-10-10,Shift-C,CNC-04,Flash/Burr,6,2
+2025-10-11,Shift-A,IMM-01,Flash/Burr,10,3
+2025-10-11,Shift-B,IMM-01,Tool Chatter,16,6
+2025-10-11,Shift-C,IMM-01,Dimensional OOT,17,11
+2025-10-11,Shift-A,IMM-02,Surface Sink,23,6
+2025-10-11,Shift-B,IMM-02,Surface Sink,17,5
+2025-10-11,Shift-C,IMM-02,Dimensional OOT,15,10
+2025-10-11,Shift-A,IMM-03,Short Shot,13,5
+2025-10-11,Shift-B,IMM-03,Dimensional OOT,23,13
+2025-10-11,Shift-C,IMM-03,Tool Chatter,21,10
+2025-10-11,Shift-A,IMM-04,Flash/Burr,5,1
+2025-10-11,Shift-B,IMM-04,Dimensional OOT,7,3
+2025-10-11,Shift-C,IMM-04,Flash/Burr,9,6
+2025-10-11,Shift-A,CNC-01,Surface Sink,4,3
+2025-10-11,Shift-B,CNC-01,Surface Sink,6,4
+2025-10-11,Shift-C,CNC-01,Dimensional OOT,6,3
+2025-10-11,Shift-A,CNC-02,Short Shot,2,1
+2025-10-11,Shift-B,CNC-02,Flash/Burr,4,2
+2025-10-11,Shift-C,CNC-02,Short Shot,6,2
+2025-10-11,Shift-A,CNC-03,Short Shot,13,6
+2025-10-11,Shift-B,CNC-03,Surface Sink,7,2
+2025-10-11,Shift-C,CNC-03,Dimensional OOT,9,6
+2025-10-11,Shift-A,CNC-04,Short Shot,5,3
+2025-10-11,Shift-B,CNC-04,Surface Sink,6,2
+2025-10-11,Shift-C,CNC-04,Short Shot,8,4
+2025-10-12,Shift-A,IMM-01,Flash/Burr,14,8
+2025-10-12,Shift-B,IMM-01,Flash/Burr,15,6
+2025-10-12,Shift-C,IMM-01,Short Shot,15,7
+2025-10-12,Shift-A,IMM-02,Flash/Burr,12,6
+2025-10-12,Shift-B,IMM-02,Flash/Burr,17,6
+2025-10-12,Shift-C,IMM-02,Surface Sink,15,8
+2025-10-12,Shift-A,IMM-03,Short Shot,20,8
+2025-10-12,Shift-B,IMM-03,Dimensional OOT,16,4
+2025-10-12,Shift-C,IMM-03,Flash/Burr,31,9
+2025-10-12,Shift-A,IMM-04,Surface Sink,10,3
+2025-10-12,Shift-B,IMM-04,Dimensional OOT,7,5
+2025-10-12,Shift-C,IMM-04,Surface Sink,13,5
+2025-10-12,Shift-A,CNC-01,Surface Sink,3,1
+2025-10-12,Shift-B,CNC-01,Short Shot,5,3
+2025-10-12,Shift-C,CNC-01,Short Shot,7,4
+2025-10-12,Shift-A,CNC-02,Short Shot,4,2
+2025-10-12,Shift-B,CNC-02,Short Shot,4,1
+2025-10-12,Shift-C,CNC-02,Short Shot,4,1
+2025-10-12,Shift-A,CNC-03,Flash/Burr,5,2
+2025-10-12,Shift-B,CNC-03,Surface Sink,10,6
+2025-10-12,Shift-C,CNC-03,Flash/Burr,11,4
+2025-10-12,Shift-A,CNC-04,Short Shot,4,2
+2025-10-12,Shift-B,CNC-04,Tool Chatter,2,1
+2025-10-12,Shift-C,CNC-04,Tool Chatter,8,4
+2025-10-13,Shift-A,IMM-01,Tool Chatter,11,5
+2025-10-13,Shift-B,IMM-01,Dimensional OOT,23,9
+2025-10-13,Shift-C,IMM-01,Short Shot,17,9
+2025-10-13,Shift-A,IMM-02,Short Shot,11,5
+2025-10-13,Shift-B,IMM-02,Flash/Burr,13,7
+2025-10-13,Shift-C,IMM-02,Tool Chatter,17,10
+2025-10-13,Shift-A,IMM-03,Short Shot,17,5
+2025-10-13,Shift-B,IMM-03,Surface Sink,22,13
+2025-10-13,Shift-C,IMM-03,Surface Sink,20,7
+2025-10-13,Shift-A,IMM-04,Flash/Burr,11,7
+2025-10-13,Shift-B,IMM-04,Flash/Burr,10,3
+2025-10-13,Shift-C,IMM-04,Short Shot,10,3
+2025-10-13,Shift-A,CNC-01,Surface Sink,5,3
+2025-10-13,Shift-B,CNC-01,Tool Chatter,4,2
+2025-10-13,Shift-C,CNC-01,Tool Chatter,8,3
+2025-10-13,Shift-A,CNC-02,Tool Chatter,4,2
+2025-10-13,Shift-B,CNC-02,Short Shot,5,2
+2025-10-13,Shift-C,CNC-02,Tool Chatter,7,3
+2025-10-13,Shift-A,CNC-03,Surface Sink,5,2
+2025-10-13,Shift-B,CNC-03,Dimensional OOT,6,2
+2025-10-13,Shift-C,CNC-03,Dimensional OOT,9,3
+2025-10-13,Shift-A,CNC-04,Surface Sink,7,4
+2025-10-13,Shift-B,CNC-04,Flash/Burr,5,2
+2025-10-13,Shift-C,CNC-04,Flash/Burr,7,3
+2025-10-14,Shift-A,IMM-01,Dimensional OOT,15,7
+2025-10-14,Shift-B,IMM-01,Flash/Burr,8,5
+2025-10-14,Shift-C,IMM-01,Short Shot,23,13
+2025-10-14,Shift-A,IMM-02,Surface Sink,14,7
+2025-10-14,Shift-B,IMM-02,Tool Chatter,10,4
+2025-10-14,Shift-C,IMM-02,Short Shot,16,4
+2025-10-14,Shift-A,IMM-03,Flash/Burr,16,8
+2025-10-14,Shift-B,IMM-03,Short Shot,14,6
+2025-10-14,Shift-C,IMM-03,Surface Sink,20,7
+2025-10-14,Shift-A,IMM-04,Tool Chatter,8,4
+2025-10-14,Shift-B,IMM-04,Surface Sink,9,5
+2025-10-14,Shift-C,IMM-04,Tool Chatter,17,5
+2025-10-14,Shift-A,CNC-01,Surface Sink,4,2
+2025-10-14,Shift-B,CNC-01,Dimensional OOT,6,4
+2025-10-14,Shift-C,CNC-01,Dimensional OOT,4,2
+2025-10-14,Shift-A,CNC-02,Surface Sink,4,2
+2025-10-14,Shift-B,CNC-02,Flash/Burr,5,3
+2025-10-14,Shift-C,CNC-02,Short Shot,5,3
+2025-10-14,Shift-A,CNC-03,Surface Sink,9,4
+2025-10-14,Shift-B,CNC-03,Surface Sink,9,3
+2025-10-14,Shift-C,CNC-03,Tool Chatter,15,4
+2025-10-14,Shift-A,CNC-04,Surface Sink,3,1
+2025-10-14,Shift-B,CNC-04,Flash/Burr,6,2
+2025-10-14,Shift-C,CNC-04,Short Shot,8,2
+2025-10-15,Shift-A,IMM-01,Tool Chatter,8,5
+2025-10-15,Shift-B,IMM-01,Tool Chatter,21,10
+2025-10-15,Shift-C,IMM-01,Flash/Burr,23,13
+2025-10-15,Shift-A,IMM-02,Dimensional OOT,14,7
+2025-10-15,Shift-B,IMM-02,Surface Sink,14,6
+2025-10-15,Shift-C,IMM-02,Dimensional OOT,15,5
+2025-10-15,Shift-A,IMM-03,Surface Sink,12,3
+2025-10-15,Shift-B,IMM-03,Flash/Burr,12,3
+2025-10-15,Shift-C,IMM-03,Tool Chatter,22,7
+2025-10-15,Shift-A,IMM-04,Surface Sink,7,2
+2025-10-15,Shift-B,IMM-04,Dimensional OOT,6,2
+2025-10-15,Shift-C,IMM-04,Short Shot,11,4
+2025-10-15,Shift-A,CNC-01,Surface Sink,3,1
+2025-10-15,Shift-B,CNC-01,Surface Sink,4,1
+2025-10-15,Shift-C,CNC-01,Short Shot,5,2
+2025-10-15,Shift-A,CNC-02,Short Shot,3,1
+2025-10-15,Shift-B,CNC-02,Surface Sink,6,4
+2025-10-15,Shift-C,CNC-02,Dimensional OOT,4,2
+2025-10-15,Shift-A,CNC-03,Dimensional OOT,11,4
+2025-10-15,Shift-B,CNC-03,Flash/Burr,9,3
+2025-10-15,Shift-C,CNC-03,Short Shot,10,5
+2025-10-15,Shift-A,CNC-04,Tool Chatter,6,4
+2025-10-15,Shift-B,CNC-04,Flash/Burr,5,3
+2025-10-15,Shift-C,CNC-04,Dimensional OOT,5,2
+2025-10-16,Shift-A,IMM-01,Short Shot,13,4
+2025-10-16,Shift-B,IMM-01,Short Shot,22,14
+2025-10-16,Shift-C,IMM-01,Tool Chatter,14,6
+2025-10-16,Shift-A,IMM-02,Flash/Burr,18,7
+2025-10-16,Shift-B,IMM-02,Dimensional OOT,20,11
+2025-10-16,Shift-C,IMM-02,Dimensional OOT,16,5
+2025-10-16,Shift-A,IMM-03,Dimensional OOT,16,10
+2025-10-16,Shift-B,IMM-03,Short Shot,19,11
+2025-10-16,Shift-C,IMM-03,Dimensional OOT,18,8
+2025-10-16,Shift-A,IMM-04,Dimensional OOT,13,7
+2025-10-16,Shift-B,IMM-04,Tool Chatter,13,8
+2025-10-16,Shift-C,IMM-04,Short Shot,10,6
+2025-10-16,Shift-A,CNC-01,Flash/Burr,2,1
+2025-10-16,Shift-B,CNC-01,Tool Chatter,4,2
+2025-10-16,Shift-C,CNC-01,Short Shot,5,2
+2025-10-16,Shift-A,CNC-02,Flash/Burr,5,1
+2025-10-16,Shift-B,CNC-02,Dimensional OOT,3,2
+2025-10-16,Shift-C,CNC-02,Flash/Burr,4,2
+2025-10-16,Shift-A,CNC-03,Tool Chatter,11,5
+2025-10-16,Shift-B,CNC-03,Flash/Burr,12,7
+2025-10-16,Shift-C,CNC-03,Flash/Burr,10,3
+2025-10-16,Shift-A,CNC-04,Short Shot,4,2
+2025-10-16,Shift-B,CNC-04,Tool Chatter,9,2
+2025-10-16,Shift-C,CNC-04,Surface Sink,6,3
+2025-10-17,Shift-A,IMM-01,Short Shot,18,7
+2025-10-17,Shift-B,IMM-01,Short Shot,15,4
+2025-10-17,Shift-C,IMM-01,Short Shot,22,10
+2025-10-17,Shift-A,IMM-02,Flash/Burr,12,8
+2025-10-17,Shift-B,IMM-02,Tool Chatter,24,14
+2025-10-17,Shift-C,IMM-02,Surface Sink,20,9
+2025-10-17,Shift-A,IMM-03,Surface Sink,9,5
+2025-10-17,Shift-B,IMM-03,Dimensional OOT,27,13
+2025-10-17,Shift-C,IMM-03,Dimensional OOT,14,4
+2025-10-17,Shift-A,IMM-04,Surface Sink,11,4
+2025-10-17,Shift-B,IMM-04,Surface Sink,10,6
+2025-10-17,Shift-C,IMM-04,Tool Chatter,12,6
+2025-10-17,Shift-A,CNC-01,Dimensional OOT,5,3
+2025-10-17,Shift-B,CNC-01,Short Shot,4,2
+2025-10-17,Shift-C,CNC-01,Dimensional OOT,5,2
+2025-10-17,Shift-A,CNC-02,Short Shot,4,2
+2025-10-17,Shift-B,CNC-02,Dimensional OOT,3,1
+2025-10-17,Shift-C,CNC-02,Dimensional OOT,3,1
+2025-10-17,Shift-A,CNC-03,Tool Chatter,9,2
+2025-10-17,Shift-B,CNC-03,Short Shot,7,4
+2025-10-17,Shift-C,CNC-03,Flash/Burr,13,4
+2025-10-17,Shift-A,CNC-04,Flash/Burr,4,1
+2025-10-17,Shift-B,CNC-04,Flash/Burr,6,3
+2025-10-17,Shift-C,CNC-04,Short Shot,5,3
+2025-10-18,Shift-A,IMM-01,Flash/Burr,12,4
+2025-10-18,Shift-B,IMM-01,Short Shot,15,5
+2025-10-18,Shift-C,IMM-01,Surface Sink,28,12
+2025-10-18,Shift-A,IMM-02,Short Shot,17,6
+2025-10-18,Shift-B,IMM-02,Surface Sink,11,5
+2025-10-18,Shift-C,IMM-02,Tool Chatter,17,7
+2025-10-18,Shift-A,IMM-03,Surface Sink,14,4
+2025-10-18,Shift-B,IMM-03,Short Shot,12,7
+2025-10-18,Shift-C,IMM-03,Flash/Burr,14,6
+2025-10-18,Shift-A,IMM-04,Short Shot,9,4
+2025-10-18,Shift-B,IMM-04,Dimensional OOT,10,5
+2025-10-18,Shift-C,IMM-04,Surface Sink,10,5
+2025-10-18,Shift-A,CNC-01,Dimensional OOT,4,1
+2025-10-18,Shift-B,CNC-01,Flash/Burr,4,1
+2025-10-18,Shift-C,CNC-01,Short Shot,5,3
+2025-10-18,Shift-A,CNC-02,Short Shot,3,1
+2025-10-18,Shift-B,CNC-02,Tool Chatter,5,3
+2025-10-18,Shift-C,CNC-02,Short Shot,4,2
+2025-10-18,Shift-A,CNC-03,Flash/Burr,16,8
+2025-10-18,Shift-B,CNC-03,Short Shot,11,7
+2025-10-18,Shift-C,CNC-03,Tool Chatter,11,4
+2025-10-18,Shift-A,CNC-04,Surface Sink,8,4
+2025-10-18,Shift-B,CNC-04,Flash/Burr,4,1
+2025-10-18,Shift-C,CNC-04,Short Shot,8,2
+2025-10-19,Shift-A,IMM-01,Surface Sink,8,3
+2025-10-19,Shift-B,IMM-01,Surface Sink,13,5
+2025-10-19,Shift-C,IMM-01,Surface Sink,18,6
+2025-10-19,Shift-A,IMM-02,Surface Sink,14,6
+2025-10-19,Shift-B,IMM-02,Short Shot,12,3
+2025-10-19,Shift-C,IMM-02,Surface Sink,24,7
+2025-10-19,Shift-A,IMM-03,Tool Chatter,22,13
+2025-10-19,Shift-B,IMM-03,Surface Sink,14,6
+2025-10-19,Shift-C,IMM-03,Tool Chatter,10,3
+2025-10-19,Shift-A,IMM-04,Surface Sink,8,5
+2025-10-19,Shift-B,IMM-04,Short Shot,9,5
+2025-10-19,Shift-C,IMM-04,Dimensional OOT,14,5
+2025-10-19,Shift-A,CNC-01,Dimensional OOT,6,3
+2025-10-19,Shift-B,CNC-01,Short Shot,2,1
+2025-10-19,Shift-C,CNC-01,Surface Sink,3,2
+2025-10-19,Shift-A,CNC-02,Tool Chatter,4,2
+2025-10-19,Shift-B,CNC-02,Surface Sink,3,2
+2025-10-19,Shift-C,CNC-02,Surface Sink,5,2
+2025-10-19,Shift-A,CNC-03,Dimensional OOT,6,2
+2025-10-19,Shift-B,CNC-03,Tool Chatter,10,6
+2025-10-19,Shift-C,CNC-03,Surface Sink,9,2
+2025-10-19,Shift-A,CNC-04,Flash/Burr,3,1
+2025-10-19,Shift-B,CNC-04,Tool Chatter,8,2
+2025-10-19,Shift-C,CNC-04,Tool Chatter,7,2
+2025-10-20,Shift-A,IMM-01,Dimensional OOT,22,6
+2025-10-20,Shift-B,IMM-01,Tool Chatter,14,4
+2025-10-20,Shift-C,IMM-01,Tool Chatter,18,10
+2025-10-20,Shift-A,IMM-02,Dimensional OOT,22,12
+2025-10-20,Shift-B,IMM-02,Surface Sink,10,6
+2025-10-20,Shift-C,IMM-02,Dimensional OOT,31,10
+2025-10-20,Shift-A,IMM-03,Tool Chatter,21,9
+2025-10-20,Shift-B,IMM-03,Tool Chatter,12,5
+2025-10-20,Shift-C,IMM-03,Surface Sink,17,6
+2025-10-20,Shift-A,IMM-04,Dimensional OOT,15,9
+2025-10-20,Shift-B,IMM-04,Short Shot,12,7
+2025-10-20,Shift-C,IMM-04,Surface Sink,11,6
+2025-10-20,Shift-A,CNC-01,Dimensional OOT,5,2
+2025-10-20,Shift-B,CNC-01,Short Shot,4,1
+2025-10-20,Shift-C,CNC-01,Dimensional OOT,4,2
+2025-10-20,Shift-A,CNC-02,Flash/Burr,4,2
+2025-10-20,Shift-B,CNC-02,Surface Sink,5,1
+2025-10-20,Shift-C,CNC-02,Flash/Burr,4,2
+2025-10-20,Shift-A,CNC-03,Surface Sink,9,3
+2025-10-20,Shift-B,CNC-03,Surface Sink,10,3
+2025-10-20,Shift-C,CNC-03,Flash/Burr,8,3
+2025-10-20,Shift-A,CNC-04,Flash/Burr,5,2
+2025-10-20,Shift-B,CNC-04,Surface Sink,6,2
+2025-10-20,Shift-C,CNC-04,Flash/Burr,6,3
+2025-10-21,Shift-A,IMM-01,Flash/Burr,23,10
+2025-10-21,Shift-B,IMM-01,Short Shot,15,6
+2025-10-21,Shift-C,IMM-01,Surface Sink,18,8
+2025-10-21,Shift-A,IMM-02,Flash/Burr,14,9
+2025-10-21,Shift-B,IMM-02,Dimensional OOT,16,10
+2025-10-21,Shift-C,IMM-02,Surface Sink,14,5
+2025-10-21,Shift-A,IMM-03,Dimensional OOT,27,12
+2025-10-21,Shift-B,IMM-03,Dimensional OOT,26,14
+2025-10-21,Shift-C,IMM-03,Tool Chatter,13,5
+2025-10-21,Shift-A,IMM-04,Surface Sink,7,4
+2025-10-21,Shift-B,IMM-04,Flash/Burr,6,2
+2025-10-21,Shift-C,IMM-04,Dimensional OOT,13,4
+2025-10-21,Shift-A,CNC-01,Surface Sink,5,3
+2025-10-21,Shift-B,CNC-01,Short Shot,4,2
+2025-10-21,Shift-C,CNC-01,Dimensional OOT,5,3
+2025-10-21,Shift-A,CNC-02,Tool Chatter,4,2
+2025-10-21,Shift-B,CNC-02,Tool Chatter,5,2
+2025-10-21,Shift-C,CNC-02,Flash/Burr,5,2
+2025-10-21,Shift-A,CNC-03,Flash/Burr,8,5
+2025-10-21,Shift-B,CNC-03,Flash/Burr,17,5
+2025-10-21,Shift-C,CNC-03,Tool Chatter,14,8
+2025-10-21,Shift-A,CNC-04,Dimensional OOT,6,4
+2025-10-21,Shift-B,CNC-04,Tool Chatter,7,4
+2025-10-21,Shift-C,CNC-04,Surface Sink,6,3
+2025-10-22,Shift-A,IMM-01,Short Shot,16,9
+2025-10-22,Shift-B,IMM-01,Dimensional OOT,21,11
+2025-10-22,Shift-C,IMM-01,Short Shot,12,7
+2025-10-22,Shift-A,IMM-02,Short Shot,10,3
+2025-10-22,Shift-B,IMM-02,Tool Chatter,16,8
+2025-10-22,Shift-C,IMM-02,Surface Sink,20,7
+2025-10-22,Shift-A,IMM-03,Short Shot,19,6
+2025-10-22,Shift-B,IMM-03,Flash/Burr,14,6
+2025-10-22,Shift-C,IMM-03,Dimensional OOT,18,5
+2025-10-22,Shift-A,IMM-04,Surface Sink,12,4
+2025-10-22,Shift-B,IMM-04,Flash/Burr,8,5
+2025-10-22,Shift-C,IMM-04,Tool Chatter,10,5
+2025-10-22,Shift-A,CNC-01,Dimensional OOT,3,1
+2025-10-22,Shift-B,CNC-01,Dimensional OOT,4,1
+2025-10-22,Shift-C,CNC-01,Dimensional OOT,3,2
+2025-10-22,Shift-A,CNC-02,Tool Chatter,6,2
+2025-10-22,Shift-B,CNC-02,Tool Chatter,3,2
+2025-10-22,Shift-C,CNC-02,Tool Chatter,4,2
+2025-10-22,Shift-A,CNC-03,Flash/Burr,13,8
+2025-10-22,Shift-B,CNC-03,Tool Chatter,12,7
+2025-10-22,Shift-C,CNC-03,Flash/Burr,11,3
+2025-10-22,Shift-A,CNC-04,Dimensional OOT,5,2
+2025-10-22,Shift-B,CNC-04,Tool Chatter,6,3
+2025-10-22,Shift-C,CNC-04,Flash/Burr,8,3
+2025-10-23,Shift-A,IMM-01,Surface Sink,17,8
+2025-10-23,Shift-B,IMM-01,Dimensional OOT,23,10
+2025-10-23,Shift-C,IMM-01,Short Shot,19,9
+2025-10-23,Shift-A,IMM-02,Surface Sink,8,3
+2025-10-23,Shift-B,IMM-02,Short Shot,15,8
+2025-10-23,Shift-C,IMM-02,Flash/Burr,21,8
+2025-10-23,Shift-A,IMM-03,Dimensional OOT,21,9
+2025-10-23,Shift-B,IMM-03,Surface Sink,16,8
+2025-10-23,Shift-C,IMM-03,Surface Sink,28,12
+2025-10-23,Shift-A,IMM-04,Flash/Burr,13,4
+2025-10-23,Shift-B,IMM-04,Short Shot,12,4
+2025-10-23,Shift-C,IMM-04,Flash/Burr,14,4
+2025-10-23,Shift-A,CNC-01,Flash/Burr,6,3
+2025-10-23,Shift-B,CNC-01,Flash/Burr,4,2
+2025-10-23,Shift-C,CNC-01,Surface Sink,8,4
+2025-10-23,Shift-A,CNC-02,Flash/Burr,5,2
+2025-10-23,Shift-B,CNC-02,Short Shot,4,1
+2025-10-23,Shift-C,CNC-02,Tool Chatter,6,2
+2025-10-23,Shift-A,CNC-03,Flash/Burr,7,4
+2025-10-23,Shift-B,CNC-03,Short Shot,15,7
+2025-10-23,Shift-C,CNC-03,Dimensional OOT,10,4
+2025-10-23,Shift-A,CNC-04,Short Shot,9,3
+2025-10-23,Shift-B,CNC-04,Flash/Burr,7,3
+2025-10-23,Shift-C,CNC-04,Dimensional OOT,4,2
+2025-10-24,Shift-A,IMM-01,Flash/Burr,12,7
+2025-10-24,Shift-B,IMM-01,Tool Chatter,15,6
+2025-10-24,Shift-C,IMM-01,Flash/Burr,23,12
+2025-10-24,Shift-A,IMM-02,Short Shot,15,6
+2025-10-24,Shift-B,IMM-02,Tool Chatter,15,4
+2025-10-24,Shift-C,IMM-02,Dimensional OOT,16,6
+2025-10-24,Shift-A,IMM-03,Short Shot,18,7
+2025-10-24,Shift-B,IMM-03,Surface Sink,18,9
+2025-10-24,Shift-C,IMM-03,Tool Chatter,23,8
+2025-10-24,Shift-A,IMM-04,Tool Chatter,9,5
+2025-10-24,Shift-B,IMM-04,Tool Chatter,7,3
+2025-10-24,Shift-C,IMM-04,Tool Chatter,12,7
+2025-10-24,Shift-A,CNC-01,Short Shot,6,2
+2025-10-24,Shift-B,CNC-01,Flash/Burr,3,1
+2025-10-24,Shift-C,CNC-01,Flash/Burr,6,2
+2025-10-24,Shift-A,CNC-02,Surface Sink,4,2
+2025-10-24,Shift-B,CNC-02,Surface Sink,4,2
+2025-10-24,Shift-C,CNC-02,Tool Chatter,7,4
+2025-10-24,Shift-A,CNC-03,Surface Sink,9,6
+2025-10-24,Shift-B,CNC-03,Surface Sink,9,2
+2025-10-24,Shift-C,CNC-03,Flash/Burr,11,3
+2025-10-24,Shift-A,CNC-04,Tool Chatter,4,1
+2025-10-24,Shift-B,CNC-04,Short Shot,4,2
+2025-10-24,Shift-C,CNC-04,Surface Sink,7,2
+2025-10-25,Shift-A,IMM-01,Dimensional OOT,14,7
+2025-10-25,Shift-B,IMM-01,Short Shot,24,10
+2025-10-25,Shift-C,IMM-01,Dimensional OOT,16,8
+2025-10-25,Shift-A,IMM-02,Short Shot,20,5
+2025-10-25,Shift-B,IMM-02,Dimensional OOT,10,3
+2025-10-25,Shift-C,IMM-02,Dimensional OOT,16,8
+2025-10-25,Shift-A,IMM-03,Flash/Burr,18,8
+2025-10-25,Shift-B,IMM-03,Surface Sink,26,17
+2025-10-25,Shift-C,IMM-03,Flash/Burr,26,8
+2025-10-25,Shift-A,IMM-04,Surface Sink,12,7
+2025-10-25,Shift-B,IMM-04,Flash/Burr,11,6
+2025-10-25,Shift-C,IMM-04,Short Shot,15,7
+2025-10-25,Shift-A,CNC-01,Surface Sink,6,3
+2025-10-25,Shift-B,CNC-01,Short Shot,4,2
+2025-10-25,Shift-C,CNC-01,Flash/Burr,4,2
+2025-10-25,Shift-A,CNC-02,Flash/Burr,5,2
+2025-10-25,Shift-B,CNC-02,Flash/Burr,4,3
+2025-10-25,Shift-C,CNC-02,Surface Sink,7,5
+2025-10-25,Shift-A,CNC-03,Dimensional OOT,14,5
+2025-10-25,Shift-B,CNC-03,Dimensional OOT,8,4
+2025-10-25,Shift-C,CNC-03,Surface Sink,15,8
+2025-10-25,Shift-A,CNC-04,Tool Chatter,8,2
+2025-10-25,Shift-B,CNC-04,Surface Sink,5,3
+2025-10-25,Shift-C,CNC-04,Short Shot,6,3
+2025-10-26,Shift-A,IMM-01,Surface Sink,10,3
+2025-10-26,Shift-B,IMM-01,Surface Sink,24,10
+2025-10-26,Shift-C,IMM-01,Short Shot,18,8
+2025-10-26,Shift-A,IMM-02,Flash/Burr,23,11
+2025-10-26,Shift-B,IMM-02,Flash/Burr,19,7
+2025-10-26,Shift-C,IMM-02,Dimensional OOT,16,7
+2025-10-26,Shift-A,IMM-03,Flash/Burr,12,6
+2025-10-26,Shift-B,IMM-03,Flash/Burr,29,10
+2025-10-26,Shift-C,IMM-03,Short Shot,18,9
+2025-10-26,Shift-A,IMM-04,Short Shot,11,7
+2025-10-26,Shift-B,IMM-04,Tool Chatter,9,3
+2025-10-26,Shift-C,IMM-04,Dimensional OOT,13,4
+2025-10-26,Shift-A,CNC-01,Short Shot,6,3
+2025-10-26,Shift-B,CNC-01,Surface Sink,5,3
+2025-10-26,Shift-C,CNC-01,Flash/Burr,4,2
+2025-10-26,Shift-A,CNC-02,Short Shot,4,1
+2025-10-26,Shift-B,CNC-02,Short Shot,3,2
+2025-10-26,Shift-C,CNC-02,Surface Sink,6,2
+2025-10-26,Shift-A,CNC-03,Surface Sink,7,2
+2025-10-26,Shift-B,CNC-03,Dimensional OOT,6,3
+2025-10-26,Shift-C,CNC-03,Dimensional OOT,13,5
+2025-10-26,Shift-A,CNC-04,Flash/Burr,5,1
+2025-10-26,Shift-B,CNC-04,Short Shot,4,1
+2025-10-26,Shift-C,CNC-04,Dimensional OOT,5,3
+2025-10-27,Shift-A,IMM-01,Tool Chatter,16,5
+2025-10-27,Shift-B,IMM-01,Surface Sink,17,6
+2025-10-27,Shift-C,IMM-01,Surface Sink,20,13
+2025-10-27,Shift-A,IMM-02,Short Shot,10,5
+2025-10-27,Shift-B,IMM-02,Surface Sink,20,9
+2025-10-27,Shift-C,IMM-02,Dimensional OOT,17,10
+2025-10-27,Shift-A,IMM-03,Short Shot,21,13
+2025-10-27,Shift-B,IMM-03,Surface Sink,19,6
+2025-10-27,Shift-C,IMM-03,Short Shot,22,14
+2025-10-27,Shift-A,IMM-04,Surface Sink,8,2
+2025-10-27,Shift-B,IMM-04,Short Shot,9,5
+2025-10-27,Shift-C,IMM-04,Flash/Burr,16,7
+2025-10-27,Shift-A,CNC-01,Short Shot,5,2
+2025-10-27,Shift-B,CNC-01,Short Shot,4,1
+2025-10-27,Shift-C,CNC-01,Flash/Burr,5,3
+2025-10-27,Shift-A,CNC-02,Flash/Burr,3,1
+2025-10-27,Shift-B,CNC-02,Dimensional OOT,4,3
+2025-10-27,Shift-C,CNC-02,Dimensional OOT,4,2
+2025-10-27,Shift-A,CNC-03,Surface Sink,11,5
+2025-10-27,Shift-B,CNC-03,Dimensional OOT,8,4
+2025-10-27,Shift-C,CNC-03,Short Shot,5,3
+2025-10-27,Shift-A,CNC-04,Dimensional OOT,5,2
+2025-10-27,Shift-B,CNC-04,Surface Sink,6,3
+2025-10-27,Shift-C,CNC-04,Tool Chatter,6,4
+2025-10-28,Shift-A,IMM-01,Short Shot,13,6
+2025-10-28,Shift-B,IMM-01,Tool Chatter,14,5
+2025-10-28,Shift-C,IMM-01,Short Shot,19,5
+2025-10-28,Shift-A,IMM-02,Dimensional OOT,22,11
+2025-10-28,Shift-B,IMM-02,Surface Sink,10,3
+2025-10-28,Shift-C,IMM-02,Surface Sink,21,8
+2025-10-28,Shift-A,IMM-03,Short Shot,11,5
+2025-10-28,Shift-B,IMM-03,Flash/Burr,24,15
+2025-10-28,Shift-C,IMM-03,Surface Sink,22,13
+2025-10-28,Shift-A,IMM-04,Flash/Burr,12,5
+2025-10-28,Shift-B,IMM-04,Surface Sink,11,6
+2025-10-28,Shift-C,IMM-04,Short Shot,13,5
+2025-10-28,Shift-A,CNC-01,Dimensional OOT,6,3
+2025-10-28,Shift-B,CNC-01,Flash/Burr,5,3
+2025-10-28,Shift-C,CNC-01,Surface Sink,6,2
+2025-10-28,Shift-A,CNC-02,Surface Sink,3,2
+2025-10-28,Shift-B,CNC-02,Dimensional OOT,3,1
+2025-10-28,Shift-C,CNC-02,Flash/Burr,1,0
+2025-10-28,Shift-A,CNC-03,Surface Sink,4,2
+2025-10-28,Shift-B,CNC-03,Tool Chatter,11,4
+2025-10-28,Shift-C,CNC-03,Flash/Burr,11,4
+2025-10-28,Shift-A,CNC-04,Dimensional OOT,4,1
+2025-10-28,Shift-B,CNC-04,Flash/Burr,4,1
+2025-10-28,Shift-C,CNC-04,Dimensional OOT,7,4
+2025-10-29,Shift-A,IMM-01,Surface Sink,19,7
+2025-10-29,Shift-B,IMM-01,Short Shot,21,11
+2025-10-29,Shift-C,IMM-01,Dimensional OOT,17,8
+2025-10-29,Shift-A,IMM-02,Surface Sink,10,3
+2025-10-29,Shift-B,IMM-02,Surface Sink,21,12
+2025-10-29,Shift-C,IMM-02,Flash/Burr,16,8
+2025-10-29,Shift-A,IMM-03,Dimensional OOT,16,5
+2025-10-29,Shift-B,IMM-03,Surface Sink,10,5
+2025-10-29,Shift-C,IMM-03,Flash/Burr,24,8
+2025-10-29,Shift-A,IMM-04,Dimensional OOT,12,7
+2025-10-29,Shift-B,IMM-04,Tool Chatter,10,5
+2025-10-29,Shift-C,IMM-04,Flash/Burr,10,4
+2025-10-29,Shift-A,CNC-01,Tool Chatter,5,2
+2025-10-29,Shift-B,CNC-01,Short Shot,4,2
+2025-10-29,Shift-C,CNC-01,Surface Sink,3,1
+2025-10-29,Shift-A,CNC-02,Tool Chatter,5,2
+2025-10-29,Shift-B,CNC-02,Flash/Burr,1,0
+2025-10-29,Shift-C,CNC-02,Surface Sink,4,2
+2025-10-29,Shift-A,CNC-03,Surface Sink,10,4
+2025-10-29,Shift-B,CNC-03,Flash/Burr,10,6
+2025-10-29,Shift-C,CNC-03,Flash/Burr,8,5
+2025-10-29,Shift-A,CNC-04,Tool Chatter,8,5
+2025-10-29,Shift-B,CNC-04,Short Shot,5,1
+2025-10-29,Shift-C,CNC-04,Tool Chatter,6,3
+2025-10-30,Shift-A,IMM-01,Surface Sink,8,3
+2025-10-30,Shift-B,IMM-01,Tool Chatter,17,10
+2025-10-30,Shift-C,IMM-01,Dimensional OOT,14,7
+2025-10-30,Shift-A,IMM-02,Tool Chatter,13,4
+2025-10-30,Shift-B,IMM-02,Surface Sink,20,5
+2025-10-30,Shift-C,IMM-02,Short Shot,15,5
+2025-10-30,Shift-A,IMM-03,Surface Sink,19,9
+2025-10-30,Shift-B,IMM-03,Flash/Burr,15,5
+2025-10-30,Shift-C,IMM-03,Short Shot,30,19
+2025-10-30,Shift-A,IMM-04,Surface Sink,10,4
+2025-10-30,Shift-B,IMM-04,Tool Chatter,7,3
+2025-10-30,Shift-C,IMM-04,Flash/Burr,7,4
+2025-10-30,Shift-A,CNC-01,Tool Chatter,5,3
+2025-10-30,Shift-B,CNC-01,Tool Chatter,5,2
+2025-10-30,Shift-C,CNC-01,Flash/Burr,4,2
+2025-10-30,Shift-A,CNC-02,Dimensional OOT,2,1
+2025-10-30,Shift-B,CNC-02,Surface Sink,5,3
+2025-10-30,Shift-C,CNC-02,Tool Chatter,6,4
+2025-10-30,Shift-A,CNC-03,Short Shot,8,4
+2025-10-30,Shift-B,CNC-03,Dimensional OOT,7,4
+2025-10-30,Shift-C,CNC-03,Surface Sink,15,8
+2025-10-30,Shift-A,CNC-04,Surface Sink,6,4
+2025-10-30,Shift-B,CNC-04,Surface Sink,5,2
+2025-10-30,Shift-C,CNC-04,Short Shot,8,3
+2025-10-31,Shift-A,IMM-01,Surface Sink,23,12
+2025-10-31,Shift-B,IMM-01,Surface Sink,14,5
+2025-10-31,Shift-C,IMM-01,Surface Sink,21,10
+2025-10-31,Shift-A,IMM-02,Short Shot,13,4
+2025-10-31,Shift-B,IMM-02,Flash/Burr,10,5
+2025-10-31,Shift-C,IMM-02,Flash/Burr,18,6
+2025-10-31,Shift-A,IMM-03,Short Shot,8,3
+2025-10-31,Shift-B,IMM-03,Surface Sink,30,14
+2025-10-31,Shift-C,IMM-03,Flash/Burr,18,8
+2025-10-31,Shift-A,IMM-04,Dimensional OOT,12,6
+2025-10-31,Shift-B,IMM-04,Surface Sink,11,6
+2025-10-31,Shift-C,IMM-04,Tool Chatter,15,8
+2025-10-31,Shift-A,CNC-01,Surface Sink,4,2
+2025-10-31,Shift-B,CNC-01,Surface Sink,4,2
+2025-10-31,Shift-C,CNC-01,Dimensional OOT,7,4
+2025-10-31,Shift-A,CNC-02,Surface Sink,4,2
+2025-10-31,Shift-B,CNC-02,Dimensional OOT,5,2
+2025-10-31,Shift-C,CNC-02,Tool Chatter,6,3
+2025-10-31,Shift-A,CNC-03,Short Shot,8,3
+2025-10-31,Shift-B,CNC-03,Dimensional OOT,10,6
+2025-10-31,Shift-C,CNC-03,Short Shot,13,5
+2025-10-31,Shift-A,CNC-04,Surface Sink,9,6
+2025-10-31,Shift-B,CNC-04,Short Shot,3,1
+2025-10-31,Shift-C,CNC-04,Surface Sink,3,2
+2025-11-01,Shift-A,IMM-01,Surface Sink,12,5
+2025-11-01,Shift-B,IMM-01,Short Shot,15,9
+2025-11-01,Shift-C,IMM-01,Surface Sink,20,6
+2025-11-01,Shift-A,IMM-02,Dimensional OOT,18,8
+2025-11-01,Shift-B,IMM-02,Tool Chatter,18,9
+2025-11-01,Shift-C,IMM-02,Surface Sink,17,10
+2025-11-01,Shift-A,IMM-03,Flash/Burr,11,3
+2025-11-01,Shift-B,IMM-03,Short Shot,23,9
+2025-11-01,Shift-C,IMM-03,Tool Chatter,18,6
+2025-11-01,Shift-A,IMM-04,Flash/Burr,12,5
+2025-11-01,Shift-B,IMM-04,Flash/Burr,17,6
+2025-11-01,Shift-C,IMM-04,Flash/Burr,17,5
+2025-11-01,Shift-A,CNC-01,Short Shot,4,1
+2025-11-01,Shift-B,CNC-01,Surface Sink,2,1
+2025-11-01,Shift-C,CNC-01,Surface Sink,6,2
+2025-11-01,Shift-A,CNC-02,Surface Sink,4,2
+2025-11-01,Shift-B,CNC-02,Flash/Burr,3,1
+2025-11-01,Shift-C,CNC-02,Surface Sink,4,1
+2025-11-01,Shift-A,CNC-03,Dimensional OOT,6,3
+2025-11-01,Shift-B,CNC-03,Surface Sink,9,5
+2025-11-01,Shift-C,CNC-03,Short Shot,11,4
+2025-11-01,Shift-A,CNC-04,Dimensional OOT,4,2
+2025-11-01,Shift-B,CNC-04,Surface Sink,5,3
+2025-11-01,Shift-C,CNC-04,Tool Chatter,9,5
+2025-11-02,Shift-A,IMM-01,Flash/Burr,18,9
+2025-11-02,Shift-B,IMM-01,Flash/Burr,23,8
+2025-11-02,Shift-C,IMM-01,Tool Chatter,20,12
+2025-11-02,Shift-A,IMM-02,Short Shot,12,6
+2025-11-02,Shift-B,IMM-02,Short Shot,10,3
+2025-11-02,Shift-C,IMM-02,Tool Chatter,11,5
+2025-11-02,Shift-A,IMM-03,Surface Sink,15,8
+2025-11-02,Shift-B,IMM-03,Dimensional OOT,22,14
+2025-11-02,Shift-C,IMM-03,Dimensional OOT,27,12
+2025-11-02,Shift-A,IMM-04,Short Shot,10,5
+2025-11-02,Shift-B,IMM-04,Flash/Burr,12,7
+2025-11-02,Shift-C,IMM-04,Flash/Burr,7,3
+2025-11-02,Shift-A,CNC-01,Dimensional OOT,3,2
+2025-11-02,Shift-B,CNC-01,Flash/Burr,4,2
+2025-11-02,Shift-C,CNC-01,Flash/Burr,6,3
+2025-11-02,Shift-A,CNC-02,Tool Chatter,4,2
+2025-11-02,Shift-B,CNC-02,Dimensional OOT,6,2
+2025-11-02,Shift-C,CNC-02,Tool Chatter,7,4
+2025-11-02,Shift-A,CNC-03,Surface Sink,10,5
+2025-11-02,Shift-B,CNC-03,Surface Sink,9,3
+2025-11-02,Shift-C,CNC-03,Tool Chatter,10,4
+2025-11-02,Shift-A,CNC-04,Short Shot,6,2
+2025-11-02,Shift-B,CNC-04,Flash/Burr,3,1
+2025-11-02,Shift-C,CNC-04,Dimensional OOT,9,3
+2025-11-03,Shift-A,IMM-01,Dimensional OOT,13,6
+2025-11-03,Shift-B,IMM-01,Flash/Burr,22,10
+2025-11-03,Shift-C,IMM-01,Tool Chatter,11,5
+2025-11-03,Shift-A,IMM-02,Flash/Burr,15,10
+2025-11-03,Shift-B,IMM-02,Dimensional OOT,16,10
+2025-11-03,Shift-C,IMM-02,Surface Sink,17,8
+2025-11-03,Shift-A,IMM-03,Flash/Burr,22,11
+2025-11-03,Shift-B,IMM-03,Tool Chatter,26,17
+2025-11-03,Shift-C,IMM-03,Surface Sink,32,18
+2025-11-03,Shift-A,IMM-04,Surface Sink,5,3
+2025-11-03,Shift-B,IMM-04,Dimensional OOT,10,5
+2025-11-03,Shift-C,IMM-04,Surface Sink,16,9
+2025-11-03,Shift-A,CNC-01,Surface Sink,4,2
+2025-11-03,Shift-B,CNC-01,Tool Chatter,3,1
+2025-11-03,Shift-C,CNC-01,Surface Sink,5,1
+2025-11-03,Shift-A,CNC-02,Tool Chatter,2,1
+2025-11-03,Shift-B,CNC-02,Tool Chatter,5,2
+2025-11-03,Shift-C,CNC-02,Surface Sink,6,3
+2025-11-03,Shift-A,CNC-03,Surface Sink,10,6
+2025-11-03,Shift-B,CNC-03,Short Shot,7,3
+2025-11-03,Shift-C,CNC-03,Dimensional OOT,14,4
+2025-11-03,Shift-A,CNC-04,Dimensional OOT,5,3
+2025-11-03,Shift-B,CNC-04,Short Shot,7,4
+2025-11-03,Shift-C,CNC-04,Tool Chatter,8,4
+2025-11-04,Shift-A,IMM-01,Tool Chatter,13,6
+2025-11-04,Shift-B,IMM-01,Surface Sink,12,6
+2025-11-04,Shift-C,IMM-01,Tool Chatter,24,11
+2025-11-04,Shift-A,IMM-02,Surface Sink,13,8
+2025-11-04,Shift-B,IMM-02,Flash/Burr,16,6
+2025-11-04,Shift-C,IMM-02,Flash/Burr,17,11
+2025-11-04,Shift-A,IMM-03,Surface Sink,24,10
+2025-11-04,Shift-B,IMM-03,Short Shot,20,8
+2025-11-04,Shift-C,IMM-03,Tool Chatter,14,7
+2025-11-04,Shift-A,IMM-04,Dimensional OOT,6,3
+2025-11-04,Shift-B,IMM-04,Dimensional OOT,11,3
+2025-11-04,Shift-C,IMM-04,Tool Chatter,14,5
+2025-11-04,Shift-A,CNC-01,Dimensional OOT,2,1
+2025-11-04,Shift-B,CNC-01,Flash/Burr,4,2
+2025-11-04,Shift-C,CNC-01,Short Shot,5,3
+2025-11-04,Shift-A,CNC-02,Surface Sink,3,2
+2025-11-04,Shift-B,CNC-02,Tool Chatter,3,2
+2025-11-04,Shift-C,CNC-02,Short Shot,5,2
+2025-11-04,Shift-A,CNC-03,Short Shot,7,3
+2025-11-04,Shift-B,CNC-03,Tool Chatter,6,2
+2025-11-04,Shift-C,CNC-03,Dimensional OOT,10,6
+2025-11-04,Shift-A,CNC-04,Dimensional OOT,5,3
+2025-11-04,Shift-B,CNC-04,Tool Chatter,6,4
+2025-11-04,Shift-C,CNC-04,Tool Chatter,9,5
+2025-11-05,Shift-A,IMM-01,Short Shot,9,3
+2025-11-05,Shift-B,IMM-01,Short Shot,28,18
+2025-11-05,Shift-C,IMM-01,Flash/Burr,18,8
+2025-11-05,Shift-A,IMM-02,Flash/Burr,20,13
+2025-11-05,Shift-B,IMM-02,Tool Chatter,3,2
+2025-11-05,Shift-C,IMM-02,Surface Sink,12,3
+2025-11-05,Shift-A,IMM-03,Tool Chatter,24,9
+2025-11-05,Shift-B,IMM-03,Surface Sink,13,7
+2025-11-05,Shift-C,IMM-03,Short Shot,9,4
+2025-11-05,Shift-A,IMM-04,Short Shot,9,2
+2025-11-05,Shift-B,IMM-04,Surface Sink,7,3
+2025-11-05,Shift-C,IMM-04,Surface Sink,12,7
+2025-11-05,Shift-A,CNC-01,Dimensional OOT,6,2
+2025-11-05,Shift-B,CNC-01,Flash/Burr,7,2
+2025-11-05,Shift-C,CNC-01,Flash/Burr,7,2
+2025-11-05,Shift-A,CNC-02,Dimensional OOT,5,1
+2025-11-05,Shift-B,CNC-02,Tool Chatter,2,1
+2025-11-05,Shift-C,CNC-02,Short Shot,2,1
+2025-11-05,Shift-A,CNC-03,Short Shot,10,6
+2025-11-05,Shift-B,CNC-03,Short Shot,11,6
+2025-11-05,Shift-C,CNC-03,Flash/Burr,14,6
+2025-11-05,Shift-A,CNC-04,Tool Chatter,4,2
+2025-11-05,Shift-B,CNC-04,Surface Sink,3,2
+2025-11-05,Shift-C,CNC-04,Tool Chatter,5,2
+2025-11-06,Shift-A,IMM-01,Surface Sink,8,2
+2025-11-06,Shift-B,IMM-01,Flash/Burr,20,12
+2025-11-06,Shift-C,IMM-01,Dimensional OOT,23,13
+2025-11-06,Shift-A,IMM-02,Short Shot,12,5
+2025-11-06,Shift-B,IMM-02,Flash/Burr,10,3
+2025-11-06,Shift-C,IMM-02,Flash/Burr,14,8
+2025-11-06,Shift-A,IMM-03,Short Shot,17,9
+2025-11-06,Shift-B,IMM-03,Tool Chatter,12,5
+2025-11-06,Shift-C,IMM-03,Flash/Burr,21,9
+2025-11-06,Shift-A,IMM-04,Dimensional OOT,9,6
+2025-11-06,Shift-B,IMM-04,Surface Sink,12,6
+2025-11-06,Shift-C,IMM-04,Flash/Burr,7,4
+2025-11-06,Shift-A,CNC-01,Short Shot,5,2
+2025-11-06,Shift-B,CNC-01,Short Shot,3,2
+2025-11-06,Shift-C,CNC-01,Tool Chatter,5,1
+2025-11-06,Shift-A,CNC-02,Tool Chatter,5,3
+2025-11-06,Shift-B,CNC-02,Dimensional OOT,3,1
+2025-11-06,Shift-C,CNC-02,Short Shot,4,2
+2025-11-06,Shift-A,CNC-03,Dimensional OOT,5,2
+2025-11-06,Shift-B,CNC-03,Short Shot,9,3
+2025-11-06,Shift-C,CNC-03,Flash/Burr,8,5
+2025-11-06,Shift-A,CNC-04,Tool Chatter,8,4
+2025-11-06,Shift-B,CNC-04,Dimensional OOT,7,4
+2025-11-06,Shift-C,CNC-04,Tool Chatter,8,4
+2025-11-07,Shift-A,IMM-01,Dimensional OOT,18,5
+2025-11-07,Shift-B,IMM-01,Surface Sink,12,7
+2025-11-07,Shift-C,IMM-01,Dimensional OOT,15,6
+2025-11-07,Shift-A,IMM-02,Short Shot,15,8
+2025-11-07,Shift-B,IMM-02,Flash/Burr,16,10
+2025-11-07,Shift-C,IMM-02,Short Shot,19,9
+2025-11-07,Shift-A,IMM-03,Short Shot,8,4
+2025-11-07,Shift-B,IMM-03,Short Shot,16,8
+2025-11-07,Shift-C,IMM-03,Surface Sink,25,6
+2025-11-07,Shift-A,IMM-04,Tool Chatter,5,2
+2025-11-07,Shift-B,IMM-04,Flash/Burr,9,4
+2025-11-07,Shift-C,IMM-04,Surface Sink,15,7
+2025-11-07,Shift-A,CNC-01,Tool Chatter,4,2
+2025-11-07,Shift-B,CNC-01,Flash/Burr,6,3
+2025-11-07,Shift-C,CNC-01,Flash/Burr,4,2
+2025-11-07,Shift-A,CNC-02,Surface Sink,4,2
+2025-11-07,Shift-B,CNC-02,Surface Sink,3,1
+2025-11-07,Shift-C,CNC-02,Surface Sink,8,3
+2025-11-07,Shift-A,CNC-03,Surface Sink,3,1
+2025-11-07,Shift-B,CNC-03,Tool Chatter,5,3
+2025-11-07,Shift-C,CNC-03,Surface Sink,15,6
+2025-11-07,Shift-A,CNC-04,Flash/Burr,7,5
+2025-11-07,Shift-B,CNC-04,Dimensional OOT,9,2
+2025-11-07,Shift-C,CNC-04,Surface Sink,6,2
+2025-11-08,Shift-A,IMM-01,Flash/Burr,16,10
+2025-11-08,Shift-B,IMM-01,Flash/Burr,18,7
+2025-11-08,Shift-C,IMM-01,Short Shot,15,7
+2025-11-08,Shift-A,IMM-02,Tool Chatter,11,6
+2025-11-08,Shift-B,IMM-02,Short Shot,21,13
+2025-11-08,Shift-C,IMM-02,Dimensional OOT,18,8
+2025-11-08,Shift-A,IMM-03,Short Shot,7,2
+2025-11-08,Shift-B,IMM-03,Surface Sink,28,17
+2025-11-08,Shift-C,IMM-03,Surface Sink,29,18
+2025-11-08,Shift-A,IMM-04,Short Shot,4,2
+2025-11-08,Shift-B,IMM-04,Dimensional OOT,13,6
+2025-11-08,Shift-C,IMM-04,Surface Sink,11,6
+2025-11-08,Shift-A,CNC-01,Dimensional OOT,6,2
+2025-11-08,Shift-B,CNC-01,Tool Chatter,2,1
+2025-11-08,Shift-C,CNC-01,Flash/Burr,4,1
+2025-11-08,Shift-A,CNC-02,Surface Sink,5,2
+2025-11-08,Shift-B,CNC-02,Dimensional OOT,4,2
+2025-11-08,Shift-C,CNC-02,Short Shot,5,2
+2025-11-08,Shift-A,CNC-03,Tool Chatter,9,6
+2025-11-08,Shift-B,CNC-03,Surface Sink,9,3
+2025-11-08,Shift-C,CNC-03,Flash/Burr,12,6
+2025-11-08,Shift-A,CNC-04,Short Shot,4,2
+2025-11-08,Shift-B,CNC-04,Short Shot,4,1
+2025-11-08,Shift-C,CNC-04,Tool Chatter,8,5
+2025-11-09,Shift-A,IMM-01,Flash/Burr,18,11
+2025-11-09,Shift-B,IMM-01,Surface Sink,19,6
+2025-11-09,Shift-C,IMM-01,Tool Chatter,16,6
+2025-11-09,Shift-A,IMM-02,Short Shot,19,10
+2025-11-09,Shift-B,IMM-02,Dimensional OOT,13,7
+2025-11-09,Shift-C,IMM-02,Short Shot,14,6
+2025-11-09,Shift-A,IMM-03,Surface Sink,22,8
+2025-11-09,Shift-B,IMM-03,Flash/Burr,22,8
+2025-11-09,Shift-C,IMM-03,Short Shot,23,12
+2025-11-09,Shift-A,IMM-04,Surface Sink,12,6
+2025-11-09,Shift-B,IMM-04,Surface Sink,6,4
+2025-11-09,Shift-C,IMM-04,Surface Sink,10,6
+2025-11-09,Shift-A,CNC-01,Flash/Burr,5,3
+2025-11-09,Shift-B,CNC-01,Dimensional OOT,4,2
+2025-11-09,Shift-C,CNC-01,Tool Chatter,4,1
+2025-11-09,Shift-A,CNC-02,Short Shot,6,3
+2025-11-09,Shift-B,CNC-02,Dimensional OOT,4,2
+2025-11-09,Shift-C,CNC-02,Tool Chatter,4,1
+2025-11-09,Shift-A,CNC-03,Tool Chatter,8,4
+2025-11-09,Shift-B,CNC-03,Tool Chatter,9,5
+2025-11-09,Shift-C,CNC-03,Flash/Burr,10,5
+2025-11-09,Shift-A,CNC-04,Short Shot,3,2
+2025-11-09,Shift-B,CNC-04,Surface Sink,5,2
+2025-11-09,Shift-C,CNC-04,Short Shot,9,5
+2025-11-10,Shift-A,IMM-01,Dimensional OOT,11,5
+2025-11-10,Shift-B,IMM-01,Flash/Burr,10,6
+2025-11-10,Shift-C,IMM-01,Flash/Burr,20,10
+2025-11-10,Shift-A,IMM-02,Dimensional OOT,11,4
+2025-11-10,Shift-B,IMM-02,Short Shot,19,8
+2025-11-10,Shift-C,IMM-02,Surface Sink,24,13
+2025-11-10,Shift-A,IMM-03,Tool Chatter,15,5
+2025-11-10,Shift-B,IMM-03,Flash/Burr,17,7
+2025-11-10,Shift-C,IMM-03,Flash/Burr,25,16
+2025-11-10,Shift-A,IMM-04,Dimensional OOT,9,3
+2025-11-10,Shift-B,IMM-04,Tool Chatter,11,6
+2025-11-10,Shift-C,IMM-04,Surface Sink,13,6
+2025-11-10,Shift-A,CNC-01,Dimensional OOT,3,2
+2025-11-10,Shift-B,CNC-01,Flash/Burr,5,3
+2025-11-10,Shift-C,CNC-01,Tool Chatter,8,3
+2025-11-10,Shift-A,CNC-02,Short Shot,4,1
+2025-11-10,Shift-B,CNC-02,Short Shot,3,1
+2025-11-10,Shift-C,CNC-02,Dimensional OOT,6,2
+2025-11-10,Shift-A,CNC-03,Short Shot,18,11
+2025-11-10,Shift-B,CNC-03,Surface Sink,8,3
+2025-11-10,Shift-C,CNC-03,Surface Sink,16,6
+2025-11-10,Shift-A,CNC-04,Short Shot,5,1
+2025-11-10,Shift-B,CNC-04,Flash/Burr,7,3
+2025-11-10,Shift-C,CNC-04,Surface Sink,5,2
+2025-11-11,Shift-A,IMM-01,Dimensional OOT,11,6
+2025-11-11,Shift-B,IMM-01,Surface Sink,18,9
+2025-11-11,Shift-C,IMM-01,Surface Sink,15,5
+2025-11-11,Shift-A,IMM-02,Surface Sink,13,8
+2025-11-11,Shift-B,IMM-02,Flash/Burr,16,5
+2025-11-11,Shift-C,IMM-02,Dimensional OOT,18,5
+2025-11-11,Shift-A,IMM-03,Dimensional OOT,22,13
+2025-11-11,Shift-B,IMM-03,Short Shot,16,6
+2025-11-11,Shift-C,IMM-03,Surface Sink,19,8
+2025-11-11,Shift-A,IMM-04,Tool Chatter,13,4
+2025-11-11,Shift-B,IMM-04,Surface Sink,15,9
+2025-11-11,Shift-C,IMM-04,Flash/Burr,6,3
+2025-11-11,Shift-A,CNC-01,Tool Chatter,4,2
+2025-11-11,Shift-B,CNC-01,Dimensional OOT,6,3
+2025-11-11,Shift-C,CNC-01,Surface Sink,5,2
+2025-11-11,Shift-A,CNC-02,Surface Sink,3,1
+2025-11-11,Shift-B,CNC-02,Surface Sink,3,2
+2025-11-11,Shift-C,CNC-02,Dimensional OOT,3,1
+2025-11-11,Shift-A,CNC-03,Surface Sink,2,1
+2025-11-11,Shift-B,CNC-03,Short Shot,6,2
+2025-11-11,Shift-C,CNC-03,Short Shot,13,7
+2025-11-11,Shift-A,CNC-04,Dimensional OOT,5,2
+2025-11-11,Shift-B,CNC-04,Dimensional OOT,6,2
+2025-11-11,Shift-C,CNC-04,Short Shot,3,1
+2025-11-12,Shift-A,IMM-01,Flash/Burr,12,8
+2025-11-12,Shift-B,IMM-01,Surface Sink,18,8
+2025-11-12,Shift-C,IMM-01,Flash/Burr,11,6
+2025-11-12,Shift-A,IMM-02,Surface Sink,14,6
+2025-11-12,Shift-B,IMM-02,Tool Chatter,13,8
+2025-11-12,Shift-C,IMM-02,Flash/Burr,12,4
+2025-11-12,Shift-A,IMM-03,Dimensional OOT,26,12
+2025-11-12,Shift-B,IMM-03,Flash/Burr,14,8
+2025-11-12,Shift-C,IMM-03,Dimensional OOT,28,8
+2025-11-12,Shift-A,IMM-04,Surface Sink,7,4
+2025-11-12,Shift-B,IMM-04,Flash/Burr,10,3
+2025-11-12,Shift-C,IMM-04,Flash/Burr,9,3
+2025-11-12,Shift-A,CNC-01,Dimensional OOT,5,1
+2025-11-12,Shift-B,CNC-01,Short Shot,6,4
+2025-11-12,Shift-C,CNC-01,Tool Chatter,6,2
+2025-11-12,Shift-A,CNC-02,Flash/Burr,3,2
+2025-11-12,Shift-B,CNC-02,Flash/Burr,2,1
+2025-11-12,Shift-C,CNC-02,Dimensional OOT,4,2
+2025-11-12,Shift-A,CNC-03,Flash/Burr,12,4
+2025-11-12,Shift-B,CNC-03,Surface Sink,7,3
+2025-11-12,Shift-C,CNC-03,Surface Sink,7,3
+2025-11-12,Shift-A,CNC-04,Dimensional OOT,6,2
+2025-11-12,Shift-B,CNC-04,Dimensional OOT,5,2
+2025-11-12,Shift-C,CNC-04,Tool Chatter,5,2
+2025-11-13,Shift-A,IMM-01,Dimensional OOT,20,8
+2025-11-13,Shift-B,IMM-01,Surface Sink,22,14
+2025-11-13,Shift-C,IMM-01,Flash/Burr,12,5
+2025-11-13,Shift-A,IMM-02,Tool Chatter,11,5
+2025-11-13,Shift-B,IMM-02,Surface Sink,17,7
+2025-11-13,Shift-C,IMM-02,Surface Sink,17,5
+2025-11-13,Shift-A,IMM-03,Surface Sink,22,8
+2025-11-13,Shift-B,IMM-03,Tool Chatter,17,5
+2025-11-13,Shift-C,IMM-03,Short Shot,30,15
+2025-11-13,Shift-A,IMM-04,Tool Chatter,9,5
+2025-11-13,Shift-B,IMM-04,Tool Chatter,10,5
+2025-11-13,Shift-C,IMM-04,Dimensional OOT,14,6
+2025-11-13,Shift-A,CNC-01,Short Shot,4,2
+2025-11-13,Shift-B,CNC-01,Dimensional OOT,3,2
+2025-11-13,Shift-C,CNC-01,Flash/Burr,6,3
+2025-11-13,Shift-A,CNC-02,Dimensional OOT,3,2
+2025-11-13,Shift-B,CNC-02,Flash/Burr,4,2
+2025-11-13,Shift-C,CNC-02,Tool Chatter,6,3
+2025-11-13,Shift-A,CNC-03,Dimensional OOT,9,3
+2025-11-13,Shift-B,CNC-03,Short Shot,13,5
+2025-11-13,Shift-C,CNC-03,Dimensional OOT,10,4
+2025-11-13,Shift-A,CNC-04,Short Shot,6,3
+2025-11-13,Shift-B,CNC-04,Short Shot,3,1
+2025-11-13,Shift-C,CNC-04,Flash/Burr,5,3
+2025-11-14,Shift-A,IMM-01,Flash/Burr,12,7
+2025-11-14,Shift-B,IMM-01,Flash/Burr,9,4
+2025-11-14,Shift-C,IMM-01,Flash/Burr,19,12
+2025-11-14,Shift-A,IMM-02,Short Shot,18,8
+2025-11-14,Shift-B,IMM-02,Surface Sink,15,7
+2025-11-14,Shift-C,IMM-02,Tool Chatter,19,12
+2025-11-14,Shift-A,IMM-03,Tool Chatter,15,7
+2025-11-14,Shift-B,IMM-03,Surface Sink,6,3
+2025-11-14,Shift-C,IMM-03,Flash/Burr,13,4
+2025-11-14,Shift-A,IMM-04,Flash/Burr,6,2
+2025-11-14,Shift-B,IMM-04,Dimensional OOT,10,6
+2025-11-14,Shift-C,IMM-04,Flash/Burr,16,9
+2025-11-14,Shift-A,CNC-01,Short Shot,6,3
+2025-11-14,Shift-B,CNC-01,Dimensional OOT,5,2
+2025-11-14,Shift-C,CNC-01,Surface Sink,9,4
+2025-11-14,Shift-A,CNC-02,Tool Chatter,3,1
+2025-11-14,Shift-B,CNC-02,Surface Sink,5,2
+2025-11-14,Shift-C,CNC-02,Short Shot,4,1
+2025-11-14,Shift-A,CNC-03,Short Shot,12,6
+2025-11-14,Shift-B,CNC-03,Dimensional OOT,10,5
+2025-11-14,Shift-C,CNC-03,Dimensional OOT,12,7
+2025-11-14,Shift-A,CNC-04,Tool Chatter,5,1
+2025-11-14,Shift-B,CNC-04,Surface Sink,5,1
+2025-11-14,Shift-C,CNC-04,Tool Chatter,6,3
+2025-11-15,Shift-A,IMM-01,Tool Chatter,12,4
+2025-11-15,Shift-B,IMM-01,Flash/Burr,18,5
+2025-11-15,Shift-C,IMM-01,Surface Sink,16,9
+2025-11-15,Shift-A,IMM-02,Dimensional OOT,15,6
+2025-11-15,Shift-B,IMM-02,Tool Chatter,13,6
+2025-11-15,Shift-C,IMM-02,Short Shot,16,5
+2025-11-15,Shift-A,IMM-03,Dimensional OOT,15,7
+2025-11-15,Shift-B,IMM-03,Tool Chatter,15,4
+2025-11-15,Shift-C,IMM-03,Dimensional OOT,13,5
+2025-11-15,Shift-A,IMM-04,Short Shot,8,5
+2025-11-15,Shift-B,IMM-04,Flash/Burr,4,1
+2025-11-15,Shift-C,IMM-04,Surface Sink,20,11
+2025-11-15,Shift-A,CNC-01,Short Shot,3,2
+2025-11-15,Shift-B,CNC-01,Tool Chatter,4,2
+2025-11-15,Shift-C,CNC-01,Tool Chatter,5,3
+2025-11-15,Shift-A,CNC-02,Dimensional OOT,2,1
+2025-11-15,Shift-B,CNC-02,Flash/Burr,4,1
+2025-11-15,Shift-C,CNC-02,Short Shot,3,1
+2025-11-15,Shift-A,CNC-03,Flash/Burr,8,5
+2025-11-15,Shift-B,CNC-03,Flash/Burr,9,2
+2025-11-15,Shift-C,CNC-03,Tool Chatter,11,6
+2025-11-15,Shift-A,CNC-04,Dimensional OOT,4,1
+2025-11-15,Shift-B,CNC-04,Tool Chatter,6,3
+2025-11-15,Shift-C,CNC-04,Short Shot,5,3
+2025-11-16,Shift-A,IMM-01,Tool Chatter,9,4
+2025-11-16,Shift-B,IMM-01,Short Shot,13,8
+2025-11-16,Shift-C,IMM-01,Short Shot,18,8
+2025-11-16,Shift-A,IMM-02,Surface Sink,17,5
+2025-11-16,Shift-B,IMM-02,Flash/Burr,15,8
+2025-11-16,Shift-C,IMM-02,Dimensional OOT,20,10
+2025-11-16,Shift-A,IMM-03,Tool Chatter,8,3
+2025-11-16,Shift-B,IMM-03,Short Shot,14,5
+2025-11-16,Shift-C,IMM-03,Tool Chatter,18,7
+2025-11-16,Shift-A,IMM-04,Short Shot,13,5
+2025-11-16,Shift-B,IMM-04,Short Shot,15,10
+2025-11-16,Shift-C,IMM-04,Surface Sink,13,5
+2025-11-16,Shift-A,CNC-01,Tool Chatter,3,1
+2025-11-16,Shift-B,CNC-01,Surface Sink,5,3
+2025-11-16,Shift-C,CNC-01,Flash/Burr,5,1
+2025-11-16,Shift-A,CNC-02,Dimensional OOT,4,2
+2025-11-16,Shift-B,CNC-02,Dimensional OOT,6,2
+2025-11-16,Shift-C,CNC-02,Flash/Burr,5,2
+2025-11-16,Shift-A,CNC-03,Dimensional OOT,8,4
+2025-11-16,Shift-B,CNC-03,Short Shot,7,3
+2025-11-16,Shift-C,CNC-03,Short Shot,13,7
+2025-11-16,Shift-A,CNC-04,Short Shot,10,3
+2025-11-16,Shift-B,CNC-04,Surface Sink,4,2
+2025-11-16,Shift-C,CNC-04,Short Shot,6,4
+2025-11-17,Shift-A,IMM-01,Tool Chatter,16,7
+2025-11-17,Shift-B,IMM-01,Short Shot,16,7
+2025-11-17,Shift-C,IMM-01,Tool Chatter,20,8
+2025-11-17,Shift-A,IMM-02,Surface Sink,8,4
+2025-11-17,Shift-B,IMM-02,Tool Chatter,14,5
+2025-11-17,Shift-C,IMM-02,Short Shot,16,5
+2025-11-17,Shift-A,IMM-03,Surface Sink,18,8
+2025-11-17,Shift-B,IMM-03,Tool Chatter,15,8
+2025-11-17,Shift-C,IMM-03,Tool Chatter,33,19
+2025-11-17,Shift-A,IMM-04,Flash/Burr,9,5
+2025-11-17,Shift-B,IMM-04,Flash/Burr,13,5
+2025-11-17,Shift-C,IMM-04,Flash/Burr,10,6
+2025-11-17,Shift-A,CNC-01,Dimensional OOT,5,3
+2025-11-17,Shift-B,CNC-01,Dimensional OOT,4,1
+2025-11-17,Shift-C,CNC-01,Flash/Burr,5,2
+2025-11-17,Shift-A,CNC-02,Tool Chatter,5,1
+2025-11-17,Shift-B,CNC-02,Tool Chatter,3,2
+2025-11-17,Shift-C,CNC-02,Dimensional OOT,6,2
+2025-11-17,Shift-A,CNC-03,Flash/Burr,12,6
+2025-11-17,Shift-B,CNC-03,Short Shot,13,7
+2025-11-17,Shift-C,CNC-03,Flash/Burr,9,6
+2025-11-17,Shift-A,CNC-04,Tool Chatter,4,1
+2025-11-17,Shift-B,CNC-04,Surface Sink,5,2
+2025-11-17,Shift-C,CNC-04,Dimensional OOT,5,2
+2025-11-18,Shift-A,IMM-01,Dimensional OOT,18,11
+2025-11-18,Shift-B,IMM-01,Surface Sink,9,3
+2025-11-18,Shift-C,IMM-01,Dimensional OOT,16,8
+2025-11-18,Shift-A,IMM-02,Flash/Burr,10,3
+2025-11-18,Shift-B,IMM-02,Dimensional OOT,16,7
+2025-11-18,Shift-C,IMM-02,Short Shot,18,5
+2025-11-18,Shift-A,IMM-03,Dimensional OOT,20,9
+2025-11-18,Shift-B,IMM-03,Flash/Burr,11,5
+2025-11-18,Shift-C,IMM-03,Flash/Burr,19,6
+2025-11-18,Shift-A,IMM-04,Short Shot,14,8
+2025-11-18,Shift-B,IMM-04,Dimensional OOT,6,2
+2025-11-18,Shift-C,IMM-04,Flash/Burr,13,4
+2025-11-18,Shift-A,CNC-01,Flash/Burr,4,2
+2025-11-18,Shift-B,CNC-01,Short Shot,2,1
+2025-11-18,Shift-C,CNC-01,Flash/Burr,5,3
+2025-11-18,Shift-A,CNC-02,Dimensional OOT,4,2
+2025-11-18,Shift-B,CNC-02,Tool Chatter,3,2
+2025-11-18,Shift-C,CNC-02,Surface Sink,4,2
+2025-11-18,Shift-A,CNC-03,Dimensional OOT,10,5
+2025-11-18,Shift-B,CNC-03,Tool Chatter,9,5
+2025-11-18,Shift-C,CNC-03,Short Shot,11,6
+2025-11-18,Shift-A,CNC-04,Dimensional OOT,4,2
+2025-11-18,Shift-B,CNC-04,Flash/Burr,3,2
+2025-11-18,Shift-C,CNC-04,Dimensional OOT,4,3
+2025-11-19,Shift-A,IMM-01,Short Shot,18,5
+2025-11-19,Shift-B,IMM-01,Surface Sink,21,9
+2025-11-19,Shift-C,IMM-01,Flash/Burr,14,6
+2025-11-19,Shift-A,IMM-02,Short Shot,8,5
+2025-11-19,Shift-B,IMM-02,Short Shot,10,5
+2025-11-19,Shift-C,IMM-02,Short Shot,22,14
+2025-11-19,Shift-A,IMM-03,Dimensional OOT,14,9
+2025-11-19,Shift-B,IMM-03,Short Shot,17,6
+2025-11-19,Shift-C,IMM-03,Surface Sink,21,12
+2025-11-19,Shift-A,IMM-04,Short Shot,4,2
+2025-11-19,Shift-B,IMM-04,Tool Chatter,12,7
+2025-11-19,Shift-C,IMM-04,Tool Chatter,13,3
+2025-11-19,Shift-A,CNC-01,Short Shot,6,2
+2025-11-19,Shift-B,CNC-01,Flash/Burr,8,4
+2025-11-19,Shift-C,CNC-01,Tool Chatter,5,2
+2025-11-19,Shift-A,CNC-02,Short Shot,2,1
+2025-11-19,Shift-B,CNC-02,Tool Chatter,5,2
+2025-11-19,Shift-C,CNC-02,Dimensional OOT,2,1
+2025-11-19,Shift-A,CNC-03,Short Shot,9,4
+2025-11-19,Shift-B,CNC-03,Dimensional OOT,10,4
+2025-11-19,Shift-C,CNC-03,Dimensional OOT,14,4
+2025-11-19,Shift-A,CNC-04,Surface Sink,5,3
+2025-11-19,Shift-B,CNC-04,Flash/Burr,6,3
+2025-11-19,Shift-C,CNC-04,Dimensional OOT,7,2
+2025-11-20,Shift-A,IMM-01,Tool Chatter,14,5
+2025-11-20,Shift-B,IMM-01,Short Shot,14,6
+2025-11-20,Shift-C,IMM-01,Dimensional OOT,20,7
+2025-11-20,Shift-A,IMM-02,Dimensional OOT,18,8
+2025-11-20,Shift-B,IMM-02,Dimensional OOT,20,6
+2025-11-20,Shift-C,IMM-02,Tool Chatter,14,6
+2025-11-20,Shift-A,IMM-03,Dimensional OOT,20,11
+2025-11-20,Shift-B,IMM-03,Dimensional OOT,21,9
+2025-11-20,Shift-C,IMM-03,Dimensional OOT,30,11
+2025-11-20,Shift-A,IMM-04,Dimensional OOT,13,6
+2025-11-20,Shift-B,IMM-04,Flash/Burr,7,2
+2025-11-20,Shift-C,IMM-04,Surface Sink,10,3
+2025-11-20,Shift-A,CNC-01,Surface Sink,4,1
+2025-11-20,Shift-B,CNC-01,Tool Chatter,2,1
+2025-11-20,Shift-C,CNC-01,Short Shot,5,2
+2025-11-20,Shift-A,CNC-02,Surface Sink,2,1
+2025-11-20,Shift-B,CNC-02,Dimensional OOT,4,2
+2025-11-20,Shift-C,CNC-02,Surface Sink,4,2
+2025-11-20,Shift-A,CNC-03,Flash/Burr,12,7
+2025-11-20,Shift-B,CNC-03,Flash/Burr,13,7
+2025-11-20,Shift-C,CNC-03,Short Shot,12,5
+2025-11-20,Shift-A,CNC-04,Dimensional OOT,6,2
+2025-11-20,Shift-B,CNC-04,Tool Chatter,6,3
+2025-11-20,Shift-C,CNC-04,Flash/Burr,6,2
+2025-11-21,Shift-A,IMM-01,Short Shot,16,8
+2025-11-21,Shift-B,IMM-01,Dimensional OOT,16,6
+2025-11-21,Shift-C,IMM-01,Flash/Burr,13,7
+2025-11-21,Shift-A,IMM-02,Surface Sink,16,6
+2025-11-21,Shift-B,IMM-02,Tool Chatter,14,6
+2025-11-21,Shift-C,IMM-02,Flash/Burr,25,9
+2025-11-21,Shift-A,IMM-03,Dimensional OOT,7,4
+2025-11-21,Shift-B,IMM-03,Flash/Burr,19,12
+2025-11-21,Shift-C,IMM-03,Surface Sink,22,14
+2025-11-21,Shift-A,IMM-04,Dimensional OOT,9,5
+2025-11-21,Shift-B,IMM-04,Dimensional OOT,12,4
+2025-11-21,Shift-C,IMM-04,Dimensional OOT,15,7
+2025-11-21,Shift-A,CNC-01,Surface Sink,5,3
+2025-11-21,Shift-B,CNC-01,Tool Chatter,6,3
+2025-11-21,Shift-C,CNC-01,Short Shot,5,2
+2025-11-21,Shift-A,CNC-02,Surface Sink,2,1
+2025-11-21,Shift-B,CNC-02,Short Shot,5,3
+2025-11-21,Shift-C,CNC-02,Tool Chatter,5,2
+2025-11-21,Shift-A,CNC-03,Surface Sink,9,5
+2025-11-21,Shift-B,CNC-03,Surface Sink,14,4
+2025-11-21,Shift-C,CNC-03,Surface Sink,11,5
+2025-11-21,Shift-A,CNC-04,Flash/Burr,5,2
+2025-11-21,Shift-B,CNC-04,Tool Chatter,4,2
+2025-11-21,Shift-C,CNC-04,Surface Sink,5,2
+2025-11-22,Shift-A,IMM-01,Tool Chatter,12,5
+2025-11-22,Shift-B,IMM-01,Short Shot,19,12
+2025-11-22,Shift-C,IMM-01,Surface Sink,18,5
+2025-11-22,Shift-A,IMM-02,Tool Chatter,5,1
+2025-11-22,Shift-B,IMM-02,Short Shot,15,5
+2025-11-22,Shift-C,IMM-02,Short Shot,21,11
+2025-11-22,Shift-A,IMM-03,Flash/Burr,25,13
+2025-11-22,Shift-B,IMM-03,Surface Sink,22,6
+2025-11-22,Shift-C,IMM-03,Tool Chatter,22,10
+2025-11-22,Shift-A,IMM-04,Short Shot,5,2
+2025-11-22,Shift-B,IMM-04,Tool Chatter,10,6
+2025-11-22,Shift-C,IMM-04,Dimensional OOT,17,6
+2025-11-22,Shift-A,CNC-01,Flash/Burr,3,1
+2025-11-22,Shift-B,CNC-01,Surface Sink,7,3
+2025-11-22,Shift-C,CNC-01,Surface Sink,4,2
+2025-11-22,Shift-A,CNC-02,Flash/Burr,4,2
+2025-11-22,Shift-B,CNC-02,Dimensional OOT,5,2
+2025-11-22,Shift-C,CNC-02,Surface Sink,5,3
+2025-11-22,Shift-A,CNC-03,Short Shot,8,5
+2025-11-22,Shift-B,CNC-03,Dimensional OOT,6,3
+2025-11-22,Shift-C,CNC-03,Surface Sink,7,3
+2025-11-22,Shift-A,CNC-04,Tool Chatter,4,2
+2025-11-22,Shift-B,CNC-04,Tool Chatter,6,3
+2025-11-22,Shift-C,CNC-04,Flash/Burr,5,2
+2025-11-23,Shift-A,IMM-01,Tool Chatter,19,9
+2025-11-23,Shift-B,IMM-01,Dimensional OOT,18,6
+2025-11-23,Shift-C,IMM-01,Flash/Burr,13,6
+2025-11-23,Shift-A,IMM-02,Flash/Burr,20,6
+2025-11-23,Shift-B,IMM-02,Flash/Burr,18,11
+2025-11-23,Shift-C,IMM-02,Flash/Burr,17,7
+2025-11-23,Shift-A,IMM-03,Dimensional OOT,14,5
+2025-11-23,Shift-B,IMM-03,Tool Chatter,17,6
+2025-11-23,Shift-C,IMM-03,Short Shot,16,6
+2025-11-23,Shift-A,IMM-04,Short Shot,13,8
+2025-11-23,Shift-B,IMM-04,Surface Sink,5,1
+2025-11-23,Shift-C,IMM-04,Surface Sink,13,4
+2025-11-23,Shift-A,CNC-01,Short Shot,4,2
+2025-11-23,Shift-B,CNC-01,Dimensional OOT,6,3
+2025-11-23,Shift-C,CNC-01,Tool Chatter,4,1
+2025-11-23,Shift-A,CNC-02,Surface Sink,2,1
+2025-11-23,Shift-B,CNC-02,Tool Chatter,3,1
+2025-11-23,Shift-C,CNC-02,Dimensional OOT,4,1
+2025-11-23,Shift-A,CNC-03,Short Shot,11,7
+2025-11-23,Shift-B,CNC-03,Surface Sink,9,5
+2025-11-23,Shift-C,CNC-03,Flash/Burr,7,3
+2025-11-23,Shift-A,CNC-04,Short Shot,7,3
+2025-11-23,Shift-B,CNC-04,Dimensional OOT,6,2
+2025-11-23,Shift-C,CNC-04,Dimensional OOT,7,3
+2025-11-24,Shift-A,IMM-01,Dimensional OOT,13,7
+2025-11-24,Shift-B,IMM-01,Dimensional OOT,18,9
+2025-11-24,Shift-C,IMM-01,Tool Chatter,17,7
+2025-11-24,Shift-A,IMM-02,Flash/Burr,8,4
+2025-11-24,Shift-B,IMM-02,Dimensional OOT,14,6
+2025-11-24,Shift-C,IMM-02,Flash/Burr,13,7
+2025-11-24,Shift-A,IMM-03,Tool Chatter,27,7
+2025-11-24,Shift-B,IMM-03,Tool Chatter,17,5
+2025-11-24,Shift-C,IMM-03,Tool Chatter,18,5
+2025-11-24,Shift-A,IMM-04,Flash/Burr,8,2
+2025-11-24,Shift-B,IMM-04,Surface Sink,8,3
+2025-11-24,Shift-C,IMM-04,Short Shot,13,6
+2025-11-24,Shift-A,CNC-01,Surface Sink,3,1
+2025-11-24,Shift-B,CNC-01,Short Shot,5,2
+2025-11-24,Shift-C,CNC-01,Short Shot,5,1
+2025-11-24,Shift-A,CNC-02,Dimensional OOT,4,1
+2025-11-24,Shift-B,CNC-02,Flash/Burr,6,3
+2025-11-24,Shift-C,CNC-02,Flash/Burr,4,1
+2025-11-24,Shift-A,CNC-03,Short Shot,10,4
+2025-11-24,Shift-B,CNC-03,Dimensional OOT,9,3
+2025-11-24,Shift-C,CNC-03,Short Shot,19,5
+2025-11-24,Shift-A,CNC-04,Short Shot,6,2
+2025-11-24,Shift-B,CNC-04,Short Shot,7,4
+2025-11-24,Shift-C,CNC-04,Short Shot,6,2
+2025-11-25,Shift-A,IMM-01,Tool Chatter,8,5
+2025-11-25,Shift-B,IMM-01,Short Shot,20,11
+2025-11-25,Shift-C,IMM-01,Tool Chatter,13,5
+2025-11-25,Shift-A,IMM-02,Short Shot,9,5
+2025-11-25,Shift-B,IMM-02,Flash/Burr,16,9
+2025-11-25,Shift-C,IMM-02,Tool Chatter,16,9
+2025-11-25,Shift-A,IMM-03,Dimensional OOT,14,6
+2025-11-25,Shift-B,IMM-03,Surface Sink,17,5
+2025-11-25,Shift-C,IMM-03,Dimensional OOT,20,10
+2025-11-25,Shift-A,IMM-04,Short Shot,7,3
+2025-11-25,Shift-B,IMM-04,Surface Sink,17,9
+2025-11-25,Shift-C,IMM-04,Tool Chatter,9,3
+2025-11-25,Shift-A,CNC-01,Short Shot,4,2
+2025-11-25,Shift-B,CNC-01,Short Shot,5,2
+2025-11-25,Shift-C,CNC-01,Surface Sink,3,1
+2025-11-25,Shift-A,CNC-02,Surface Sink,4,1
+2025-11-25,Shift-B,CNC-02,Flash/Burr,4,2
+2025-11-25,Shift-C,CNC-02,Short Shot,6,3
+2025-11-25,Shift-A,CNC-03,Surface Sink,10,6
+2025-11-25,Shift-B,CNC-03,Surface Sink,10,3
+2025-11-25,Shift-C,CNC-03,Tool Chatter,10,6
+2025-11-25,Shift-A,CNC-04,Tool Chatter,4,1
+2025-11-25,Shift-B,CNC-04,Dimensional OOT,7,3
+2025-11-25,Shift-C,CNC-04,Short Shot,6,3
+2025-11-26,Shift-A,IMM-01,Surface Sink,13,6
+2025-11-26,Shift-B,IMM-01,Flash/Burr,19,11
+2025-11-26,Shift-C,IMM-01,Tool Chatter,14,6
+2025-11-26,Shift-A,IMM-02,Tool Chatter,14,6
+2025-11-26,Shift-B,IMM-02,Surface Sink,24,15
+2025-11-26,Shift-C,IMM-02,Tool Chatter,17,6
+2025-11-26,Shift-A,IMM-03,Surface Sink,18,9
+2025-11-26,Shift-B,IMM-03,Surface Sink,17,4
+2025-11-26,Shift-C,IMM-03,Dimensional OOT,23,8
+2025-11-26,Shift-A,IMM-04,Flash/Burr,7,2
+2025-11-26,Shift-B,IMM-04,Dimensional OOT,17,8
+2025-11-26,Shift-C,IMM-04,Dimensional OOT,16,7
+2025-11-26,Shift-A,CNC-01,Surface Sink,5,2
+2025-11-26,Shift-B,CNC-01,Tool Chatter,5,3
+2025-11-26,Shift-C,CNC-01,Short Shot,3,1
+2025-11-26,Shift-A,CNC-02,Dimensional OOT,5,3
+2025-11-26,Shift-B,CNC-02,Surface Sink,3,1
+2025-11-26,Shift-C,CNC-02,Tool Chatter,6,3
+2025-11-26,Shift-A,CNC-03,Flash/Burr,5,2
+2025-11-26,Shift-B,CNC-03,Dimensional OOT,8,3
+2025-11-26,Shift-C,CNC-03,Surface Sink,10,3
+2025-11-26,Shift-A,CNC-04,Surface Sink,4,2
+2025-11-26,Shift-B,CNC-04,Dimensional OOT,7,3
+2025-11-26,Shift-C,CNC-04,Dimensional OOT,8,5
+2025-11-27,Shift-A,IMM-01,Surface Sink,19,8
+2025-11-27,Shift-B,IMM-01,Dimensional OOT,11,3
+2025-11-27,Shift-C,IMM-01,Surface Sink,15,4
+2025-11-27,Shift-A,IMM-02,Short Shot,17,8
+2025-11-27,Shift-B,IMM-02,Flash/Burr,23,14
+2025-11-27,Shift-C,IMM-02,Flash/Burr,22,8
+2025-11-27,Shift-A,IMM-03,Flash/Burr,23,13
+2025-11-27,Shift-B,IMM-03,Short Shot,19,7
+2025-11-27,Shift-C,IMM-03,Dimensional OOT,18,10
+2025-11-27,Shift-A,IMM-04,Flash/Burr,8,3
+2025-11-27,Shift-B,IMM-04,Surface Sink,9,3
+2025-11-27,Shift-C,IMM-04,Surface Sink,7,2
+2025-11-27,Shift-A,CNC-01,Dimensional OOT,5,2
+2025-11-27,Shift-B,CNC-01,Flash/Burr,5,2
+2025-11-27,Shift-C,CNC-01,Short Shot,4,2
+2025-11-27,Shift-A,CNC-02,Surface Sink,5,3
+2025-11-27,Shift-B,CNC-02,Surface Sink,3,2
+2025-11-27,Shift-C,CNC-02,Tool Chatter,4,2
+2025-11-27,Shift-A,CNC-03,Surface Sink,13,8
+2025-11-27,Shift-B,CNC-03,Surface Sink,13,6
+2025-11-27,Shift-C,CNC-03,Dimensional OOT,8,4
+2025-11-27,Shift-A,CNC-04,Tool Chatter,6,4
+2025-11-27,Shift-B,CNC-04,Surface Sink,8,4
+2025-11-27,Shift-C,CNC-04,Surface Sink,7,3
+2025-11-28,Shift-A,IMM-01,Flash/Burr,11,3
+2025-11-28,Shift-B,IMM-01,Surface Sink,11,6
+2025-11-28,Shift-C,IMM-01,Dimensional OOT,18,12
+2025-11-28,Shift-A,IMM-02,Short Shot,11,4
+2025-11-28,Shift-B,IMM-02,Flash/Burr,16,9
+2025-11-28,Shift-C,IMM-02,Short Shot,21,13
+2025-11-28,Shift-A,IMM-03,Tool Chatter,27,16
+2025-11-28,Shift-B,IMM-03,Dimensional OOT,22,7
+2025-11-28,Shift-C,IMM-03,Flash/Burr,17,10
+2025-11-28,Shift-A,IMM-04,Short Shot,7,2
+2025-11-28,Shift-B,IMM-04,Dimensional OOT,12,4
+2025-11-28,Shift-C,IMM-04,Dimensional OOT,9,3
+2025-11-28,Shift-A,CNC-01,Dimensional OOT,4,1
+2025-11-28,Shift-B,CNC-01,Tool Chatter,3,1
+2025-11-28,Shift-C,CNC-01,Short Shot,5,3
+2025-11-28,Shift-A,CNC-02,Tool Chatter,5,3
+2025-11-28,Shift-B,CNC-02,Dimensional OOT,4,1
+2025-11-28,Shift-C,CNC-02,Short Shot,3,2
+2025-11-28,Shift-A,CNC-03,Short Shot,3,2
+2025-11-28,Shift-B,CNC-03,Flash/Burr,11,4
+2025-11-28,Shift-C,CNC-03,Tool Chatter,12,6
+2025-11-28,Shift-A,CNC-04,Tool Chatter,6,4
+2025-11-28,Shift-B,CNC-04,Short Shot,5,2
+2025-11-28,Shift-C,CNC-04,Short Shot,7,2
+2025-11-29,Shift-A,IMM-01,Short Shot,19,5
+2025-11-29,Shift-B,IMM-01,Tool Chatter,16,6
+2025-11-29,Shift-C,IMM-01,Short Shot,18,8
+2025-11-29,Shift-A,IMM-02,Surface Sink,8,3
+2025-11-29,Shift-B,IMM-02,Short Shot,21,13
+2025-11-29,Shift-C,IMM-02,Short Shot,16,9
+2025-11-29,Shift-A,IMM-03,Dimensional OOT,18,9
+2025-11-29,Shift-B,IMM-03,Dimensional OOT,27,12
+2025-11-29,Shift-C,IMM-03,Short Shot,25,15
+2025-11-29,Shift-A,IMM-04,Tool Chatter,13,4
+2025-11-29,Shift-B,IMM-04,Short Shot,9,3
+2025-11-29,Shift-C,IMM-04,Tool Chatter,10,6
+2025-11-29,Shift-A,CNC-01,Short Shot,4,2
+2025-11-29,Shift-B,CNC-01,Short Shot,5,2
+2025-11-29,Shift-C,CNC-01,Short Shot,4,1
+2025-11-29,Shift-A,CNC-02,Surface Sink,1,0
+2025-11-29,Shift-B,CNC-02,Surface Sink,3,2
+2025-11-29,Shift-C,CNC-02,Dimensional OOT,4,1
+2025-11-29,Shift-A,CNC-03,Flash/Burr,3,1
+2025-11-29,Shift-B,CNC-03,Dimensional OOT,5,3
+2025-11-29,Shift-C,CNC-03,Tool Chatter,11,7
+2025-11-29,Shift-A,CNC-04,Tool Chatter,7,3
+2025-11-29,Shift-B,CNC-04,Tool Chatter,2,1
+2025-11-29,Shift-C,CNC-04,Dimensional OOT,8,4
+2025-11-30,Shift-A,IMM-01,Tool Chatter,8,3
+2025-11-30,Shift-B,IMM-01,Short Shot,14,4
+2025-11-30,Shift-C,IMM-01,Short Shot,19,9
+2025-11-30,Shift-A,IMM-02,Flash/Burr,14,5
+2025-11-30,Shift-B,IMM-02,Short Shot,17,9
+2025-11-30,Shift-C,IMM-02,Short Shot,22,10
+2025-11-30,Shift-A,IMM-03,Surface Sink,18,7
+2025-11-30,Shift-B,IMM-03,Surface Sink,11,3
+2025-11-30,Shift-C,IMM-03,Tool Chatter,13,7
+2025-11-30,Shift-A,IMM-04,Dimensional OOT,11,3
+2025-11-30,Shift-B,IMM-04,Dimensional OOT,10,6
+2025-11-30,Shift-C,IMM-04,Tool Chatter,16,9
+2025-11-30,Shift-A,CNC-01,Short Shot,3,1
+2025-11-30,Shift-B,CNC-01,Dimensional OOT,5,2
+2025-11-30,Shift-C,CNC-01,Short Shot,5,3
+2025-11-30,Shift-A,CNC-02,Surface Sink,4,1
+2025-11-30,Shift-B,CNC-02,Short Shot,5,2
+2025-11-30,Shift-C,CNC-02,Dimensional OOT,4,1
+2025-11-30,Shift-A,CNC-03,Tool Chatter,13,8
+2025-11-30,Shift-B,CNC-03,Tool Chatter,11,3
+2025-11-30,Shift-C,CNC-03,Flash/Burr,11,5
+2025-11-30,Shift-A,CNC-04,Dimensional OOT,4,1
+2025-11-30,Shift-B,CNC-04,Surface Sink,5,1
+2025-11-30,Shift-C,CNC-04,Flash/Burr,6,3
+2025-12-01,Shift-A,IMM-01,Dimensional OOT,24,8
+2025-12-01,Shift-B,IMM-01,Dimensional OOT,15,6
+2025-12-01,Shift-C,IMM-01,Tool Chatter,12,4
+2025-12-01,Shift-A,IMM-02,Dimensional OOT,14,4
+2025-12-01,Shift-B,IMM-02,Short Shot,7,3
+2025-12-01,Shift-C,IMM-02,Dimensional OOT,18,7
+2025-12-01,Shift-A,IMM-03,Surface Sink,20,12
+2025-12-01,Shift-B,IMM-03,Dimensional OOT,16,10
+2025-12-01,Shift-C,IMM-03,Tool Chatter,17,7
+2025-12-01,Shift-A,IMM-04,Short Shot,10,3
+2025-12-01,Shift-B,IMM-04,Tool Chatter,8,4
+2025-12-01,Shift-C,IMM-04,Tool Chatter,12,5
+2025-12-01,Shift-A,CNC-01,Flash/Burr,3,1
+2025-12-01,Shift-B,CNC-01,Flash/Burr,4,2
+2025-12-01,Shift-C,CNC-01,Surface Sink,5,2
+2025-12-01,Shift-A,CNC-02,Dimensional OOT,4,1
+2025-12-01,Shift-B,CNC-02,Flash/Burr,3,1
+2025-12-01,Shift-C,CNC-02,Short Shot,5,3
+2025-12-01,Shift-A,CNC-03,Surface Sink,4,3
+2025-12-01,Shift-B,CNC-03,Tool Chatter,14,6
+2025-12-01,Shift-C,CNC-03,Short Shot,13,5
+2025-12-01,Shift-A,CNC-04,Short Shot,7,2
+2025-12-01,Shift-B,CNC-04,Surface Sink,8,3
+2025-12-01,Shift-C,CNC-04,Flash/Burr,5,3
+2025-12-02,Shift-A,IMM-01,Short Shot,19,6
+2025-12-02,Shift-B,IMM-01,Short Shot,16,9
+2025-12-02,Shift-C,IMM-01,Surface Sink,18,9
+2025-12-02,Shift-A,IMM-02,Flash/Burr,17,6
+2025-12-02,Shift-B,IMM-02,Short Shot,20,12
+2025-12-02,Shift-C,IMM-02,Short Shot,23,14
+2025-12-02,Shift-A,IMM-03,Surface Sink,12,6
+2025-12-02,Shift-B,IMM-03,Short Shot,26,17
+2025-12-02,Shift-C,IMM-03,Flash/Burr,10,3
+2025-12-02,Shift-A,IMM-04,Flash/Burr,11,3
+2025-12-02,Shift-B,IMM-04,Short Shot,10,6
+2025-12-02,Shift-C,IMM-04,Short Shot,12,8
+2025-12-02,Shift-A,CNC-01,Surface Sink,5,3
+2025-12-02,Shift-B,CNC-01,Tool Chatter,5,3
+2025-12-02,Shift-C,CNC-01,Short Shot,7,2
+2025-12-02,Shift-A,CNC-02,Tool Chatter,3,1
+2025-12-02,Shift-B,CNC-02,Tool Chatter,4,1
+2025-12-02,Shift-C,CNC-02,Surface Sink,4,2
+2025-12-02,Shift-A,CNC-03,Surface Sink,11,5
+2025-12-02,Shift-B,CNC-03,Surface Sink,8,2
+2025-12-02,Shift-C,CNC-03,Flash/Burr,13,7
+2025-12-02,Shift-A,CNC-04,Dimensional OOT,3,2
+2025-12-02,Shift-B,CNC-04,Surface Sink,4,2
+2025-12-02,Shift-C,CNC-04,Flash/Burr,8,3
+2025-12-03,Shift-A,IMM-01,Surface Sink,16,8
+2025-12-03,Shift-B,IMM-01,Tool Chatter,15,4
+2025-12-03,Shift-C,IMM-01,Surface Sink,21,7
+2025-12-03,Shift-A,IMM-02,Surface Sink,26,11
+2025-12-03,Shift-B,IMM-02,Flash/Burr,16,6
+2025-12-03,Shift-C,IMM-02,Short Shot,20,10
+2025-12-03,Shift-A,IMM-03,Surface Sink,14,6
+2025-12-03,Shift-B,IMM-03,Dimensional OOT,21,12
+2025-12-03,Shift-C,IMM-03,Dimensional OOT,22,9
+2025-12-03,Shift-A,IMM-04,Flash/Burr,8,5
+2025-12-03,Shift-B,IMM-04,Flash/Burr,12,4
+2025-12-03,Shift-C,IMM-04,Dimensional OOT,8,5
+2025-12-03,Shift-A,CNC-01,Surface Sink,4,2
+2025-12-03,Shift-B,CNC-01,Dimensional OOT,5,3
+2025-12-03,Shift-C,CNC-01,Flash/Burr,5,3
+2025-12-03,Shift-A,CNC-02,Flash/Burr,4,2
+2025-12-03,Shift-B,CNC-02,Dimensional OOT,4,2
+2025-12-03,Shift-C,CNC-02,Dimensional OOT,3,2
+2025-12-03,Shift-A,CNC-03,Tool Chatter,9,5
+2025-12-03,Shift-B,CNC-03,Dimensional OOT,10,5
+2025-12-03,Shift-C,CNC-03,Dimensional OOT,10,5
+2025-12-03,Shift-A,CNC-04,Tool Chatter,8,5
+2025-12-03,Shift-B,CNC-04,Short Shot,5,3
+2025-12-03,Shift-C,CNC-04,Surface Sink,10,3
+2025-12-04,Shift-A,IMM-01,Flash/Burr,9,5
+2025-12-04,Shift-B,IMM-01,Flash/Burr,19,11
+2025-12-04,Shift-C,IMM-01,Dimensional OOT,16,6
+2025-12-04,Shift-A,IMM-02,Surface Sink,12,6
+2025-12-04,Shift-B,IMM-02,Short Shot,16,6
+2025-12-04,Shift-C,IMM-02,Tool Chatter,17,10
+2025-12-04,Shift-A,IMM-03,Surface Sink,11,3
+2025-12-04,Shift-B,IMM-03,Dimensional OOT,24,14
+2025-12-04,Shift-C,IMM-03,Flash/Burr,24,11
+2025-12-04,Shift-A,IMM-04,Dimensional OOT,11,6
+2025-12-04,Shift-B,IMM-04,Surface Sink,12,5
+2025-12-04,Shift-C,IMM-04,Surface Sink,12,7
+2025-12-04,Shift-A,CNC-01,Surface Sink,4,2
+2025-12-04,Shift-B,CNC-01,Flash/Burr,4,2
+2025-12-04,Shift-C,CNC-01,Flash/Burr,3,2
+2025-12-04,Shift-A,CNC-02,Dimensional OOT,4,2
+2025-12-04,Shift-B,CNC-02,Surface Sink,2,1
+2025-12-04,Shift-C,CNC-02,Dimensional OOT,3,2
+2025-12-04,Shift-A,CNC-03,Flash/Burr,9,3
+2025-12-04,Shift-B,CNC-03,Dimensional OOT,12,8
+2025-12-04,Shift-C,CNC-03,Flash/Burr,12,6
+2025-12-04,Shift-A,CNC-04,Surface Sink,8,5
+2025-12-04,Shift-B,CNC-04,Short Shot,6,2
+2025-12-04,Shift-C,CNC-04,Flash/Burr,5,3
+2025-12-05,Shift-A,IMM-01,Short Shot,19,5
+2025-12-05,Shift-B,IMM-01,Short Shot,15,9
+2025-12-05,Shift-C,IMM-01,Short Shot,18,8
+2025-12-05,Shift-A,IMM-02,Tool Chatter,14,4
+2025-12-05,Shift-B,IMM-02,Tool Chatter,8,3
+2025-12-05,Shift-C,IMM-02,Tool Chatter,13,5
+2025-12-05,Shift-A,IMM-03,Surface Sink,19,12
+2025-12-05,Shift-B,IMM-03,Surface Sink,13,5
+2025-12-05,Shift-C,IMM-03,Dimensional OOT,18,7
+2025-12-05,Shift-A,IMM-04,Dimensional OOT,12,4
+2025-12-05,Shift-B,IMM-04,Surface Sink,19,9
+2025-12-05,Shift-C,IMM-04,Tool Chatter,17,5
+2025-12-05,Shift-A,CNC-01,Short Shot,4,1
+2025-12-05,Shift-B,CNC-01,Tool Chatter,6,2
+2025-12-05,Shift-C,CNC-01,Flash/Burr,5,3
+2025-12-05,Shift-A,CNC-02,Flash/Burr,4,2
+2025-12-05,Shift-B,CNC-02,Dimensional OOT,3,1
+2025-12-05,Shift-C,CNC-02,Flash/Burr,3,2
+2025-12-05,Shift-A,CNC-03,Flash/Burr,14,7
+2025-12-05,Shift-B,CNC-03,Dimensional OOT,15,8
+2025-12-05,Shift-C,CNC-03,Surface Sink,5,2
+2025-12-05,Shift-A,CNC-04,Tool Chatter,4,1
+2025-12-05,Shift-B,CNC-04,Flash/Burr,5,2
+2025-12-05,Shift-C,CNC-04,Flash/Burr,8,3
+2025-12-06,Shift-A,IMM-01,Dimensional OOT,13,5
+2025-12-06,Shift-B,IMM-01,Short Shot,7,3
+2025-12-06,Shift-C,IMM-01,Surface Sink,22,14
+2025-12-06,Shift-A,IMM-02,Dimensional OOT,10,6
+2025-12-06,Shift-B,IMM-02,Surface Sink,20,11
+2025-12-06,Shift-C,IMM-02,Short Shot,14,5
+2025-12-06,Shift-A,IMM-03,Short Shot,11,3
+2025-12-06,Shift-B,IMM-03,Flash/Burr,15,7
+2025-12-06,Shift-C,IMM-03,Flash/Burr,16,9
+2025-12-06,Shift-A,IMM-04,Short Shot,8,2
+2025-12-06,Shift-B,IMM-04,Short Shot,9,2
+2025-12-06,Shift-C,IMM-04,Surface Sink,12,3
+2025-12-06,Shift-A,CNC-01,Surface Sink,6,3
+2025-12-06,Shift-B,CNC-01,Flash/Burr,6,2
+2025-12-06,Shift-C,CNC-01,Tool Chatter,5,2
+2025-12-06,Shift-A,CNC-02,Short Shot,5,2
+2025-12-06,Shift-B,CNC-02,Flash/Burr,4,2
+2025-12-06,Shift-C,CNC-02,Flash/Burr,5,1
+2025-12-06,Shift-A,CNC-03,Dimensional OOT,10,6
+2025-12-06,Shift-B,CNC-03,Dimensional OOT,12,8
+2025-12-06,Shift-C,CNC-03,Flash/Burr,12,4
+2025-12-06,Shift-A,CNC-04,Tool Chatter,6,3
+2025-12-06,Shift-B,CNC-04,Surface Sink,6,2
+2025-12-06,Shift-C,CNC-04,Tool Chatter,9,3
+2025-12-07,Shift-A,IMM-01,Tool Chatter,14,7
+2025-12-07,Shift-B,IMM-01,Flash/Burr,11,3
+2025-12-07,Shift-C,IMM-01,Dimensional OOT,22,8
+2025-12-07,Shift-A,IMM-02,Short Shot,14,9
+2025-12-07,Shift-B,IMM-02,Short Shot,8,4
+2025-12-07,Shift-C,IMM-02,Flash/Burr,12,7
+2025-12-07,Shift-A,IMM-03,Surface Sink,23,15
+2025-12-07,Shift-B,IMM-03,Short Shot,19,10
+2025-12-07,Shift-C,IMM-03,Tool Chatter,20,10
+2025-12-07,Shift-A,IMM-04,Tool Chatter,9,6
+2025-12-07,Shift-B,IMM-04,Surface Sink,7,4
+2025-12-07,Shift-C,IMM-04,Short Shot,11,4
+2025-12-07,Shift-A,CNC-01,Dimensional OOT,6,3
+2025-12-07,Shift-B,CNC-01,Tool Chatter,5,3
+2025-12-07,Shift-C,CNC-01,Dimensional OOT,7,4
+2025-12-07,Shift-A,CNC-02,Flash/Burr,6,2
+2025-12-07,Shift-B,CNC-02,Flash/Burr,4,1
+2025-12-07,Shift-C,CNC-02,Dimensional OOT,5,2
+2025-12-07,Shift-A,CNC-03,Dimensional OOT,6,2
+2025-12-07,Shift-B,CNC-03,Surface Sink,9,6
+2025-12-07,Shift-C,CNC-03,Short Shot,13,5
+2025-12-07,Shift-A,CNC-04,Flash/Burr,2,1
+2025-12-07,Shift-B,CNC-04,Surface Sink,7,3
+2025-12-07,Shift-C,CNC-04,Surface Sink,8,3
+2025-12-08,Shift-A,IMM-01,Dimensional OOT,17,8
+2025-12-08,Shift-B,IMM-01,Tool Chatter,20,6
+2025-12-08,Shift-C,IMM-01,Tool Chatter,14,6
+2025-12-08,Shift-A,IMM-02,Dimensional OOT,17,5
+2025-12-08,Shift-B,IMM-02,Tool Chatter,13,8
+2025-12-08,Shift-C,IMM-02,Short Shot,12,7
+2025-12-08,Shift-A,IMM-03,Short Shot,21,7
+2025-12-08,Shift-B,IMM-03,Surface Sink,16,8
+2025-12-08,Shift-C,IMM-03,Short Shot,23,11
+2025-12-08,Shift-A,IMM-04,Tool Chatter,8,3
+2025-12-08,Shift-B,IMM-04,Short Shot,12,4
+2025-12-08,Shift-C,IMM-04,Flash/Burr,13,6
+2025-12-08,Shift-A,CNC-01,Surface Sink,4,2
+2025-12-08,Shift-B,CNC-01,Tool Chatter,3,2
+2025-12-08,Shift-C,CNC-01,Tool Chatter,4,2
+2025-12-08,Shift-A,CNC-02,Short Shot,4,2
+2025-12-08,Shift-B,CNC-02,Short Shot,4,1
+2025-12-08,Shift-C,CNC-02,Short Shot,5,2
+2025-12-08,Shift-A,CNC-03,Tool Chatter,9,5
+2025-12-08,Shift-B,CNC-03,Dimensional OOT,10,4
+2025-12-08,Shift-C,CNC-03,Tool Chatter,12,6
+2025-12-08,Shift-A,CNC-04,Tool Chatter,8,4
+2025-12-08,Shift-B,CNC-04,Flash/Burr,5,2
+2025-12-08,Shift-C,CNC-04,Short Shot,6,3
+2025-12-09,Shift-A,IMM-01,Short Shot,15,8
+2025-12-09,Shift-B,IMM-01,Dimensional OOT,11,6
+2025-12-09,Shift-C,IMM-01,Tool Chatter,19,8
+2025-12-09,Shift-A,IMM-02,Tool Chatter,20,12
+2025-12-09,Shift-B,IMM-02,Short Shot,15,5
+2025-12-09,Shift-C,IMM-02,Dimensional OOT,17,10
+2025-12-09,Shift-A,IMM-03,Short Shot,18,9
+2025-12-09,Shift-B,IMM-03,Tool Chatter,13,8
+2025-12-09,Shift-C,IMM-03,Surface Sink,22,11
+2025-12-09,Shift-A,IMM-04,Flash/Burr,11,5
+2025-12-09,Shift-B,IMM-04,Dimensional OOT,12,6
+2025-12-09,Shift-C,IMM-04,Short Shot,11,4
+2025-12-09,Shift-A,CNC-01,Surface Sink,7,2
+2025-12-09,Shift-B,CNC-01,Dimensional OOT,4,1
+2025-12-09,Shift-C,CNC-01,Flash/Burr,5,2
+2025-12-09,Shift-A,CNC-02,Short Shot,4,2
+2025-12-09,Shift-B,CNC-02,Dimensional OOT,3,1
+2025-12-09,Shift-C,CNC-02,Flash/Burr,5,3
+2025-12-09,Shift-A,CNC-03,Surface Sink,12,3
+2025-12-09,Shift-B,CNC-03,Flash/Burr,13,8
+2025-12-09,Shift-C,CNC-03,Dimensional OOT,18,7
+2025-12-09,Shift-A,CNC-04,Flash/Burr,7,3
+2025-12-09,Shift-B,CNC-04,Flash/Burr,3,2
+2025-12-09,Shift-C,CNC-04,Dimensional OOT,4,1
+2025-12-10,Shift-A,IMM-01,Dimensional OOT,14,6
+2025-12-10,Shift-B,IMM-01,Dimensional OOT,20,7
+2025-12-10,Shift-C,IMM-01,Tool Chatter,23,15
+2025-12-10,Shift-A,IMM-02,Flash/Burr,18,5
+2025-12-10,Shift-B,IMM-02,Surface Sink,20,8
+2025-12-10,Shift-C,IMM-02,Short Shot,11,4
+2025-12-10,Shift-A,IMM-03,Surface Sink,17,11
+2025-12-10,Shift-B,IMM-03,Short Shot,35,12
+2025-12-10,Shift-C,IMM-03,Short Shot,26,17
+2025-12-10,Shift-A,IMM-04,Flash/Burr,4,2
+2025-12-10,Shift-B,IMM-04,Dimensional OOT,15,8
+2025-12-10,Shift-C,IMM-04,Dimensional OOT,9,3
+2025-12-10,Shift-A,CNC-01,Surface Sink,5,3
+2025-12-10,Shift-B,CNC-01,Tool Chatter,4,1
+2025-12-10,Shift-C,CNC-01,Tool Chatter,5,1
+2025-12-10,Shift-A,CNC-02,Dimensional OOT,5,1
+2025-12-10,Shift-B,CNC-02,Short Shot,5,2
+2025-12-10,Shift-C,CNC-02,Short Shot,5,2
+2025-12-10,Shift-A,CNC-03,Flash/Burr,13,5
+2025-12-10,Shift-B,CNC-03,Short Shot,7,2
+2025-12-10,Shift-C,CNC-03,Dimensional OOT,11,5
+2025-12-10,Shift-A,CNC-04,Tool Chatter,5,2
+2025-12-10,Shift-B,CNC-04,Surface Sink,4,1
+2025-12-10,Shift-C,CNC-04,Dimensional OOT,7,4
+2025-12-11,Shift-A,IMM-01,Dimensional OOT,18,9
+2025-12-11,Shift-B,IMM-01,Tool Chatter,18,10
+2025-12-11,Shift-C,IMM-01,Dimensional OOT,28,14
+2025-12-11,Shift-A,IMM-02,Surface Sink,13,8
+2025-12-11,Shift-B,IMM-02,Tool Chatter,17,4
+2025-12-11,Shift-C,IMM-02,Dimensional OOT,19,9
+2025-12-11,Shift-A,IMM-03,Dimensional OOT,17,4
+2025-12-11,Shift-B,IMM-03,Flash/Burr,11,4
+2025-12-11,Shift-C,IMM-03,Tool Chatter,12,4
+2025-12-11,Shift-A,IMM-04,Short Shot,13,4
+2025-12-11,Shift-B,IMM-04,Flash/Burr,6,2
+2025-12-11,Shift-C,IMM-04,Tool Chatter,15,5
+2025-12-11,Shift-A,CNC-01,Flash/Burr,6,2
+2025-12-11,Shift-B,CNC-01,Tool Chatter,4,2
+2025-12-11,Shift-C,CNC-01,Tool Chatter,4,2
+2025-12-11,Shift-A,CNC-02,Dimensional OOT,2,1
+2025-12-11,Shift-B,CNC-02,Flash/Burr,6,2
+2025-12-11,Shift-C,CNC-02,Flash/Burr,3,2
+2025-12-11,Shift-A,CNC-03,Flash/Burr,5,2
+2025-12-11,Shift-B,CNC-03,Flash/Burr,9,6
+2025-12-11,Shift-C,CNC-03,Dimensional OOT,13,8
+2025-12-11,Shift-A,CNC-04,Surface Sink,4,1
+2025-12-11,Shift-B,CNC-04,Flash/Burr,4,2
+2025-12-11,Shift-C,CNC-04,Flash/Burr,5,3
+2025-12-12,Shift-A,IMM-01,Dimensional OOT,15,8
+2025-12-12,Shift-B,IMM-01,Surface Sink,13,4
+2025-12-12,Shift-C,IMM-01,Dimensional OOT,20,10
+2025-12-12,Shift-A,IMM-02,Dimensional OOT,19,11
+2025-12-12,Shift-B,IMM-02,Tool Chatter,16,6
+2025-12-12,Shift-C,IMM-02,Short Shot,24,9
+2025-12-12,Shift-A,IMM-03,Flash/Burr,12,7
+2025-12-12,Shift-B,IMM-03,Surface Sink,11,5
+2025-12-12,Shift-C,IMM-03,Flash/Burr,17,5
+2025-12-12,Shift-A,IMM-04,Surface Sink,11,4
+2025-12-12,Shift-B,IMM-04,Surface Sink,5,2
+2025-12-12,Shift-C,IMM-04,Tool Chatter,12,7
+2025-12-12,Shift-A,CNC-01,Tool Chatter,5,2
+2025-12-12,Shift-B,CNC-01,Tool Chatter,5,3
+2025-12-12,Shift-C,CNC-01,Short Shot,5,2
+2025-12-12,Shift-A,CNC-02,Surface Sink,6,4
+2025-12-12,Shift-B,CNC-02,Dimensional OOT,4,1
+2025-12-12,Shift-C,CNC-02,Surface Sink,6,2
+2025-12-12,Shift-A,CNC-03,Dimensional OOT,15,6
+2025-12-12,Shift-B,CNC-03,Dimensional OOT,12,6
+2025-12-12,Shift-C,CNC-03,Short Shot,9,5
+2025-12-12,Shift-A,CNC-04,Tool Chatter,5,2
+2025-12-12,Shift-B,CNC-04,Dimensional OOT,11,7
+2025-12-12,Shift-C,CNC-04,Flash/Burr,8,3
+2025-12-13,Shift-A,IMM-01,Tool Chatter,20,11
+2025-12-13,Shift-B,IMM-01,Surface Sink,12,7
+2025-12-13,Shift-C,IMM-01,Tool Chatter,21,11
+2025-12-13,Shift-A,IMM-02,Surface Sink,18,6
+2025-12-13,Shift-B,IMM-02,Surface Sink,9,4
+2025-12-13,Shift-C,IMM-02,Short Shot,21,13
+2025-12-13,Shift-A,IMM-03,Tool Chatter,17,5
+2025-12-13,Shift-B,IMM-03,Flash/Burr,18,6
+2025-12-13,Shift-C,IMM-03,Tool Chatter,16,6
+2025-12-13,Shift-A,IMM-04,Flash/Burr,6,2
+2025-12-13,Shift-B,IMM-04,Dimensional OOT,12,7
+2025-12-13,Shift-C,IMM-04,Surface Sink,12,6
+2025-12-13,Shift-A,CNC-01,Short Shot,4,1
+2025-12-13,Shift-B,CNC-01,Surface Sink,5,2
+2025-12-13,Shift-C,CNC-01,Flash/Burr,6,3
+2025-12-13,Shift-A,CNC-02,Surface Sink,4,2
+2025-12-13,Shift-B,CNC-02,Surface Sink,2,1
+2025-12-13,Shift-C,CNC-02,Short Shot,3,2
+2025-12-13,Shift-A,CNC-03,Tool Chatter,10,5
+2025-12-13,Shift-B,CNC-03,Tool Chatter,10,6
+2025-12-13,Shift-C,CNC-03,Surface Sink,12,4
+2025-12-13,Shift-A,CNC-04,Short Shot,5,3
+2025-12-13,Shift-B,CNC-04,Surface Sink,12,4
+2025-12-13,Shift-C,CNC-04,Surface Sink,6,4
+2025-12-14,Shift-A,IMM-01,Dimensional OOT,18,5
+2025-12-14,Shift-B,IMM-01,Flash/Burr,9,4
+2025-12-14,Shift-C,IMM-01,Surface Sink,10,6
+2025-12-14,Shift-A,IMM-02,Flash/Burr,8,4
+2025-12-14,Shift-B,IMM-02,Short Shot,12,4
+2025-12-14,Shift-C,IMM-02,Flash/Burr,17,11
+2025-12-14,Shift-A,IMM-03,Tool Chatter,19,12
+2025-12-14,Shift-B,IMM-03,Short Shot,20,8
+2025-12-14,Shift-C,IMM-03,Surface Sink,26,17
+2025-12-14,Shift-A,IMM-04,Dimensional OOT,10,5
+2025-12-14,Shift-B,IMM-04,Surface Sink,10,3
+2025-12-14,Shift-C,IMM-04,Surface Sink,15,6
+2025-12-14,Shift-A,CNC-01,Tool Chatter,5,3
+2025-12-14,Shift-B,CNC-01,Short Shot,6,4
+2025-12-14,Shift-C,CNC-01,Tool Chatter,6,3
+2025-12-14,Shift-A,CNC-02,Surface Sink,3,2
+2025-12-14,Shift-B,CNC-02,Surface Sink,3,1
+2025-12-14,Shift-C,CNC-02,Short Shot,6,3
+2025-12-14,Shift-A,CNC-03,Tool Chatter,9,4
+2025-12-14,Shift-B,CNC-03,Surface Sink,3,2
+2025-12-14,Shift-C,CNC-03,Dimensional OOT,10,6
+2025-12-14,Shift-A,CNC-04,Short Shot,6,4
+2025-12-14,Shift-B,CNC-04,Surface Sink,5,3
+2025-12-14,Shift-C,CNC-04,Tool Chatter,5,2
+2025-12-15,Shift-A,IMM-01,Short Shot,16,9
+2025-12-15,Shift-B,IMM-01,Short Shot,12,6
+2025-12-15,Shift-C,IMM-01,Tool Chatter,20,10
+2025-12-15,Shift-A,IMM-02,Tool Chatter,11,3
+2025-12-15,Shift-B,IMM-02,Surface Sink,12,8
+2025-12-15,Shift-C,IMM-02,Short Shot,21,12
+2025-12-15,Shift-A,IMM-03,Short Shot,33,9
+2025-12-15,Shift-B,IMM-03,Dimensional OOT,26,14
+2025-12-15,Shift-C,IMM-03,Dimensional OOT,18,11
+2025-12-15,Shift-A,IMM-04,Dimensional OOT,7,3
+2025-12-15,Shift-B,IMM-04,Surface Sink,12,7
+2025-12-15,Shift-C,IMM-04,Tool Chatter,8,5
+2025-12-15,Shift-A,CNC-01,Dimensional OOT,3,2
+2025-12-15,Shift-B,CNC-01,Short Shot,8,5
+2025-12-15,Shift-C,CNC-01,Flash/Burr,7,3
+2025-12-15,Shift-A,CNC-02,Flash/Burr,5,3
+2025-12-15,Shift-B,CNC-02,Flash/Burr,4,2
+2025-12-15,Shift-C,CNC-02,Dimensional OOT,5,3
+2025-12-15,Shift-A,CNC-03,Dimensional OOT,11,5
+2025-12-15,Shift-B,CNC-03,Flash/Burr,9,4
+2025-12-15,Shift-C,CNC-03,Tool Chatter,15,7
+2025-12-15,Shift-A,CNC-04,Flash/Burr,4,1
+2025-12-15,Shift-B,CNC-04,Tool Chatter,5,2
+2025-12-15,Shift-C,CNC-04,Tool Chatter,4,2
+2025-12-16,Shift-A,IMM-01,Surface Sink,15,4
+2025-12-16,Shift-B,IMM-01,Dimensional OOT,15,5
+2025-12-16,Shift-C,IMM-01,Surface Sink,9,5
+2025-12-16,Shift-A,IMM-02,Flash/Burr,23,11
+2025-12-16,Shift-B,IMM-02,Flash/Burr,12,5
+2025-12-16,Shift-C,IMM-02,Dimensional OOT,13,4
+2025-12-16,Shift-A,IMM-03,Dimensional OOT,19,11
+2025-12-16,Shift-B,IMM-03,Surface Sink,25,9
+2025-12-16,Shift-C,IMM-03,Tool Chatter,21,7
+2025-12-16,Shift-A,IMM-04,Surface Sink,4,2
+2025-12-16,Shift-B,IMM-04,Tool Chatter,10,4
+2025-12-16,Shift-C,IMM-04,Short Shot,6,3
+2025-12-16,Shift-A,CNC-01,Dimensional OOT,6,2
+2025-12-16,Shift-B,CNC-01,Tool Chatter,3,1
+2025-12-16,Shift-C,CNC-01,Short Shot,7,3
+2025-12-16,Shift-A,CNC-02,Short Shot,3,1
+2025-12-16,Shift-B,CNC-02,Tool Chatter,4,1
+2025-12-16,Shift-C,CNC-02,Short Shot,5,2
+2025-12-16,Shift-A,CNC-03,Flash/Burr,7,4
+2025-12-16,Shift-B,CNC-03,Dimensional OOT,10,6
+2025-12-16,Shift-C,CNC-03,Short Shot,12,5
+2025-12-16,Shift-A,CNC-04,Short Shot,4,2
+2025-12-16,Shift-B,CNC-04,Flash/Burr,4,2
+2025-12-16,Shift-C,CNC-04,Dimensional OOT,8,2
+2025-12-17,Shift-A,IMM-01,Dimensional OOT,14,4
+2025-12-17,Shift-B,IMM-01,Flash/Burr,7,3
+2025-12-17,Shift-C,IMM-01,Flash/Burr,14,9
+2025-12-17,Shift-A,IMM-02,Tool Chatter,19,9
+2025-12-17,Shift-B,IMM-02,Short Shot,10,6
+2025-12-17,Shift-C,IMM-02,Tool Chatter,17,4
+2025-12-17,Shift-A,IMM-03,Surface Sink,21,10
+2025-12-17,Shift-B,IMM-03,Surface Sink,4,2
+2025-12-17,Shift-C,IMM-03,Flash/Burr,23,13
+2025-12-17,Shift-A,IMM-04,Surface Sink,12,4
+2025-12-17,Shift-B,IMM-04,Dimensional OOT,6,2
+2025-12-17,Shift-C,IMM-04,Tool Chatter,14,8
+2025-12-17,Shift-A,CNC-01,Short Shot,2,1
+2025-12-17,Shift-B,CNC-01,Short Shot,4,1
+2025-12-17,Shift-C,CNC-01,Flash/Burr,6,2
+2025-12-17,Shift-A,CNC-02,Flash/Burr,5,3
+2025-12-17,Shift-B,CNC-02,Dimensional OOT,4,2
+2025-12-17,Shift-C,CNC-02,Surface Sink,2,1
+2025-12-17,Shift-A,CNC-03,Surface Sink,11,5
+2025-12-17,Shift-B,CNC-03,Short Shot,10,3
+2025-12-17,Shift-C,CNC-03,Surface Sink,11,3
+2025-12-17,Shift-A,CNC-04,Dimensional OOT,5,3
+2025-12-17,Shift-B,CNC-04,Surface Sink,6,3
+2025-12-17,Shift-C,CNC-04,Tool Chatter,7,4
+2025-12-18,Shift-A,IMM-01,Flash/Burr,18,9
+2025-12-18,Shift-B,IMM-01,Short Shot,19,6
+2025-12-18,Shift-C,IMM-01,Short Shot,24,7
+2025-12-18,Shift-A,IMM-02,Dimensional OOT,14,5
+2025-12-18,Shift-B,IMM-02,Flash/Burr,10,6
+2025-12-18,Shift-C,IMM-02,Dimensional OOT,10,3
+2025-12-18,Shift-A,IMM-03,Dimensional OOT,26,13
+2025-12-18,Shift-B,IMM-03,Tool Chatter,16,7
+2025-12-18,Shift-C,IMM-03,Short Shot,26,15
+2025-12-18,Shift-A,IMM-04,Flash/Burr,9,3
+2025-12-18,Shift-B,IMM-04,Surface Sink,11,6
+2025-12-18,Shift-C,IMM-04,Dimensional OOT,7,4
+2025-12-18,Shift-A,CNC-01,Dimensional OOT,3,2
+2025-12-18,Shift-B,CNC-01,Dimensional OOT,4,1
+2025-12-18,Shift-C,CNC-01,Flash/Burr,7,4
+2025-12-18,Shift-A,CNC-02,Tool Chatter,4,1
+2025-12-18,Shift-B,CNC-02,Surface Sink,4,2
+2025-12-18,Shift-C,CNC-02,Short Shot,4,2
+2025-12-18,Shift-A,CNC-03,Dimensional OOT,5,3
+2025-12-18,Shift-B,CNC-03,Tool Chatter,15,4
+2025-12-18,Shift-C,CNC-03,Flash/Burr,16,5
+2025-12-18,Shift-A,CNC-04,Surface Sink,2,1
+2025-12-18,Shift-B,CNC-04,Short Shot,5,2
+2025-12-18,Shift-C,CNC-04,Dimensional OOT,4,2
+2025-12-19,Shift-A,IMM-01,Short Shot,11,5
+2025-12-19,Shift-B,IMM-01,Surface Sink,10,5
+2025-12-19,Shift-C,IMM-01,Short Shot,14,4
+2025-12-19,Shift-A,IMM-02,Dimensional OOT,14,4
+2025-12-19,Shift-B,IMM-02,Flash/Burr,22,10
+2025-12-19,Shift-C,IMM-02,Short Shot,12,5
+2025-12-19,Shift-A,IMM-03,Flash/Burr,24,14
+2025-12-19,Shift-B,IMM-03,Tool Chatter,13,8
+2025-12-19,Shift-C,IMM-03,Short Shot,14,5
+2025-12-19,Shift-A,IMM-04,Short Shot,15,5
+2025-12-19,Shift-B,IMM-04,Surface Sink,6,4
+2025-12-19,Shift-C,IMM-04,Dimensional OOT,8,4
+2025-12-19,Shift-A,CNC-01,Flash/Burr,6,2
+2025-12-19,Shift-B,CNC-01,Tool Chatter,5,1
+2025-12-19,Shift-C,CNC-01,Tool Chatter,4,2
+2025-12-19,Shift-A,CNC-02,Tool Chatter,4,1
+2025-12-19,Shift-B,CNC-02,Surface Sink,4,2
+2025-12-19,Shift-C,CNC-02,Tool Chatter,5,3
+2025-12-19,Shift-A,CNC-03,Short Shot,5,2
+2025-12-19,Shift-B,CNC-03,Surface Sink,6,3
+2025-12-19,Shift-C,CNC-03,Surface Sink,8,4
+2025-12-19,Shift-A,CNC-04,Flash/Burr,6,3
+2025-12-19,Shift-B,CNC-04,Surface Sink,6,2
+2025-12-19,Shift-C,CNC-04,Flash/Burr,7,4
+2025-12-20,Shift-A,IMM-01,Flash/Burr,17,10
+2025-12-20,Shift-B,IMM-01,Surface Sink,16,5
+2025-12-20,Shift-C,IMM-01,Dimensional OOT,18,10
+2025-12-20,Shift-A,IMM-02,Short Shot,13,7
+2025-12-20,Shift-B,IMM-02,Flash/Burr,19,6
+2025-12-20,Shift-C,IMM-02,Flash/Burr,21,6
+2025-12-20,Shift-A,IMM-03,Dimensional OOT,18,6
+2025-12-20,Shift-B,IMM-03,Flash/Burr,22,14
+2025-12-20,Shift-C,IMM-03,Flash/Burr,11,4
+2025-12-20,Shift-A,IMM-04,Tool Chatter,14,6
+2025-12-20,Shift-B,IMM-04,Surface Sink,11,6
+2025-12-20,Shift-C,IMM-04,Flash/Burr,13,5
+2025-12-20,Shift-A,CNC-01,Tool Chatter,5,1
+2025-12-20,Shift-B,CNC-01,Short Shot,5,2
+2025-12-20,Shift-C,CNC-01,Surface Sink,6,4
+2025-12-20,Shift-A,CNC-02,Flash/Burr,4,2
+2025-12-20,Shift-B,CNC-02,Flash/Burr,6,3
+2025-12-20,Shift-C,CNC-02,Flash/Burr,3,2
+2025-12-20,Shift-A,CNC-03,Flash/Burr,11,4
+2025-12-20,Shift-B,CNC-03,Flash/Burr,7,2
+2025-12-20,Shift-C,CNC-03,Tool Chatter,5,3
+2025-12-20,Shift-A,CNC-04,Flash/Burr,5,3
+2025-12-20,Shift-B,CNC-04,Dimensional OOT,5,2
+2025-12-20,Shift-C,CNC-04,Surface Sink,8,4
+2025-12-21,Shift-A,IMM-01,Flash/Burr,20,8
+2025-12-21,Shift-B,IMM-01,Surface Sink,14,4
+2025-12-21,Shift-C,IMM-01,Flash/Burr,16,4
+2025-12-21,Shift-A,IMM-02,Short Shot,13,3
+2025-12-21,Shift-B,IMM-02,Dimensional OOT,15,9
+2025-12-21,Shift-C,IMM-02,Dimensional OOT,24,15
+2025-12-21,Shift-A,IMM-03,Tool Chatter,23,6
+2025-12-21,Shift-B,IMM-03,Tool Chatter,19,10
+2025-12-21,Shift-C,IMM-03,Flash/Burr,17,6
+2025-12-21,Shift-A,IMM-04,Surface Sink,10,4
+2025-12-21,Shift-B,IMM-04,Tool Chatter,12,5
+2025-12-21,Shift-C,IMM-04,Tool Chatter,10,4
+2025-12-21,Shift-A,CNC-01,Short Shot,4,1
+2025-12-21,Shift-B,CNC-01,Surface Sink,4,2
+2025-12-21,Shift-C,CNC-01,Dimensional OOT,6,3
+2025-12-21,Shift-A,CNC-02,Surface Sink,5,3
+2025-12-21,Shift-B,CNC-02,Flash/Burr,5,3
+2025-12-21,Shift-C,CNC-02,Surface Sink,4,2
+2025-12-21,Shift-A,CNC-03,Short Shot,6,3
+2025-12-21,Shift-B,CNC-03,Short Shot,10,3
+2025-12-21,Shift-C,CNC-03,Tool Chatter,12,5
+2025-12-21,Shift-A,CNC-04,Short Shot,7,3
+2025-12-21,Shift-B,CNC-04,Dimensional OOT,7,4
+2025-12-21,Shift-C,CNC-04,Flash/Burr,5,2
+2025-12-22,Shift-A,IMM-01,Flash/Burr,16,10
+2025-12-22,Shift-B,IMM-01,Flash/Burr,21,8
+2025-12-22,Shift-C,IMM-01,Flash/Burr,16,7
+2025-12-22,Shift-A,IMM-02,Dimensional OOT,5,2
+2025-12-22,Shift-B,IMM-02,Flash/Burr,16,6
+2025-12-22,Shift-C,IMM-02,Surface Sink,11,5
+2025-12-22,Shift-A,IMM-03,Dimensional OOT,19,12
+2025-12-22,Shift-B,IMM-03,Dimensional OOT,11,6
+2025-12-22,Shift-C,IMM-03,Short Shot,12,6
+2025-12-22,Shift-A,IMM-04,Short Shot,8,3
+2025-12-22,Shift-B,IMM-04,Flash/Burr,8,4
+2025-12-22,Shift-C,IMM-04,Dimensional OOT,14,4
+2025-12-22,Shift-A,CNC-01,Tool Chatter,4,2
+2025-12-22,Shift-B,CNC-01,Surface Sink,4,2
+2025-12-22,Shift-C,CNC-01,Dimensional OOT,7,3
+2025-12-22,Shift-A,CNC-02,Tool Chatter,3,1
+2025-12-22,Shift-B,CNC-02,Dimensional OOT,4,2
+2025-12-22,Shift-C,CNC-02,Short Shot,5,2
+2025-12-22,Shift-A,CNC-03,Surface Sink,7,2
+2025-12-22,Shift-B,CNC-03,Tool Chatter,5,1
+2025-12-22,Shift-C,CNC-03,Flash/Burr,7,2
+2025-12-22,Shift-A,CNC-04,Surface Sink,2,1
+2025-12-22,Shift-B,CNC-04,Flash/Burr,6,2
+2025-12-22,Shift-C,CNC-04,Dimensional OOT,5,2
+2025-12-23,Shift-A,IMM-01,Flash/Burr,21,12
+2025-12-23,Shift-B,IMM-01,Dimensional OOT,19,8
+2025-12-23,Shift-C,IMM-01,Dimensional OOT,19,12
+2025-12-23,Shift-A,IMM-02,Surface Sink,21,8
+2025-12-23,Shift-B,IMM-02,Flash/Burr,15,4
+2025-12-23,Shift-C,IMM-02,Short Shot,7,2
+2025-12-23,Shift-A,IMM-03,Flash/Burr,19,10
+2025-12-23,Shift-B,IMM-03,Surface Sink,23,10
+2025-12-23,Shift-C,IMM-03,Dimensional OOT,29,7
+2025-12-23,Shift-A,IMM-04,Short Shot,6,3
+2025-12-23,Shift-B,IMM-04,Flash/Burr,10,4
+2025-12-23,Shift-C,IMM-04,Short Shot,14,7
+2025-12-23,Shift-A,CNC-01,Flash/Burr,5,3
+2025-12-23,Shift-B,CNC-01,Flash/Burr,5,3
+2025-12-23,Shift-C,CNC-01,Dimensional OOT,7,3
+2025-12-23,Shift-A,CNC-02,Surface Sink,3,1
+2025-12-23,Shift-B,CNC-02,Flash/Burr,2,1
+2025-12-23,Shift-C,CNC-02,Tool Chatter,3,1
+2025-12-23,Shift-A,CNC-03,Surface Sink,8,4
+2025-12-23,Shift-B,CNC-03,Tool Chatter,8,3
+2025-12-23,Shift-C,CNC-03,Short Shot,8,4
+2025-12-23,Shift-A,CNC-04,Surface Sink,6,2
+2025-12-23,Shift-B,CNC-04,Tool Chatter,8,3
+2025-12-23,Shift-C,CNC-04,Short Shot,8,4
+2025-12-24,Shift-A,IMM-01,Dimensional OOT,13,5
+2025-12-24,Shift-B,IMM-01,Surface Sink,12,3
+2025-12-24,Shift-C,IMM-01,Dimensional OOT,12,5
+2025-12-24,Shift-A,IMM-02,Surface Sink,20,9
+2025-12-24,Shift-B,IMM-02,Tool Chatter,11,3
+2025-12-24,Shift-C,IMM-02,Tool Chatter,19,8
+2025-12-24,Shift-A,IMM-03,Flash/Burr,13,7
+2025-12-24,Shift-B,IMM-03,Tool Chatter,17,8
+2025-12-24,Shift-C,IMM-03,Dimensional OOT,23,10
+2025-12-24,Shift-A,IMM-04,Tool Chatter,9,4
+2025-12-24,Shift-B,IMM-04,Flash/Burr,19,9
+2025-12-24,Shift-C,IMM-04,Surface Sink,12,5
+2025-12-24,Shift-A,CNC-01,Flash/Burr,3,1
+2025-12-24,Shift-B,CNC-01,Flash/Burr,3,2
+2025-12-24,Shift-C,CNC-01,Short Shot,5,2
+2025-12-24,Shift-A,CNC-02,Flash/Burr,3,1
+2025-12-24,Shift-B,CNC-02,Surface Sink,3,1
+2025-12-24,Shift-C,CNC-02,Dimensional OOT,4,2
+2025-12-24,Shift-A,CNC-03,Dimensional OOT,9,2
+2025-12-24,Shift-B,CNC-03,Tool Chatter,10,5
+2025-12-24,Shift-C,CNC-03,Dimensional OOT,13,5
+2025-12-24,Shift-A,CNC-04,Tool Chatter,8,5
+2025-12-24,Shift-B,CNC-04,Tool Chatter,8,2
+2025-12-24,Shift-C,CNC-04,Short Shot,8,3
+2025-12-25,Shift-A,IMM-01,Tool Chatter,11,6
+2025-12-25,Shift-B,IMM-01,Tool Chatter,13,6
+2025-12-25,Shift-C,IMM-01,Dimensional OOT,24,8
+2025-12-25,Shift-A,IMM-02,Surface Sink,15,7
+2025-12-25,Shift-B,IMM-02,Short Shot,12,6
+2025-12-25,Shift-C,IMM-02,Tool Chatter,15,5
+2025-12-25,Shift-A,IMM-03,Dimensional OOT,21,13
+2025-12-25,Shift-B,IMM-03,Surface Sink,18,10
+2025-12-25,Shift-C,IMM-03,Dimensional OOT,21,7
+2025-12-25,Shift-A,IMM-04,Surface Sink,11,5
+2025-12-25,Shift-B,IMM-04,Flash/Burr,10,4
+2025-12-25,Shift-C,IMM-04,Dimensional OOT,15,7
+2025-12-25,Shift-A,CNC-01,Flash/Burr,2,1
+2025-12-25,Shift-B,CNC-01,Flash/Burr,4,2
+2025-12-25,Shift-C,CNC-01,Flash/Burr,5,2
+2025-12-25,Shift-A,CNC-02,Dimensional OOT,4,1
+2025-12-25,Shift-B,CNC-02,Dimensional OOT,6,2
+2025-12-25,Shift-C,CNC-02,Dimensional OOT,5,2
+2025-12-25,Shift-A,CNC-03,Short Shot,11,7
+2025-12-25,Shift-B,CNC-03,Short Shot,13,6
+2025-12-25,Shift-C,CNC-03,Short Shot,16,4
+2025-12-25,Shift-A,CNC-04,Surface Sink,5,1
+2025-12-25,Shift-B,CNC-04,Dimensional OOT,4,1
+2025-12-25,Shift-C,CNC-04,Surface Sink,5,2
+2025-12-26,Shift-A,IMM-01,Tool Chatter,23,15
+2025-12-26,Shift-B,IMM-01,Dimensional OOT,8,3
+2025-12-26,Shift-C,IMM-01,Short Shot,14,8
+2025-12-26,Shift-A,IMM-02,Tool Chatter,22,6
+2025-12-26,Shift-B,IMM-02,Flash/Burr,16,9
+2025-12-26,Shift-C,IMM-02,Short Shot,22,13
+2025-12-26,Shift-A,IMM-03,Surface Sink,13,4
+2025-12-26,Shift-B,IMM-03,Short Shot,10,5
+2025-12-26,Shift-C,IMM-03,Dimensional OOT,12,6
+2025-12-26,Shift-A,IMM-04,Tool Chatter,15,9
+2025-12-26,Shift-B,IMM-04,Surface Sink,6,3
+2025-12-26,Shift-C,IMM-04,Surface Sink,13,5
+2025-12-26,Shift-A,CNC-01,Tool Chatter,3,2
+2025-12-26,Shift-B,CNC-01,Short Shot,6,2
+2025-12-26,Shift-C,CNC-01,Tool Chatter,5,2
+2025-12-26,Shift-A,CNC-02,Short Shot,3,2
+2025-12-26,Shift-B,CNC-02,Short Shot,5,1
+2025-12-26,Shift-C,CNC-02,Flash/Burr,6,3
+2025-12-26,Shift-A,CNC-03,Surface Sink,10,5
+2025-12-26,Shift-B,CNC-03,Short Shot,9,5
+2025-12-26,Shift-C,CNC-03,Tool Chatter,10,6
+2025-12-26,Shift-A,CNC-04,Surface Sink,7,4
+2025-12-26,Shift-B,CNC-04,Short Shot,5,2
+2025-12-26,Shift-C,CNC-04,Tool Chatter,6,4
+2025-12-27,Shift-A,IMM-01,Surface Sink,13,5
+2025-12-27,Shift-B,IMM-01,Short Shot,13,5
+2025-12-27,Shift-C,IMM-01,Short Shot,18,7
+2025-12-27,Shift-A,IMM-02,Flash/Burr,14,5
+2025-12-27,Shift-B,IMM-02,Surface Sink,16,8
+2025-12-27,Shift-C,IMM-02,Flash/Burr,15,7
+2025-12-27,Shift-A,IMM-03,Short Shot,18,5
+2025-12-27,Shift-B,IMM-03,Surface Sink,20,8
+2025-12-27,Shift-C,IMM-03,Short Shot,20,5
+2025-12-27,Shift-A,IMM-04,Surface Sink,17,8
+2025-12-27,Shift-B,IMM-04,Dimensional OOT,8,4
+2025-12-27,Shift-C,IMM-04,Dimensional OOT,12,5
+2025-12-27,Shift-A,CNC-01,Dimensional OOT,5,2
+2025-12-27,Shift-B,CNC-01,Surface Sink,5,3
+2025-12-27,Shift-C,CNC-01,Tool Chatter,4,2
+2025-12-27,Shift-A,CNC-02,Tool Chatter,3,2
+2025-12-27,Shift-B,CNC-02,Flash/Burr,7,3
+2025-12-27,Shift-C,CNC-02,Tool Chatter,3,1
+2025-12-27,Shift-A,CNC-03,Tool Chatter,15,7
+2025-12-27,Shift-B,CNC-03,Dimensional OOT,9,5
+2025-12-27,Shift-C,CNC-03,Surface Sink,11,6
+2025-12-27,Shift-A,CNC-04,Flash/Burr,5,1
+2025-12-27,Shift-B,CNC-04,Flash/Burr,5,3
+2025-12-27,Shift-C,CNC-04,Flash/Burr,6,3
+2025-12-28,Shift-A,IMM-01,Dimensional OOT,14,7
+2025-12-28,Shift-B,IMM-01,Dimensional OOT,12,3
+2025-12-28,Shift-C,IMM-01,Flash/Burr,15,9
+2025-12-28,Shift-A,IMM-02,Tool Chatter,14,8
+2025-12-28,Shift-B,IMM-02,Tool Chatter,18,8
+2025-12-28,Shift-C,IMM-02,Dimensional OOT,22,8
+2025-12-28,Shift-A,IMM-03,Tool Chatter,25,7
+2025-12-28,Shift-B,IMM-03,Short Shot,37,19
+2025-12-28,Shift-C,IMM-03,Surface Sink,16,9
+2025-12-28,Shift-A,IMM-04,Tool Chatter,8,3
+2025-12-28,Shift-B,IMM-04,Tool Chatter,14,6
+2025-12-28,Shift-C,IMM-04,Short Shot,8,3
+2025-12-28,Shift-A,CNC-01,Flash/Burr,5,3
+2025-12-28,Shift-B,CNC-01,Flash/Burr,3,2
+2025-12-28,Shift-C,CNC-01,Surface Sink,5,2
+2025-12-28,Shift-A,CNC-02,Short Shot,2,1
+2025-12-28,Shift-B,CNC-02,Tool Chatter,4,2
+2025-12-28,Shift-C,CNC-02,Dimensional OOT,6,2
+2025-12-28,Shift-A,CNC-03,Surface Sink,17,7
+2025-12-28,Shift-B,CNC-03,Short Shot,11,5
+2025-12-28,Shift-C,CNC-03,Tool Chatter,9,3
+2025-12-28,Shift-A,CNC-04,Surface Sink,4,3
+2025-12-28,Shift-B,CNC-04,Short Shot,7,2
+2025-12-28,Shift-C,CNC-04,Dimensional OOT,5,2
+2025-12-29,Shift-A,IMM-01,Tool Chatter,18,11
+2025-12-29,Shift-B,IMM-01,Flash/Burr,17,9
+2025-12-29,Shift-C,IMM-01,Surface Sink,21,9
+2025-12-29,Shift-A,IMM-02,Tool Chatter,21,9
+2025-12-29,Shift-B,IMM-02,Tool Chatter,15,8
+2025-12-29,Shift-C,IMM-02,Dimensional OOT,16,8
+2025-12-29,Shift-A,IMM-03,Tool Chatter,18,6
+2025-12-29,Shift-B,IMM-03,Tool Chatter,7,3
+2025-12-29,Shift-C,IMM-03,Surface Sink,15,7
+2025-12-29,Shift-A,IMM-04,Dimensional OOT,9,5
+2025-12-29,Shift-B,IMM-04,Flash/Burr,14,7
+2025-12-29,Shift-C,IMM-04,Dimensional OOT,10,4
+2025-12-29,Shift-A,CNC-01,Flash/Burr,4,1
+2025-12-29,Shift-B,CNC-01,Short Shot,4,1
+2025-12-29,Shift-C,CNC-01,Dimensional OOT,7,4
+2025-12-29,Shift-A,CNC-02,Tool Chatter,4,2
+2025-12-29,Shift-B,CNC-02,Tool Chatter,4,2
+2025-12-29,Shift-C,CNC-02,Short Shot,5,1
+2025-12-29,Shift-A,CNC-03,Short Shot,9,5
+2025-12-29,Shift-B,CNC-03,Flash/Burr,6,2
+2025-12-29,Shift-C,CNC-03,Flash/Burr,13,6
+2025-12-29,Shift-A,CNC-04,Short Shot,5,1
+2025-12-29,Shift-B,CNC-04,Flash/Burr,7,4
+2025-12-29,Shift-C,CNC-04,Surface Sink,5,1
+2025-12-30,Shift-A,IMM-01,Surface Sink,11,3
+2025-12-30,Shift-B,IMM-01,Flash/Burr,21,13
+2025-12-30,Shift-C,IMM-01,Tool Chatter,26,8
+2025-12-30,Shift-A,IMM-02,Dimensional OOT,15,5
+2025-12-30,Shift-B,IMM-02,Dimensional OOT,13,4
+2025-12-30,Shift-C,IMM-02,Tool Chatter,13,7
+2025-12-30,Shift-A,IMM-03,Surface Sink,12,7
+2025-12-30,Shift-B,IMM-03,Short Shot,15,7
+2025-12-30,Shift-C,IMM-03,Surface Sink,28,8
+2025-12-30,Shift-A,IMM-04,Short Shot,9,5
+2025-12-30,Shift-B,IMM-04,Surface Sink,12,6
+2025-12-30,Shift-C,IMM-04,Flash/Burr,13,8
+2025-12-30,Shift-A,CNC-01,Flash/Burr,8,3
+2025-12-30,Shift-B,CNC-01,Dimensional OOT,6,3
+2025-12-30,Shift-C,CNC-01,Tool Chatter,3,1
+2025-12-30,Shift-A,CNC-02,Tool Chatter,5,2
+2025-12-30,Shift-B,CNC-02,Tool Chatter,4,1
+2025-12-30,Shift-C,CNC-02,Short Shot,2,1
+2025-12-30,Shift-A,CNC-03,Short Shot,10,3
+2025-12-30,Shift-B,CNC-03,Flash/Burr,12,4
+2025-12-30,Shift-C,CNC-03,Tool Chatter,13,7
+2025-12-30,Shift-A,CNC-04,Flash/Burr,7,3
+2025-12-30,Shift-B,CNC-04,Flash/Burr,6,3
+2025-12-30,Shift-C,CNC-04,Dimensional OOT,7,4
+2025-12-31,Shift-A,IMM-01,Short Shot,8,4
+2025-12-31,Shift-B,IMM-01,Flash/Burr,8,5
+2025-12-31,Shift-C,IMM-01,Flash/Burr,15,6
+2025-12-31,Shift-A,IMM-02,Tool Chatter,18,12
+2025-12-31,Shift-B,IMM-02,Flash/Burr,24,11
+2025-12-31,Shift-C,IMM-02,Dimensional OOT,29,18
+2025-12-31,Shift-A,IMM-03,Surface Sink,16,8
+2025-12-31,Shift-B,IMM-03,Surface Sink,18,6
+2025-12-31,Shift-C,IMM-03,Surface Sink,17,10
+2025-12-31,Shift-A,IMM-04,Tool Chatter,5,2
+2025-12-31,Shift-B,IMM-04,Tool Chatter,17,7
+2025-12-31,Shift-C,IMM-04,Surface Sink,12,6
+2025-12-31,Shift-A,CNC-01,Dimensional OOT,5,2
+2025-12-31,Shift-B,CNC-01,Flash/Burr,6,4
+2025-12-31,Shift-C,CNC-01,Short Shot,6,3
+2025-12-31,Shift-A,CNC-02,Surface Sink,2,1
+2025-12-31,Shift-B,CNC-02,Tool Chatter,4,2
+2025-12-31,Shift-C,CNC-02,Short Shot,6,3
+2025-12-31,Shift-A,CNC-03,Short Shot,1,0
+2025-12-31,Shift-B,CNC-03,Short Shot,10,5
+2025-12-31,Shift-C,CNC-03,Tool Chatter,12,4
+2025-12-31,Shift-A,CNC-04,Flash/Burr,2,1
+2025-12-31,Shift-B,CNC-04,Tool Chatter,5,2
+2025-12-31,Shift-C,CNC-04,Short Shot,7,5
+2026-01-01,Shift-A,IMM-01,Dimensional OOT,26,11
+2026-01-01,Shift-B,IMM-01,Short Shot,18,5
+2026-01-01,Shift-C,IMM-01,Dimensional OOT,20,8
+2026-01-01,Shift-A,IMM-02,Tool Chatter,12,5
+2026-01-01,Shift-B,IMM-02,Surface Sink,16,9
+2026-01-01,Shift-C,IMM-02,Short Shot,19,7
+2026-01-01,Shift-A,IMM-03,Flash/Burr,15,8
+2026-01-01,Shift-B,IMM-03,Flash/Burr,20,9
+2026-01-01,Shift-C,IMM-03,Tool Chatter,22,12
+2026-01-01,Shift-A,IMM-04,Surface Sink,11,7
+2026-01-01,Shift-B,IMM-04,Flash/Burr,14,5
+2026-01-01,Shift-C,IMM-04,Dimensional OOT,13,6
+2026-01-01,Shift-A,CNC-01,Dimensional OOT,3,2
+2026-01-01,Shift-B,CNC-01,Surface Sink,5,2
+2026-01-01,Shift-C,CNC-01,Short Shot,4,3
+2026-01-01,Shift-A,CNC-02,Surface Sink,3,1
+2026-01-01,Shift-B,CNC-02,Surface Sink,2,1
+2026-01-01,Shift-C,CNC-02,Surface Sink,6,2
+2026-01-01,Shift-A,CNC-03,Dimensional OOT,9,5
+2026-01-01,Shift-B,CNC-03,Surface Sink,14,4
+2026-01-01,Shift-C,CNC-03,Flash/Burr,11,6
+2026-01-01,Shift-A,CNC-04,Dimensional OOT,4,1
+2026-01-01,Shift-B,CNC-04,Tool Chatter,7,4
+2026-01-01,Shift-C,CNC-04,Surface Sink,8,4
+2026-01-02,Shift-A,IMM-01,Dimensional OOT,18,10
+2026-01-02,Shift-B,IMM-01,Surface Sink,17,10
+2026-01-02,Shift-C,IMM-01,Flash/Burr,22,7
+2026-01-02,Shift-A,IMM-02,Dimensional OOT,13,7
+2026-01-02,Shift-B,IMM-02,Surface Sink,12,5
+2026-01-02,Shift-C,IMM-02,Short Shot,17,10
+2026-01-02,Shift-A,IMM-03,Tool Chatter,7,3
+2026-01-02,Shift-B,IMM-03,Tool Chatter,17,7
+2026-01-02,Shift-C,IMM-03,Dimensional OOT,32,18
+2026-01-02,Shift-A,IMM-04,Flash/Burr,11,5
+2026-01-02,Shift-B,IMM-04,Surface Sink,10,6
+2026-01-02,Shift-C,IMM-04,Short Shot,17,7
+2026-01-02,Shift-A,CNC-01,Flash/Burr,7,2
+2026-01-02,Shift-B,CNC-01,Short Shot,7,3
+2026-01-02,Shift-C,CNC-01,Tool Chatter,5,3
+2026-01-02,Shift-A,CNC-02,Surface Sink,3,1
+2026-01-02,Shift-B,CNC-02,Tool Chatter,2,1
+2026-01-02,Shift-C,CNC-02,Dimensional OOT,4,2
+2026-01-02,Shift-A,CNC-03,Surface Sink,8,2
+2026-01-02,Shift-B,CNC-03,Tool Chatter,6,3
+2026-01-02,Shift-C,CNC-03,Dimensional OOT,13,4
+2026-01-02,Shift-A,CNC-04,Dimensional OOT,8,4
+2026-01-02,Shift-B,CNC-04,Surface Sink,5,3
+2026-01-02,Shift-C,CNC-04,Flash/Burr,5,3
+2026-01-03,Shift-A,IMM-01,Surface Sink,16,9
+2026-01-03,Shift-B,IMM-01,Surface Sink,24,10
+2026-01-03,Shift-C,IMM-01,Dimensional OOT,21,8
+2026-01-03,Shift-A,IMM-02,Tool Chatter,19,5
+2026-01-03,Shift-B,IMM-02,Flash/Burr,21,7
+2026-01-03,Shift-C,IMM-02,Surface Sink,24,14
+2026-01-03,Shift-A,IMM-03,Surface Sink,21,11
+2026-01-03,Shift-B,IMM-03,Short Shot,26,7
+2026-01-03,Shift-C,IMM-03,Short Shot,23,14
+2026-01-03,Shift-A,IMM-04,Dimensional OOT,10,6
+2026-01-03,Shift-B,IMM-04,Short Shot,10,3
+2026-01-03,Shift-C,IMM-04,Flash/Burr,14,6
+2026-01-03,Shift-A,CNC-01,Surface Sink,5,2
+2026-01-03,Shift-B,CNC-01,Surface Sink,3,1
+2026-01-03,Shift-C,CNC-01,Short Shot,6,4
+2026-01-03,Shift-A,CNC-02,Tool Chatter,2,1
+2026-01-03,Shift-B,CNC-02,Flash/Burr,4,2
+2026-01-03,Shift-C,CNC-02,Surface Sink,4,2
+2026-01-03,Shift-A,CNC-03,Dimensional OOT,9,5
+2026-01-03,Shift-B,CNC-03,Surface Sink,9,3
+2026-01-03,Shift-C,CNC-03,Short Shot,14,8
+2026-01-03,Shift-A,CNC-04,Flash/Burr,6,3
+2026-01-03,Shift-B,CNC-04,Tool Chatter,10,6
+2026-01-03,Shift-C,CNC-04,Tool Chatter,5,2
+2026-01-04,Shift-A,IMM-01,Flash/Burr,15,7
+2026-01-04,Shift-B,IMM-01,Short Shot,11,3
+2026-01-04,Shift-C,IMM-01,Tool Chatter,15,6
+2026-01-04,Shift-A,IMM-02,Dimensional OOT,11,7
+2026-01-04,Shift-B,IMM-02,Flash/Burr,21,11
+2026-01-04,Shift-C,IMM-02,Dimensional OOT,17,10
+2026-01-04,Shift-A,IMM-03,Short Shot,18,11
+2026-01-04,Shift-B,IMM-03,Flash/Burr,19,9
+2026-01-04,Shift-C,IMM-03,Short Shot,18,10
+2026-01-04,Shift-A,IMM-04,Tool Chatter,9,2
+2026-01-04,Shift-B,IMM-04,Dimensional OOT,13,8
+2026-01-04,Shift-C,IMM-04,Dimensional OOT,9,5
+2026-01-04,Shift-A,CNC-01,Dimensional OOT,8,4
+2026-01-04,Shift-B,CNC-01,Dimensional OOT,3,2
+2026-01-04,Shift-C,CNC-01,Short Shot,5,2
+2026-01-04,Shift-A,CNC-02,Short Shot,2,1
+2026-01-04,Shift-B,CNC-02,Flash/Burr,4,2
+2026-01-04,Shift-C,CNC-02,Tool Chatter,4,1
+2026-01-04,Shift-A,CNC-03,Short Shot,7,3
+2026-01-04,Shift-B,CNC-03,Tool Chatter,7,4
+2026-01-04,Shift-C,CNC-03,Flash/Burr,11,6
+2026-01-04,Shift-A,CNC-04,Dimensional OOT,5,2
+2026-01-04,Shift-B,CNC-04,Short Shot,5,1
+2026-01-04,Shift-C,CNC-04,Surface Sink,6,3
+2026-01-05,Shift-A,IMM-01,Short Shot,9,3
+2026-01-05,Shift-B,IMM-01,Short Shot,13,7
+2026-01-05,Shift-C,IMM-01,Tool Chatter,15,9
+2026-01-05,Shift-A,IMM-02,Tool Chatter,14,4
+2026-01-05,Shift-B,IMM-02,Surface Sink,22,8
+2026-01-05,Shift-C,IMM-02,Dimensional OOT,16,8
+2026-01-05,Shift-A,IMM-03,Surface Sink,15,8
+2026-01-05,Shift-B,IMM-03,Dimensional OOT,22,12
+2026-01-05,Shift-C,IMM-03,Dimensional OOT,21,7
+2026-01-05,Shift-A,IMM-04,Dimensional OOT,7,4
+2026-01-05,Shift-B,IMM-04,Tool Chatter,11,6
+2026-01-05,Shift-C,IMM-04,Flash/Burr,3,1
+2026-01-05,Shift-A,CNC-01,Tool Chatter,4,2
+2026-01-05,Shift-B,CNC-01,Short Shot,8,4
+2026-01-05,Shift-C,CNC-01,Flash/Burr,5,3
+2026-01-05,Shift-A,CNC-02,Tool Chatter,2,1
+2026-01-05,Shift-B,CNC-02,Flash/Burr,3,1
+2026-01-05,Shift-C,CNC-02,Surface Sink,5,3
+2026-01-05,Shift-A,CNC-03,Tool Chatter,9,3
+2026-01-05,Shift-B,CNC-03,Dimensional OOT,7,2
+2026-01-05,Shift-C,CNC-03,Short Shot,12,7
+2026-01-05,Shift-A,CNC-04,Surface Sink,6,3
+2026-01-05,Shift-B,CNC-04,Short Shot,6,3
+2026-01-05,Shift-C,CNC-04,Flash/Burr,6,3
+2026-01-06,Shift-A,IMM-01,Short Shot,13,8
+2026-01-06,Shift-B,IMM-01,Short Shot,13,8
+2026-01-06,Shift-C,IMM-01,Flash/Burr,27,8
+2026-01-06,Shift-A,IMM-02,Surface Sink,15,8
+2026-01-06,Shift-B,IMM-02,Dimensional OOT,19,7
+2026-01-06,Shift-C,IMM-02,Tool Chatter,20,5
+2026-01-06,Shift-A,IMM-03,Surface Sink,13,5
+2026-01-06,Shift-B,IMM-03,Surface Sink,13,7
+2026-01-06,Shift-C,IMM-03,Flash/Burr,19,9
+2026-01-06,Shift-A,IMM-04,Flash/Burr,8,5
+2026-01-06,Shift-B,IMM-04,Dimensional OOT,12,5
+2026-01-06,Shift-C,IMM-04,Flash/Burr,13,8
+2026-01-06,Shift-A,CNC-01,Tool Chatter,4,2
+2026-01-06,Shift-B,CNC-01,Short Shot,7,4
+2026-01-06,Shift-C,CNC-01,Surface Sink,4,1
+2026-01-06,Shift-A,CNC-02,Flash/Burr,2,1
+2026-01-06,Shift-B,CNC-02,Dimensional OOT,3,1
+2026-01-06,Shift-C,CNC-02,Surface Sink,5,3
+2026-01-06,Shift-A,CNC-03,Dimensional OOT,11,3
+2026-01-06,Shift-B,CNC-03,Tool Chatter,11,6
+2026-01-06,Shift-C,CNC-03,Dimensional OOT,5,3
+2026-01-06,Shift-A,CNC-04,Dimensional OOT,7,3
+2026-01-06,Shift-B,CNC-04,Dimensional OOT,5,2
+2026-01-06,Shift-C,CNC-04,Tool Chatter,4,1
+2026-01-07,Shift-A,IMM-01,Tool Chatter,8,5
+2026-01-07,Shift-B,IMM-01,Surface Sink,8,3
+2026-01-07,Shift-C,IMM-01,Dimensional OOT,19,5
+2026-01-07,Shift-A,IMM-02,Short Shot,16,7
+2026-01-07,Shift-B,IMM-02,Tool Chatter,12,4
+2026-01-07,Shift-C,IMM-02,Dimensional OOT,13,7
+2026-01-07,Shift-A,IMM-03,Short Shot,26,10
+2026-01-07,Shift-B,IMM-03,Surface Sink,13,7
+2026-01-07,Shift-C,IMM-03,Short Shot,19,8
+2026-01-07,Shift-A,IMM-04,Dimensional OOT,7,3
+2026-01-07,Shift-B,IMM-04,Tool Chatter,10,6
+2026-01-07,Shift-C,IMM-04,Dimensional OOT,12,4
+2026-01-07,Shift-A,CNC-01,Short Shot,4,2
+2026-01-07,Shift-B,CNC-01,Surface Sink,4,2
+2026-01-07,Shift-C,CNC-01,Dimensional OOT,6,4
+2026-01-07,Shift-A,CNC-02,Tool Chatter,3,2
+2026-01-07,Shift-B,CNC-02,Flash/Burr,4,2
+2026-01-07,Shift-C,CNC-02,Short Shot,6,3
+2026-01-07,Shift-A,CNC-03,Short Shot,11,4
+2026-01-07,Shift-B,CNC-03,Tool Chatter,9,3
+2026-01-07,Shift-C,CNC-03,Flash/Burr,14,6
+2026-01-07,Shift-A,CNC-04,Short Shot,4,3
+2026-01-07,Shift-B,CNC-04,Short Shot,6,2
+2026-01-07,Shift-C,CNC-04,Tool Chatter,3,2
+2026-01-08,Shift-A,IMM-01,Tool Chatter,16,9
+2026-01-08,Shift-B,IMM-01,Short Shot,16,10
+2026-01-08,Shift-C,IMM-01,Flash/Burr,19,8
+2026-01-08,Shift-A,IMM-02,Dimensional OOT,16,7
+2026-01-08,Shift-B,IMM-02,Flash/Burr,16,10
+2026-01-08,Shift-C,IMM-02,Flash/Burr,21,7
+2026-01-08,Shift-A,IMM-03,Tool Chatter,14,5
+2026-01-08,Shift-B,IMM-03,Surface Sink,19,10
+2026-01-08,Shift-C,IMM-03,Dimensional OOT,19,11
+2026-01-08,Shift-A,IMM-04,Surface Sink,12,4
+2026-01-08,Shift-B,IMM-04,Dimensional OOT,8,4
+2026-01-08,Shift-C,IMM-04,Short Shot,12,4
+2026-01-08,Shift-A,CNC-01,Dimensional OOT,4,1
+2026-01-08,Shift-B,CNC-01,Surface Sink,2,1
+2026-01-08,Shift-C,CNC-01,Dimensional OOT,4,2
+2026-01-08,Shift-A,CNC-02,Short Shot,5,3
+2026-01-08,Shift-B,CNC-02,Surface Sink,7,3
+2026-01-08,Shift-C,CNC-02,Flash/Burr,5,2
+2026-01-08,Shift-A,CNC-03,Tool Chatter,13,6
+2026-01-08,Shift-B,CNC-03,Tool Chatter,10,3
+2026-01-08,Shift-C,CNC-03,Tool Chatter,11,5
+2026-01-08,Shift-A,CNC-04,Dimensional OOT,4,2
+2026-01-08,Shift-B,CNC-04,Dimensional OOT,6,2
+2026-01-08,Shift-C,CNC-04,Short Shot,7,3
+2026-01-09,Shift-A,IMM-01,Dimensional OOT,19,6
+2026-01-09,Shift-B,IMM-01,Surface Sink,19,8
+2026-01-09,Shift-C,IMM-01,Dimensional OOT,21,7
+2026-01-09,Shift-A,IMM-02,Dimensional OOT,12,4
+2026-01-09,Shift-B,IMM-02,Flash/Burr,16,10
+2026-01-09,Shift-C,IMM-02,Flash/Burr,11,7
+2026-01-09,Shift-A,IMM-03,Tool Chatter,19,10
+2026-01-09,Shift-B,IMM-03,Tool Chatter,19,5
+2026-01-09,Shift-C,IMM-03,Dimensional OOT,17,11
+2026-01-09,Shift-A,IMM-04,Dimensional OOT,9,3
+2026-01-09,Shift-B,IMM-04,Surface Sink,10,4
+2026-01-09,Shift-C,IMM-04,Surface Sink,13,7
+2026-01-09,Shift-A,CNC-01,Tool Chatter,5,2
+2026-01-09,Shift-B,CNC-01,Dimensional OOT,5,2
+2026-01-09,Shift-C,CNC-01,Dimensional OOT,6,3
+2026-01-09,Shift-A,CNC-02,Short Shot,3,2
+2026-01-09,Shift-B,CNC-02,Dimensional OOT,5,3
+2026-01-09,Shift-C,CNC-02,Short Shot,3,1
+2026-01-09,Shift-A,CNC-03,Tool Chatter,10,5
+2026-01-09,Shift-B,CNC-03,Flash/Burr,9,5
+2026-01-09,Shift-C,CNC-03,Dimensional OOT,11,6
+2026-01-09,Shift-A,CNC-04,Tool Chatter,8,5
+2026-01-09,Shift-B,CNC-04,Surface Sink,6,2
+2026-01-09,Shift-C,CNC-04,Dimensional OOT,6,4
+2026-01-10,Shift-A,IMM-01,Tool Chatter,15,9
+2026-01-10,Shift-B,IMM-01,Surface Sink,15,5
+2026-01-10,Shift-C,IMM-01,Flash/Burr,18,9
+2026-01-10,Shift-A,IMM-02,Short Shot,12,5
+2026-01-10,Shift-B,IMM-02,Dimensional OOT,14,5
+2026-01-10,Shift-C,IMM-02,Surface Sink,13,5
+2026-01-10,Shift-A,IMM-03,Flash/Burr,21,9
+2026-01-10,Shift-B,IMM-03,Tool Chatter,18,10
+2026-01-10,Shift-C,IMM-03,Flash/Burr,21,7
+2026-01-10,Shift-A,IMM-04,Tool Chatter,9,3
+2026-01-10,Shift-B,IMM-04,Tool Chatter,14,7
+2026-01-10,Shift-C,IMM-04,Surface Sink,12,8
+2026-01-10,Shift-A,CNC-01,Dimensional OOT,5,2
+2026-01-10,Shift-B,CNC-01,Tool Chatter,5,3
+2026-01-10,Shift-C,CNC-01,Surface Sink,6,2
+2026-01-10,Shift-A,CNC-02,Short Shot,4,2
+2026-01-10,Shift-B,CNC-02,Tool Chatter,4,2
+2026-01-10,Shift-C,CNC-02,Flash/Burr,3,1
+2026-01-10,Shift-A,CNC-03,Tool Chatter,12,6
+2026-01-10,Shift-B,CNC-03,Surface Sink,13,3
+2026-01-10,Shift-C,CNC-03,Surface Sink,9,2
+2026-01-10,Shift-A,CNC-04,Tool Chatter,4,2
+2026-01-10,Shift-B,CNC-04,Short Shot,7,2
+2026-01-10,Shift-C,CNC-04,Short Shot,7,4
+2026-01-11,Shift-A,IMM-01,Dimensional OOT,15,8
+2026-01-11,Shift-B,IMM-01,Surface Sink,21,8
+2026-01-11,Shift-C,IMM-01,Short Shot,20,10
+2026-01-11,Shift-A,IMM-02,Short Shot,10,3
+2026-01-11,Shift-B,IMM-02,Dimensional OOT,6,2
+2026-01-11,Shift-C,IMM-02,Surface Sink,13,8
+2026-01-11,Shift-A,IMM-03,Dimensional OOT,21,9
+2026-01-11,Shift-B,IMM-03,Tool Chatter,13,4
+2026-01-11,Shift-C,IMM-03,Flash/Burr,32,20
+2026-01-11,Shift-A,IMM-04,Dimensional OOT,7,4
+2026-01-11,Shift-B,IMM-04,Dimensional OOT,8,3
+2026-01-11,Shift-C,IMM-04,Short Shot,9,3
+2026-01-11,Shift-A,CNC-01,Short Shot,2,1
+2026-01-11,Shift-B,CNC-01,Surface Sink,6,2
+2026-01-11,Shift-C,CNC-01,Surface Sink,4,2
+2026-01-11,Shift-A,CNC-02,Flash/Burr,2,1
+2026-01-11,Shift-B,CNC-02,Short Shot,6,4
+2026-01-11,Shift-C,CNC-02,Short Shot,4,2
+2026-01-11,Shift-A,CNC-03,Tool Chatter,6,3
+2026-01-11,Shift-B,CNC-03,Surface Sink,14,9
+2026-01-11,Shift-C,CNC-03,Dimensional OOT,10,3
+2026-01-11,Shift-A,CNC-04,Short Shot,5,2
+2026-01-11,Shift-B,CNC-04,Flash/Burr,5,3
+2026-01-11,Shift-C,CNC-04,Dimensional OOT,2,1
+2026-01-12,Shift-A,IMM-01,Surface Sink,14,4
+2026-01-12,Shift-B,IMM-01,Short Shot,13,5
+2026-01-12,Shift-C,IMM-01,Dimensional OOT,20,6
+2026-01-12,Shift-A,IMM-02,Tool Chatter,12,4
+2026-01-12,Shift-B,IMM-02,Flash/Burr,11,5
+2026-01-12,Shift-C,IMM-02,Dimensional OOT,17,11
+2026-01-12,Shift-A,IMM-03,Dimensional OOT,23,12
+2026-01-12,Shift-B,IMM-03,Tool Chatter,17,9
+2026-01-12,Shift-C,IMM-03,Dimensional OOT,23,13
+2026-01-12,Shift-A,IMM-04,Surface Sink,8,4
+2026-01-12,Shift-B,IMM-04,Flash/Burr,12,4
+2026-01-12,Shift-C,IMM-04,Flash/Burr,13,8
+2026-01-12,Shift-A,CNC-01,Flash/Burr,5,3
+2026-01-12,Shift-B,CNC-01,Surface Sink,5,2
+2026-01-12,Shift-C,CNC-01,Surface Sink,5,2
+2026-01-12,Shift-A,CNC-02,Short Shot,3,2
+2026-01-12,Shift-B,CNC-02,Surface Sink,6,2
+2026-01-12,Shift-C,CNC-02,Tool Chatter,5,1
+2026-01-12,Shift-A,CNC-03,Dimensional OOT,11,7
+2026-01-12,Shift-B,CNC-03,Dimensional OOT,11,4
+2026-01-12,Shift-C,CNC-03,Flash/Burr,9,5
+2026-01-12,Shift-A,CNC-04,Flash/Burr,4,2
+2026-01-12,Shift-B,CNC-04,Flash/Burr,6,3
+2026-01-12,Shift-C,CNC-04,Surface Sink,8,3
+2026-01-13,Shift-A,IMM-01,Flash/Burr,21,5
+2026-01-13,Shift-B,IMM-01,Dimensional OOT,12,4
+2026-01-13,Shift-C,IMM-01,Tool Chatter,12,7
+2026-01-13,Shift-A,IMM-02,Dimensional OOT,19,5
+2026-01-13,Shift-B,IMM-02,Dimensional OOT,13,7
+2026-01-13,Shift-C,IMM-02,Short Shot,22,12
+2026-01-13,Shift-A,IMM-03,Short Shot,17,6
+2026-01-13,Shift-B,IMM-03,Surface Sink,23,8
+2026-01-13,Shift-C,IMM-03,Surface Sink,20,10
+2026-01-13,Shift-A,IMM-04,Flash/Burr,12,6
+2026-01-13,Shift-B,IMM-04,Surface Sink,12,7
+2026-01-13,Shift-C,IMM-04,Tool Chatter,18,5
+2026-01-13,Shift-A,CNC-01,Flash/Burr,4,2
+2026-01-13,Shift-B,CNC-01,Flash/Burr,5,3
+2026-01-13,Shift-C,CNC-01,Surface Sink,3,1
+2026-01-13,Shift-A,CNC-02,Flash/Burr,2,1
+2026-01-13,Shift-B,CNC-02,Flash/Burr,2,1
+2026-01-13,Shift-C,CNC-02,Tool Chatter,5,3
+2026-01-13,Shift-A,CNC-03,Surface Sink,6,3
+2026-01-13,Shift-B,CNC-03,Dimensional OOT,10,6
+2026-01-13,Shift-C,CNC-03,Tool Chatter,6,2
+2026-01-13,Shift-A,CNC-04,Surface Sink,7,4
+2026-01-13,Shift-B,CNC-04,Surface Sink,6,4
+2026-01-13,Shift-C,CNC-04,Dimensional OOT,5,3
+2026-01-14,Shift-A,IMM-01,Dimensional OOT,10,6
+2026-01-14,Shift-B,IMM-01,Tool Chatter,11,4
+2026-01-14,Shift-C,IMM-01,Flash/Burr,23,14
+2026-01-14,Shift-A,IMM-02,Surface Sink,16,10
+2026-01-14,Shift-B,IMM-02,Short Shot,20,12
+2026-01-14,Shift-C,IMM-02,Flash/Burr,14,7
+2026-01-14,Shift-A,IMM-03,Short Shot,22,6
+2026-01-14,Shift-B,IMM-03,Tool Chatter,24,11
+2026-01-14,Shift-C,IMM-03,Short Shot,26,15
+2026-01-14,Shift-A,IMM-04,Surface Sink,8,2
+2026-01-14,Shift-B,IMM-04,Flash/Burr,15,6
+2026-01-14,Shift-C,IMM-04,Surface Sink,11,3
+2026-01-14,Shift-A,CNC-01,Short Shot,4,1
+2026-01-14,Shift-B,CNC-01,Flash/Burr,6,3
+2026-01-14,Shift-C,CNC-01,Flash/Burr,5,2
+2026-01-14,Shift-A,CNC-02,Surface Sink,6,2
+2026-01-14,Shift-B,CNC-02,Tool Chatter,3,1
+2026-01-14,Shift-C,CNC-02,Short Shot,3,2
+2026-01-14,Shift-A,CNC-03,Surface Sink,10,4
+2026-01-14,Shift-B,CNC-03,Short Shot,8,4
+2026-01-14,Shift-C,CNC-03,Short Shot,8,5
+2026-01-14,Shift-A,CNC-04,Tool Chatter,4,2
+2026-01-14,Shift-B,CNC-04,Short Shot,7,4
+2026-01-14,Shift-C,CNC-04,Flash/Burr,5,3
+2026-01-15,Shift-A,IMM-01,Tool Chatter,13,5
+2026-01-15,Shift-B,IMM-01,Short Shot,6,3
+2026-01-15,Shift-C,IMM-01,Surface Sink,10,6
+2026-01-15,Shift-A,IMM-02,Surface Sink,9,5
+2026-01-15,Shift-B,IMM-02,Tool Chatter,15,9
+2026-01-15,Shift-C,IMM-02,Tool Chatter,7,4
+2026-01-15,Shift-A,IMM-03,Short Shot,13,4
+2026-01-15,Shift-B,IMM-03,Surface Sink,14,8
+2026-01-15,Shift-C,IMM-03,Surface Sink,23,15
+2026-01-15,Shift-A,IMM-04,Dimensional OOT,15,6
+2026-01-15,Shift-B,IMM-04,Dimensional OOT,12,4
+2026-01-15,Shift-C,IMM-04,Tool Chatter,16,6
+2026-01-15,Shift-A,CNC-01,Dimensional OOT,2,1
+2026-01-15,Shift-B,CNC-01,Short Shot,5,2
+2026-01-15,Shift-C,CNC-01,Flash/Burr,7,4
+2026-01-15,Shift-A,CNC-02,Short Shot,4,2
+2026-01-15,Shift-B,CNC-02,Tool Chatter,4,2
+2026-01-15,Shift-C,CNC-02,Surface Sink,5,3
+2026-01-15,Shift-A,CNC-03,Dimensional OOT,6,2
+2026-01-15,Shift-B,CNC-03,Surface Sink,10,5
+2026-01-15,Shift-C,CNC-03,Short Shot,12,7
+2026-01-15,Shift-A,CNC-04,Dimensional OOT,6,3
+2026-01-15,Shift-B,CNC-04,Short Shot,7,4
+2026-01-15,Shift-C,CNC-04,Short Shot,8,4
+2026-01-16,Shift-A,IMM-01,Dimensional OOT,18,11
+2026-01-16,Shift-B,IMM-01,Dimensional OOT,15,8
+2026-01-16,Shift-C,IMM-01,Short Shot,12,6
+2026-01-16,Shift-A,IMM-02,Flash/Burr,13,6
+2026-01-16,Shift-B,IMM-02,Tool Chatter,12,3
+2026-01-16,Shift-C,IMM-02,Dimensional OOT,12,6
+2026-01-16,Shift-A,IMM-03,Flash/Burr,19,7
+2026-01-16,Shift-B,IMM-03,Dimensional OOT,16,9
+2026-01-16,Shift-C,IMM-03,Tool Chatter,22,14
+2026-01-16,Shift-A,IMM-04,Dimensional OOT,12,4
+2026-01-16,Shift-B,IMM-04,Short Shot,10,6
+2026-01-16,Shift-C,IMM-04,Flash/Burr,14,8
+2026-01-16,Shift-A,CNC-01,Dimensional OOT,4,1
+2026-01-16,Shift-B,CNC-01,Short Shot,3,1
+2026-01-16,Shift-C,CNC-01,Flash/Burr,6,2
+2026-01-16,Shift-A,CNC-02,Surface Sink,3,1
+2026-01-16,Shift-B,CNC-02,Short Shot,2,1
+2026-01-16,Shift-C,CNC-02,Dimensional OOT,5,3
+2026-01-16,Shift-A,CNC-03,Dimensional OOT,12,6
+2026-01-16,Shift-B,CNC-03,Short Shot,12,6
+2026-01-16,Shift-C,CNC-03,Flash/Burr,11,6
+2026-01-16,Shift-A,CNC-04,Dimensional OOT,8,4
+2026-01-16,Shift-B,CNC-04,Surface Sink,7,4
+2026-01-16,Shift-C,CNC-04,Flash/Burr,6,2
+2026-01-17,Shift-A,IMM-01,Surface Sink,8,3
+2026-01-17,Shift-B,IMM-01,Short Shot,23,9
+2026-01-17,Shift-C,IMM-01,Short Shot,14,4
+2026-01-17,Shift-A,IMM-02,Surface Sink,16,8
+2026-01-17,Shift-B,IMM-02,Tool Chatter,9,3
+2026-01-17,Shift-C,IMM-02,Short Shot,27,11
+2026-01-17,Shift-A,IMM-03,Flash/Burr,8,2
+2026-01-17,Shift-B,IMM-03,Surface Sink,14,8
+2026-01-17,Shift-C,IMM-03,Tool Chatter,24,7
+2026-01-17,Shift-A,IMM-04,Flash/Burr,12,4
+2026-01-17,Shift-B,IMM-04,Surface Sink,9,4
+2026-01-17,Shift-C,IMM-04,Surface Sink,8,4
+2026-01-17,Shift-A,CNC-01,Flash/Burr,6,4
+2026-01-17,Shift-B,CNC-01,Tool Chatter,3,1
+2026-01-17,Shift-C,CNC-01,Flash/Burr,4,3
+2026-01-17,Shift-A,CNC-02,Tool Chatter,4,1
+2026-01-17,Shift-B,CNC-02,Surface Sink,4,1
+2026-01-17,Shift-C,CNC-02,Dimensional OOT,4,2
+2026-01-17,Shift-A,CNC-03,Surface Sink,10,3
+2026-01-17,Shift-B,CNC-03,Tool Chatter,15,8
+2026-01-17,Shift-C,CNC-03,Flash/Burr,11,3
+2026-01-17,Shift-A,CNC-04,Tool Chatter,6,3
+2026-01-17,Shift-B,CNC-04,Surface Sink,4,1
+2026-01-17,Shift-C,CNC-04,Flash/Burr,5,2
+2026-01-18,Shift-A,IMM-01,Flash/Burr,11,4
+2026-01-18,Shift-B,IMM-01,Tool Chatter,14,5
+2026-01-18,Shift-C,IMM-01,Flash/Burr,7,3
+2026-01-18,Shift-A,IMM-02,Dimensional OOT,10,5
+2026-01-18,Shift-B,IMM-02,Flash/Burr,15,7
+2026-01-18,Shift-C,IMM-02,Flash/Burr,25,7
+2026-01-18,Shift-A,IMM-03,Surface Sink,17,9
+2026-01-18,Shift-B,IMM-03,Surface Sink,19,12
+2026-01-18,Shift-C,IMM-03,Flash/Burr,18,5
+2026-01-18,Shift-A,IMM-04,Flash/Burr,5,3
+2026-01-18,Shift-B,IMM-04,Tool Chatter,10,3
+2026-01-18,Shift-C,IMM-04,Tool Chatter,11,3
+2026-01-18,Shift-A,CNC-01,Short Shot,5,2
+2026-01-18,Shift-B,CNC-01,Flash/Burr,4,2
+2026-01-18,Shift-C,CNC-01,Dimensional OOT,4,2
+2026-01-18,Shift-A,CNC-02,Dimensional OOT,3,1
+2026-01-18,Shift-B,CNC-02,Short Shot,5,3
+2026-01-18,Shift-C,CNC-02,Short Shot,4,1
+2026-01-18,Shift-A,CNC-03,Flash/Burr,13,5
+2026-01-18,Shift-B,CNC-03,Dimensional OOT,9,5
+2026-01-18,Shift-C,CNC-03,Surface Sink,13,5
+2026-01-18,Shift-A,CNC-04,Tool Chatter,2,1
+2026-01-18,Shift-B,CNC-04,Surface Sink,4,2
+2026-01-18,Shift-C,CNC-04,Surface Sink,5,3
+2026-01-19,Shift-A,IMM-01,Surface Sink,20,7
+2026-01-19,Shift-B,IMM-01,Surface Sink,16,8
+2026-01-19,Shift-C,IMM-01,Flash/Burr,19,8
+2026-01-19,Shift-A,IMM-02,Surface Sink,20,11
+2026-01-19,Shift-B,IMM-02,Surface Sink,9,3
+2026-01-19,Shift-C,IMM-02,Short Shot,6,4
+2026-01-19,Shift-A,IMM-03,Surface Sink,16,10
+2026-01-19,Shift-B,IMM-03,Flash/Burr,21,9
+2026-01-19,Shift-C,IMM-03,Surface Sink,12,5
+2026-01-19,Shift-A,IMM-04,Surface Sink,7,3
+2026-01-19,Shift-B,IMM-04,Flash/Burr,14,4
+2026-01-19,Shift-C,IMM-04,Surface Sink,15,9
+2026-01-19,Shift-A,CNC-01,Tool Chatter,6,2
+2026-01-19,Shift-B,CNC-01,Short Shot,3,1
+2026-01-19,Shift-C,CNC-01,Flash/Burr,8,5
+2026-01-19,Shift-A,CNC-02,Flash/Burr,4,2
+2026-01-19,Shift-B,CNC-02,Short Shot,2,1
+2026-01-19,Shift-C,CNC-02,Short Shot,6,3
+2026-01-19,Shift-A,CNC-03,Flash/Burr,11,6
+2026-01-19,Shift-B,CNC-03,Flash/Burr,7,3
+2026-01-19,Shift-C,CNC-03,Short Shot,14,8
+2026-01-19,Shift-A,CNC-04,Short Shot,5,2
+2026-01-19,Shift-B,CNC-04,Dimensional OOT,5,3
+2026-01-19,Shift-C,CNC-04,Surface Sink,6,4
+2026-01-20,Shift-A,IMM-01,Surface Sink,14,8
+2026-01-20,Shift-B,IMM-01,Tool Chatter,16,6
+2026-01-20,Shift-C,IMM-01,Short Shot,19,9
+2026-01-20,Shift-A,IMM-02,Surface Sink,8,3
+2026-01-20,Shift-B,IMM-02,Dimensional OOT,18,9
+2026-01-20,Shift-C,IMM-02,Dimensional OOT,11,4
+2026-01-20,Shift-A,IMM-03,Short Shot,15,6
+2026-01-20,Shift-B,IMM-03,Flash/Burr,20,11
+2026-01-20,Shift-C,IMM-03,Tool Chatter,29,11
+2026-01-20,Shift-A,IMM-04,Surface Sink,16,7
+2026-01-20,Shift-B,IMM-04,Flash/Burr,6,3
+2026-01-20,Shift-C,IMM-04,Dimensional OOT,9,6
+2026-01-20,Shift-A,CNC-01,Tool Chatter,4,2
+2026-01-20,Shift-B,CNC-01,Tool Chatter,3,2
+2026-01-20,Shift-C,CNC-01,Dimensional OOT,5,2
+2026-01-20,Shift-A,CNC-02,Surface Sink,6,2
+2026-01-20,Shift-B,CNC-02,Tool Chatter,5,2
+2026-01-20,Shift-C,CNC-02,Flash/Burr,3,2
+2026-01-20,Shift-A,CNC-03,Dimensional OOT,10,5
+2026-01-20,Shift-B,CNC-03,Surface Sink,10,6
+2026-01-20,Shift-C,CNC-03,Tool Chatter,7,2
+2026-01-20,Shift-A,CNC-04,Flash/Burr,6,2
+2026-01-20,Shift-B,CNC-04,Short Shot,11,4
+2026-01-20,Shift-C,CNC-04,Surface Sink,6,4
+2026-01-21,Shift-A,IMM-01,Surface Sink,8,4
+2026-01-21,Shift-B,IMM-01,Surface Sink,17,7
+2026-01-21,Shift-C,IMM-01,Short Shot,20,7
+2026-01-21,Shift-A,IMM-02,Surface Sink,17,9
+2026-01-21,Shift-B,IMM-02,Flash/Burr,13,5
+2026-01-21,Shift-C,IMM-02,Tool Chatter,18,8
+2026-01-21,Shift-A,IMM-03,Surface Sink,5,2
+2026-01-21,Shift-B,IMM-03,Dimensional OOT,22,6
+2026-01-21,Shift-C,IMM-03,Flash/Burr,21,12
+2026-01-21,Shift-A,IMM-04,Dimensional OOT,10,5
+2026-01-21,Shift-B,IMM-04,Tool Chatter,14,4
+2026-01-21,Shift-C,IMM-04,Dimensional OOT,11,5
+2026-01-21,Shift-A,CNC-01,Surface Sink,6,2
+2026-01-21,Shift-B,CNC-01,Surface Sink,6,4
+2026-01-21,Shift-C,CNC-01,Surface Sink,5,3
+2026-01-21,Shift-A,CNC-02,Dimensional OOT,3,1
+2026-01-21,Shift-B,CNC-02,Flash/Burr,4,1
+2026-01-21,Shift-C,CNC-02,Surface Sink,5,2
+2026-01-21,Shift-A,CNC-03,Flash/Burr,4,2
+2026-01-21,Shift-B,CNC-03,Surface Sink,11,5
+2026-01-21,Shift-C,CNC-03,Flash/Burr,14,4
+2026-01-21,Shift-A,CNC-04,Tool Chatter,5,3
+2026-01-21,Shift-B,CNC-04,Surface Sink,5,3
+2026-01-21,Shift-C,CNC-04,Tool Chatter,5,2
+2026-01-22,Shift-A,IMM-01,Short Shot,14,8
+2026-01-22,Shift-B,IMM-01,Dimensional OOT,17,6
+2026-01-22,Shift-C,IMM-01,Tool Chatter,23,9
+2026-01-22,Shift-A,IMM-02,Short Shot,11,4
+2026-01-22,Shift-B,IMM-02,Short Shot,18,9
+2026-01-22,Shift-C,IMM-02,Surface Sink,7,2
+2026-01-22,Shift-A,IMM-03,Dimensional OOT,13,3
+2026-01-22,Shift-B,IMM-03,Short Shot,14,9
+2026-01-22,Shift-C,IMM-03,Surface Sink,33,13
+2026-01-22,Shift-A,IMM-04,Dimensional OOT,9,5
+2026-01-22,Shift-B,IMM-04,Tool Chatter,12,4
+2026-01-22,Shift-C,IMM-04,Tool Chatter,13,7
+2026-01-22,Shift-A,CNC-01,Tool Chatter,6,2
+2026-01-22,Shift-B,CNC-01,Tool Chatter,4,2
+2026-01-22,Shift-C,CNC-01,Flash/Burr,6,2
+2026-01-22,Shift-A,CNC-02,Dimensional OOT,3,1
+2026-01-22,Shift-B,CNC-02,Flash/Burr,6,2
+2026-01-22,Shift-C,CNC-02,Surface Sink,4,2
+2026-01-22,Shift-A,CNC-03,Dimensional OOT,8,5
+2026-01-22,Shift-B,CNC-03,Tool Chatter,6,3
+2026-01-22,Shift-C,CNC-03,Flash/Burr,15,10
+2026-01-22,Shift-A,CNC-04,Tool Chatter,7,4
+2026-01-22,Shift-B,CNC-04,Flash/Burr,4,1
+2026-01-22,Shift-C,CNC-04,Surface Sink,4,1
+2026-01-23,Shift-A,IMM-01,Flash/Burr,9,5
+2026-01-23,Shift-B,IMM-01,Dimensional OOT,17,5
+2026-01-23,Shift-C,IMM-01,Dimensional OOT,19,6
+2026-01-23,Shift-A,IMM-02,Tool Chatter,14,8
+2026-01-23,Shift-B,IMM-02,Surface Sink,11,4
+2026-01-23,Shift-C,IMM-02,Surface Sink,11,3
+2026-01-23,Shift-A,IMM-03,Flash/Burr,10,5
+2026-01-23,Shift-B,IMM-03,Flash/Burr,13,6
+2026-01-23,Shift-C,IMM-03,Flash/Burr,17,8
+2026-01-23,Shift-A,IMM-04,Flash/Burr,10,6
+2026-01-23,Shift-B,IMM-04,Flash/Burr,12,4
+2026-01-23,Shift-C,IMM-04,Surface Sink,13,4
+2026-01-23,Shift-A,CNC-01,Short Shot,4,2
+2026-01-23,Shift-B,CNC-01,Dimensional OOT,6,4
+2026-01-23,Shift-C,CNC-01,Surface Sink,4,2
+2026-01-23,Shift-A,CNC-02,Short Shot,4,2
+2026-01-23,Shift-B,CNC-02,Tool Chatter,4,3
+2026-01-23,Shift-C,CNC-02,Tool Chatter,5,2
+2026-01-23,Shift-A,CNC-03,Tool Chatter,9,5
+2026-01-23,Shift-B,CNC-03,Dimensional OOT,13,4
+2026-01-23,Shift-C,CNC-03,Tool Chatter,17,6
+2026-01-23,Shift-A,CNC-04,Flash/Burr,5,2
+2026-01-23,Shift-B,CNC-04,Dimensional OOT,7,2
+2026-01-23,Shift-C,CNC-04,Tool Chatter,6,2
+2026-01-24,Shift-A,IMM-01,Surface Sink,18,8
+2026-01-24,Shift-B,IMM-01,Dimensional OOT,19,9
+2026-01-24,Shift-C,IMM-01,Dimensional OOT,20,6
+2026-01-24,Shift-A,IMM-02,Short Shot,12,3
+2026-01-24,Shift-B,IMM-02,Tool Chatter,24,7
+2026-01-24,Shift-C,IMM-02,Dimensional OOT,20,7
+2026-01-24,Shift-A,IMM-03,Surface Sink,20,10
+2026-01-24,Shift-B,IMM-03,Surface Sink,20,13
+2026-01-24,Shift-C,IMM-03,Surface Sink,15,9
+2026-01-24,Shift-A,IMM-04,Short Shot,11,5
+2026-01-24,Shift-B,IMM-04,Dimensional OOT,15,6
+2026-01-24,Shift-C,IMM-04,Tool Chatter,15,6
+2026-01-24,Shift-A,CNC-01,Dimensional OOT,4,2
+2026-01-24,Shift-B,CNC-01,Surface Sink,3,1
+2026-01-24,Shift-C,CNC-01,Surface Sink,3,1
+2026-01-24,Shift-A,CNC-02,Surface Sink,3,1
+2026-01-24,Shift-B,CNC-02,Dimensional OOT,3,2
+2026-01-24,Shift-C,CNC-02,Tool Chatter,6,2
+2026-01-24,Shift-A,CNC-03,Surface Sink,11,6
+2026-01-24,Shift-B,CNC-03,Dimensional OOT,11,4
+2026-01-24,Shift-C,CNC-03,Surface Sink,12,5
+2026-01-24,Shift-A,CNC-04,Short Shot,6,3
+2026-01-24,Shift-B,CNC-04,Tool Chatter,6,3
+2026-01-24,Shift-C,CNC-04,Surface Sink,4,1
+2026-01-25,Shift-A,IMM-01,Dimensional OOT,17,11
+2026-01-25,Shift-B,IMM-01,Short Shot,19,10
+2026-01-25,Shift-C,IMM-01,Short Shot,18,6
+2026-01-25,Shift-A,IMM-02,Flash/Burr,10,3
+2026-01-25,Shift-B,IMM-02,Flash/Burr,19,12
+2026-01-25,Shift-C,IMM-02,Surface Sink,15,7
+2026-01-25,Shift-A,IMM-03,Short Shot,18,9
+2026-01-25,Shift-B,IMM-03,Surface Sink,15,9
+2026-01-25,Shift-C,IMM-03,Short Shot,27,17
+2026-01-25,Shift-A,IMM-04,Surface Sink,19,11
+2026-01-25,Shift-B,IMM-04,Tool Chatter,8,2
+2026-01-25,Shift-C,IMM-04,Flash/Burr,12,4
+2026-01-25,Shift-A,CNC-01,Flash/Burr,6,3
+2026-01-25,Shift-B,CNC-01,Dimensional OOT,4,1
+2026-01-25,Shift-C,CNC-01,Tool Chatter,4,2
+2026-01-25,Shift-A,CNC-02,Dimensional OOT,4,2
+2026-01-25,Shift-B,CNC-02,Flash/Burr,5,2
+2026-01-25,Shift-C,CNC-02,Surface Sink,3,2
+2026-01-25,Shift-A,CNC-03,Short Shot,8,3
+2026-01-25,Shift-B,CNC-03,Dimensional OOT,8,2
+2026-01-25,Shift-C,CNC-03,Short Shot,11,4
+2026-01-25,Shift-A,CNC-04,Short Shot,4,3
+2026-01-25,Shift-B,CNC-04,Short Shot,6,3
+2026-01-25,Shift-C,CNC-04,Flash/Burr,5,3
+2026-01-26,Shift-A,IMM-01,Tool Chatter,19,9
+2026-01-26,Shift-B,IMM-01,Flash/Burr,16,7
+2026-01-26,Shift-C,IMM-01,Flash/Burr,11,5
+2026-01-26,Shift-A,IMM-02,Surface Sink,12,4
+2026-01-26,Shift-B,IMM-02,Short Shot,19,11
+2026-01-26,Shift-C,IMM-02,Surface Sink,25,14
+2026-01-26,Shift-A,IMM-03,Tool Chatter,29,17
+2026-01-26,Shift-B,IMM-03,Flash/Burr,24,7
+2026-01-26,Shift-C,IMM-03,Dimensional OOT,15,4
+2026-01-26,Shift-A,IMM-04,Tool Chatter,8,3
+2026-01-26,Shift-B,IMM-04,Surface Sink,8,5
+2026-01-26,Shift-C,IMM-04,Surface Sink,11,7
+2026-01-26,Shift-A,CNC-01,Flash/Burr,3,2
+2026-01-26,Shift-B,CNC-01,Short Shot,5,3
+2026-01-26,Shift-C,CNC-01,Dimensional OOT,7,5
+2026-01-26,Shift-A,CNC-02,Dimensional OOT,5,2
+2026-01-26,Shift-B,CNC-02,Dimensional OOT,5,2
+2026-01-26,Shift-C,CNC-02,Tool Chatter,5,3
+2026-01-26,Shift-A,CNC-03,Surface Sink,8,3
+2026-01-26,Shift-B,CNC-03,Surface Sink,14,7
+2026-01-26,Shift-C,CNC-03,Surface Sink,4,2
+2026-01-26,Shift-A,CNC-04,Flash/Burr,6,2
+2026-01-26,Shift-B,CNC-04,Surface Sink,8,4
+2026-01-26,Shift-C,CNC-04,Dimensional OOT,7,4
+2026-01-27,Shift-A,IMM-01,Surface Sink,16,10
+2026-01-27,Shift-B,IMM-01,Dimensional OOT,10,6
+2026-01-27,Shift-C,IMM-01,Flash/Burr,24,7
+2026-01-27,Shift-A,IMM-02,Surface Sink,14,8
+2026-01-27,Shift-B,IMM-02,Dimensional OOT,24,9
+2026-01-27,Shift-C,IMM-02,Tool Chatter,20,11
+2026-01-27,Shift-A,IMM-03,Short Shot,16,9
+2026-01-27,Shift-B,IMM-03,Short Shot,14,6
+2026-01-27,Shift-C,IMM-03,Dimensional OOT,22,12
+2026-01-27,Shift-A,IMM-04,Flash/Burr,8,3
+2026-01-27,Shift-B,IMM-04,Tool Chatter,15,5
+2026-01-27,Shift-C,IMM-04,Surface Sink,10,4
+2026-01-27,Shift-A,CNC-01,Tool Chatter,4,2
+2026-01-27,Shift-B,CNC-01,Surface Sink,7,2
+2026-01-27,Shift-C,CNC-01,Dimensional OOT,6,3
+2026-01-27,Shift-A,CNC-02,Tool Chatter,3,2
+2026-01-27,Shift-B,CNC-02,Short Shot,7,3
+2026-01-27,Shift-C,CNC-02,Tool Chatter,3,2
+2026-01-27,Shift-A,CNC-03,Short Shot,10,4
+2026-01-27,Shift-B,CNC-03,Flash/Burr,19,8
+2026-01-27,Shift-C,CNC-03,Surface Sink,15,8
+2026-01-27,Shift-A,CNC-04,Flash/Burr,5,3
+2026-01-27,Shift-B,CNC-04,Short Shot,6,2
+2026-01-27,Shift-C,CNC-04,Short Shot,7,4
+2026-01-28,Shift-A,IMM-01,Surface Sink,18,12
+2026-01-28,Shift-B,IMM-01,Short Shot,12,7
+2026-01-28,Shift-C,IMM-01,Dimensional OOT,23,9
+2026-01-28,Shift-A,IMM-02,Tool Chatter,10,6
+2026-01-28,Shift-B,IMM-02,Tool Chatter,12,3
+2026-01-28,Shift-C,IMM-02,Flash/Burr,22,10
+2026-01-28,Shift-A,IMM-03,Flash/Burr,14,4
+2026-01-28,Shift-B,IMM-03,Tool Chatter,19,7
+2026-01-28,Shift-C,IMM-03,Dimensional OOT,16,8
+2026-01-28,Shift-A,IMM-04,Tool Chatter,13,6
+2026-01-28,Shift-B,IMM-04,Flash/Burr,11,3
+2026-01-28,Shift-C,IMM-04,Flash/Burr,9,5
+2026-01-28,Shift-A,CNC-01,Flash/Burr,6,3
+2026-01-28,Shift-B,CNC-01,Dimensional OOT,5,2
+2026-01-28,Shift-C,CNC-01,Flash/Burr,6,2
+2026-01-28,Shift-A,CNC-02,Short Shot,5,3
+2026-01-28,Shift-B,CNC-02,Surface Sink,3,1
+2026-01-28,Shift-C,CNC-02,Tool Chatter,4,3
+2026-01-28,Shift-A,CNC-03,Tool Chatter,9,3
+2026-01-28,Shift-B,CNC-03,Tool Chatter,4,2
+2026-01-28,Shift-C,CNC-03,Short Shot,7,4
+2026-01-28,Shift-A,CNC-04,Tool Chatter,4,1
+2026-01-28,Shift-C,CNC-04,Dimensional OOT,8,4
+2026-01-29,Shift-A,IMM-01,Dimensional OOT,15,4
+2026-01-29,Shift-B,IMM-01,Surface Sink,14,5
+2026-01-29,Shift-C,IMM-01,Dimensional OOT,16,5
+2026-01-29,Shift-A,IMM-02,Surface Sink,18,9
+2026-01-29,Shift-B,IMM-02,Tool Chatter,18,5
+2026-01-29,Shift-C,IMM-02,Tool Chatter,18,9
+2026-01-29,Shift-A,IMM-03,Short Shot,16,6
+2026-01-29,Shift-B,IMM-03,Surface Sink,21,13
+2026-01-29,Shift-C,IMM-03,Flash/Burr,23,11
+2026-01-29,Shift-A,IMM-04,Flash/Burr,16,7
+2026-01-29,Shift-B,IMM-04,Flash/Burr,9,3
+2026-01-29,Shift-C,IMM-04,Flash/Burr,14,4
+2026-01-29,Shift-A,CNC-01,Flash/Burr,4,2
+2026-01-29,Shift-B,CNC-01,Dimensional OOT,3,1
+2026-01-29,Shift-C,CNC-01,Surface Sink,5,2
+2026-01-29,Shift-A,CNC-02,Short Shot,3,1
+2026-01-29,Shift-B,CNC-02,Dimensional OOT,4,2
+2026-01-29,Shift-C,CNC-02,Dimensional OOT,7,4
+2026-01-29,Shift-A,CNC-03,Surface Sink,7,3
+2026-01-29,Shift-B,CNC-03,Dimensional OOT,14,5
+2026-01-29,Shift-C,CNC-03,Flash/Burr,13,7
+2026-01-29,Shift-A,CNC-04,Dimensional OOT,7,4
+2026-01-29,Shift-B,CNC-04,Surface Sink,5,1
+2026-01-29,Shift-C,CNC-04,Tool Chatter,5,3
+2026-01-30,Shift-A,IMM-01,Dimensional OOT,9,5
+2026-01-30,Shift-B,IMM-01,Surface Sink,17,10
+2026-01-30,Shift-C,IMM-01,Flash/Burr,18,7
+2026-01-30,Shift-A,IMM-02,Surface Sink,16,9
+2026-01-30,Shift-B,IMM-02,Flash/Burr,17,7
+2026-01-30,Shift-C,IMM-02,Tool Chatter,12,3
+2026-01-30,Shift-A,IMM-03,Tool Chatter,16,5
+2026-01-30,Shift-B,IMM-03,Dimensional OOT,15,9
+2026-01-30,Shift-C,IMM-03,Flash/Burr,28,17
+2026-01-30,Shift-A,IMM-04,Tool Chatter,12,6
+2026-01-30,Shift-B,IMM-04,Surface Sink,12,6
+2026-01-30,Shift-C,IMM-04,Short Shot,10,5
+2026-01-30,Shift-A,CNC-01,Surface Sink,4,1
+2026-01-30,Shift-B,CNC-01,Dimensional OOT,3,1
+2026-01-30,Shift-C,CNC-01,Flash/Burr,7,3
+2026-01-30,Shift-A,CNC-02,Short Shot,4,1
+2026-01-30,Shift-B,CNC-02,Short Shot,3,1
+2026-01-30,Shift-C,CNC-02,Dimensional OOT,4,2
+2026-01-30,Shift-A,CNC-03,Short Shot,3,1
+2026-01-30,Shift-B,CNC-03,Short Shot,12,5
+2026-01-30,Shift-C,CNC-03,Dimensional OOT,10,6
+2026-01-30,Shift-A,CNC-04,Surface Sink,5,2
+2026-01-30,Shift-B,CNC-04,Dimensional OOT,5,3
+2026-01-30,Shift-C,CNC-04,Tool Chatter,6,3
+2026-01-31,Shift-A,IMM-01,Surface Sink,15,5
+2026-01-31,Shift-B,IMM-01,Dimensional OOT,17,6
+2026-01-31,Shift-C,IMM-01,Short Shot,17,11
+2026-01-31,Shift-A,IMM-02,Short Shot,15,6
+2026-01-31,Shift-B,IMM-02,Dimensional OOT,17,7
+2026-01-31,Shift-C,IMM-02,Dimensional OOT,15,9
+2026-01-31,Shift-A,IMM-03,Flash/Burr,19,9
+2026-01-31,Shift-B,IMM-03,Tool Chatter,23,13
+2026-01-31,Shift-C,IMM-03,Surface Sink,21,7
+2026-01-31,Shift-A,IMM-04,Flash/Burr,8,5
+2026-01-31,Shift-B,IMM-04,Dimensional OOT,6,2
+2026-01-31,Shift-C,IMM-04,Short Shot,9,2
+2026-01-31,Shift-A,CNC-01,Dimensional OOT,6,4
+2026-01-31,Shift-B,CNC-01,Flash/Burr,6,2
+2026-01-31,Shift-C,CNC-01,Short Shot,6,4
+2026-01-31,Shift-A,CNC-02,Short Shot,5,2
+2026-01-31,Shift-B,CNC-02,Dimensional OOT,4,2
+2026-01-31,Shift-C,CNC-02,Surface Sink,6,2
+2026-01-31,Shift-A,CNC-03,Flash/Burr,11,3
+2026-01-31,Shift-B,CNC-03,Short Shot,12,7
+2026-01-31,Shift-C,CNC-03,Dimensional OOT,6,2
+2026-01-31,Shift-A,CNC-04,Dimensional OOT,5,3
+2026-01-31,Shift-B,CNC-04,Short Shot,6,2
+2026-01-31,Shift-C,CNC-04,Tool Chatter,4,1
+2026-02-01,Shift-A,IMM-01,Short Shot,15,4
+2026-02-01,Shift-B,IMM-01,Short Shot,21,5
+2026-02-01,Shift-C,IMM-01,Flash/Burr,15,6
+2026-02-01,Shift-A,IMM-02,Dimensional OOT,12,5
+2026-02-01,Shift-B,IMM-02,Dimensional OOT,16,9
+2026-02-01,Shift-C,IMM-02,Tool Chatter,10,4
+2026-02-01,Shift-A,IMM-03,Dimensional OOT,18,5
+2026-02-01,Shift-B,IMM-03,Surface Sink,26,16
+2026-02-01,Shift-C,IMM-03,Short Shot,17,6
+2026-02-01,Shift-A,IMM-04,Surface Sink,7,2
+2026-02-01,Shift-B,IMM-04,Dimensional OOT,21,7
+2026-02-01,Shift-C,IMM-04,Short Shot,11,3
+2026-02-01,Shift-A,CNC-01,Surface Sink,3,1
+2026-02-01,Shift-B,CNC-01,Dimensional OOT,3,1
+2026-02-01,Shift-C,CNC-01,Dimensional OOT,4,2
+2026-02-01,Shift-A,CNC-02,Surface Sink,4,3
+2026-02-01,Shift-B,CNC-02,Surface Sink,4,2
+2026-02-01,Shift-C,CNC-02,Short Shot,5,1
+2026-02-01,Shift-A,CNC-03,Tool Chatter,9,5
+2026-02-01,Shift-B,CNC-03,Tool Chatter,6,2
+2026-02-01,Shift-C,CNC-03,Surface Sink,6,3
+2026-02-01,Shift-A,CNC-04,Short Shot,5,2
+2026-02-01,Shift-B,CNC-04,Surface Sink,8,3
+2026-02-01,Shift-C,CNC-04,Dimensional OOT,7,4
+2026-02-02,Shift-A,IMM-01,Tool Chatter,10,3
+2026-02-02,Shift-B,IMM-01,Flash/Burr,14,7
+2026-02-02,Shift-C,IMM-01,Tool Chatter,20,11
+2026-02-02,Shift-A,IMM-02,Surface Sink,20,10
+2026-02-02,Shift-B,IMM-02,Tool Chatter,11,6
+2026-02-02,Shift-C,IMM-02,Surface Sink,19,10
+2026-02-02,Shift-A,IMM-03,Short Shot,27,8
+2026-02-02,Shift-B,IMM-03,Short Shot,11,6
+2026-02-02,Shift-C,IMM-03,Tool Chatter,22,10
+2026-02-02,Shift-A,IMM-04,Surface Sink,9,3
+2026-02-02,Shift-B,IMM-04,Short Shot,11,3
+2026-02-02,Shift-C,IMM-04,Surface Sink,12,5
+2026-02-02,Shift-A,CNC-01,Tool Chatter,3,2
+2026-02-02,Shift-B,CNC-01,Short Shot,4,2
+2026-02-02,Shift-C,CNC-01,Tool Chatter,5,2
+2026-02-02,Shift-A,CNC-02,Tool Chatter,4,2
+2026-02-02,Shift-B,CNC-02,Short Shot,5,2
+2026-02-02,Shift-C,CNC-02,Dimensional OOT,4,1
+2026-02-02,Shift-A,CNC-03,Short Shot,10,5
+2026-02-02,Shift-B,CNC-03,Flash/Burr,10,3
+2026-02-02,Shift-C,CNC-03,Flash/Burr,12,3
+2026-02-02,Shift-A,CNC-04,Surface Sink,3,1
+2026-02-02,Shift-B,CNC-04,Tool Chatter,5,2
+2026-02-02,Shift-C,CNC-04,Short Shot,7,2
+2026-02-03,Shift-A,IMM-01,Tool Chatter,17,8
+2026-02-03,Shift-B,IMM-01,Flash/Burr,20,11
+2026-02-03,Shift-C,IMM-01,Surface Sink,12,4
+2026-02-03,Shift-A,IMM-02,Surface Sink,14,9
+2026-02-03,Shift-B,IMM-02,Surface Sink,11,7
+2026-02-03,Shift-C,IMM-02,Dimensional OOT,14,7
+2026-02-03,Shift-A,IMM-03,Flash/Burr,18,8
+2026-02-03,Shift-B,IMM-03,Surface Sink,15,7
+2026-02-03,Shift-C,IMM-03,Dimensional OOT,17,6
+2026-02-03,Shift-A,IMM-04,Tool Chatter,14,7
+2026-02-03,Shift-B,IMM-04,Surface Sink,6,3
+2026-02-03,Shift-C,IMM-04,Surface Sink,11,6
+2026-02-03,Shift-A,CNC-01,Dimensional OOT,4,2
+2026-02-03,Shift-B,CNC-01,Short Shot,6,2
+2026-02-03,Shift-C,CNC-01,Flash/Burr,5,2
+2026-02-03,Shift-A,CNC-02,Surface Sink,3,1
+2026-02-03,Shift-B,CNC-02,Dimensional OOT,4,2
+2026-02-03,Shift-C,CNC-02,Tool Chatter,6,3
+2026-02-03,Shift-A,CNC-03,Short Shot,10,3
+2026-02-03,Shift-B,CNC-03,Dimensional OOT,5,3
+2026-02-03,Shift-C,CNC-03,Surface Sink,8,4
+2026-02-03,Shift-A,CNC-04,Surface Sink,7,3
+2026-02-03,Shift-B,CNC-04,Short Shot,4,2
+2026-02-03,Shift-C,CNC-04,Flash/Burr,7,3
+2026-02-04,Shift-A,IMM-01,Short Shot,12,6
+2026-02-04,Shift-B,IMM-01,Dimensional OOT,10,4
+2026-02-04,Shift-C,IMM-01,Dimensional OOT,22,14
+2026-02-04,Shift-A,IMM-02,Flash/Burr,20,10
+2026-02-04,Shift-B,IMM-02,Short Shot,13,5
+2026-02-04,Shift-C,IMM-02,Tool Chatter,13,7
+2026-02-04,Shift-A,IMM-03,Flash/Burr,10,6
+2026-02-04,Shift-B,IMM-03,Surface Sink,13,8
+2026-02-04,Shift-C,IMM-03,Tool Chatter,18,6
+2026-02-04,Shift-A,IMM-04,Tool Chatter,12,3
+2026-02-04,Shift-B,IMM-04,Dimensional OOT,11,6
+2026-02-04,Shift-C,IMM-04,Dimensional OOT,12,6
+2026-02-04,Shift-A,CNC-01,Dimensional OOT,5,3
+2026-02-04,Shift-B,CNC-01,Short Shot,6,3
+2026-02-04,Shift-C,CNC-01,Surface Sink,7,3
+2026-02-04,Shift-A,CNC-02,Flash/Burr,4,1
+2026-02-04,Shift-B,CNC-02,Flash/Burr,4,2
+2026-02-04,Shift-C,CNC-02,Tool Chatter,5,3
+2026-02-04,Shift-A,CNC-03,Flash/Burr,11,7
+2026-02-04,Shift-B,CNC-03,Dimensional OOT,13,6
+2026-02-04,Shift-C,CNC-03,Dimensional OOT,11,6
+2026-02-04,Shift-A,CNC-04,Short Shot,5,2
+2026-02-04,Shift-B,CNC-04,Flash/Burr,4,1
+2026-02-04,Shift-C,CNC-04,Flash/Burr,7,3
+2026-02-05,Shift-A,IMM-01,Surface Sink,15,7
+2026-02-05,Shift-B,IMM-01,Tool Chatter,22,12
+2026-02-05,Shift-C,IMM-01,Flash/Burr,8,2
+2026-02-05,Shift-A,IMM-02,Tool Chatter,17,6
+2026-02-05,Shift-B,IMM-02,Surface Sink,16,8
+2026-02-05,Shift-C,IMM-02,Surface Sink,13,6
+2026-02-05,Shift-A,IMM-03,Flash/Burr,8,2
+2026-02-05,Shift-B,IMM-03,Tool Chatter,16,6
+2026-02-05,Shift-C,IMM-03,Short Shot,26,9
+2026-02-05,Shift-A,IMM-04,Short Shot,8,4
+2026-02-05,Shift-B,IMM-04,Tool Chatter,4,2
+2026-02-05,Shift-C,IMM-04,Surface Sink,10,5
+2026-02-05,Shift-A,CNC-01,Dimensional OOT,4,2
+2026-02-05,Shift-B,CNC-01,Short Shot,4,2
+2026-02-05,Shift-C,CNC-01,Dimensional OOT,3,1
+2026-02-05,Shift-A,CNC-02,Flash/Burr,4,2
+2026-02-05,Shift-B,CNC-02,Dimensional OOT,5,3
+2026-02-05,Shift-C,CNC-02,Tool Chatter,4,1
+2026-02-05,Shift-A,CNC-03,Surface Sink,9,4
+2026-02-05,Shift-B,CNC-03,Tool Chatter,14,4
+2026-02-05,Shift-C,CNC-03,Flash/Burr,6,3
+2026-02-05,Shift-A,CNC-04,Dimensional OOT,4,1
+2026-02-05,Shift-B,CNC-04,Flash/Burr,4,2
+2026-02-05,Shift-C,CNC-04,Surface Sink,5,2
+2026-02-06,Shift-A,IMM-01,Dimensional OOT,15,8
+2026-02-06,Shift-B,IMM-01,Surface Sink,11,5
+2026-02-06,Shift-C,IMM-01,Tool Chatter,27,14
+2026-02-06,Shift-A,IMM-02,Tool Chatter,7,3
+2026-02-06,Shift-B,IMM-02,Flash/Burr,5,2
+2026-02-06,Shift-C,IMM-02,Dimensional OOT,18,6
+2026-02-06,Shift-A,IMM-03,Tool Chatter,20,10
+2026-02-06,Shift-B,IMM-03,Short Shot,11,5
+2026-02-06,Shift-C,IMM-03,Short Shot,20,8
+2026-02-06,Shift-A,IMM-04,Tool Chatter,13,5
+2026-02-06,Shift-B,IMM-04,Surface Sink,10,3
+2026-02-06,Shift-C,IMM-04,Tool Chatter,12,8
+2026-02-06,Shift-A,CNC-01,Surface Sink,2,1
+2026-02-06,Shift-B,CNC-01,Tool Chatter,6,2
+2026-02-06,Shift-C,CNC-01,Flash/Burr,6,3
+2026-02-06,Shift-A,CNC-02,Short Shot,4,2
+2026-02-06,Shift-B,CNC-02,Short Shot,4,1
+2026-02-06,Shift-C,CNC-02,Tool Chatter,4,1
+2026-02-06,Shift-A,CNC-03,Dimensional OOT,5,3
+2026-02-06,Shift-B,CNC-03,Surface Sink,5,1
+2026-02-06,Shift-C,CNC-03,Short Shot,6,2
+2026-02-06,Shift-A,CNC-04,Dimensional OOT,8,4
+2026-02-06,Shift-B,CNC-04,Surface Sink,5,2
+2026-02-06,Shift-C,CNC-04,Short Shot,9,4
+2026-02-07,Shift-A,IMM-01,Surface Sink,16,9
+2026-02-07,Shift-B,IMM-01,Short Shot,17,9
+2026-02-07,Shift-C,IMM-01,Flash/Burr,17,7
+2026-02-07,Shift-A,IMM-02,Tool Chatter,12,6
+2026-02-07,Shift-B,IMM-02,Dimensional OOT,16,6
+2026-02-07,Shift-C,IMM-02,Tool Chatter,17,6
+2026-02-07,Shift-A,IMM-03,Short Shot,11,5
+2026-02-07,Shift-B,IMM-03,Surface Sink,14,4
+2026-02-07,Shift-C,IMM-03,Dimensional OOT,24,10
+2026-02-07,Shift-A,IMM-04,Short Shot,13,5
+2026-02-07,Shift-B,IMM-04,Dimensional OOT,6,2
+2026-02-07,Shift-C,IMM-04,Tool Chatter,12,6
+2026-02-07,Shift-A,CNC-01,Flash/Burr,5,3
+2026-02-07,Shift-B,CNC-01,Flash/Burr,4,2
+2026-02-07,Shift-C,CNC-01,Surface Sink,5,1
+2026-02-07,Shift-A,CNC-02,Dimensional OOT,3,2
+2026-02-07,Shift-B,CNC-02,Surface Sink,3,2
+2026-02-07,Shift-C,CNC-02,Tool Chatter,4,2
+2026-02-07,Shift-A,CNC-03,Short Shot,8,4
+2026-02-07,Shift-B,CNC-03,Short Shot,8,3
+2026-02-07,Shift-C,CNC-03,Tool Chatter,18,8
+2026-02-07,Shift-A,CNC-04,Flash/Burr,3,1
+2026-02-07,Shift-B,CNC-04,Dimensional OOT,7,3
+2026-02-07,Shift-C,CNC-04,Surface Sink,7,4
+2026-02-08,Shift-A,IMM-01,Flash/Burr,15,6
+2026-02-08,Shift-B,IMM-01,Tool Chatter,22,10
+2026-02-08,Shift-C,IMM-01,Short Shot,20,9
+2026-02-08,Shift-A,IMM-02,Short Shot,19,7
+2026-02-08,Shift-B,IMM-02,Tool Chatter,10,5
+2026-02-08,Shift-C,IMM-02,Dimensional OOT,22,8
+2026-02-08,Shift-A,IMM-03,Surface Sink,16,4
+2026-02-08,Shift-B,IMM-03,Short Shot,37,17
+2026-02-08,Shift-C,IMM-03,Dimensional OOT,14,4
+2026-02-08,Shift-A,IMM-04,Short Shot,4,2
+2026-02-08,Shift-B,IMM-04,Tool Chatter,10,6
+2026-02-08,Shift-C,IMM-04,Tool Chatter,12,6
+2026-02-08,Shift-A,CNC-01,Tool Chatter,6,2
+2026-02-08,Shift-B,CNC-01,Tool Chatter,3,1
+2026-02-08,Shift-C,CNC-01,Short Shot,5,3
+2026-02-08,Shift-A,CNC-02,Flash/Burr,5,3
+2026-02-08,Shift-B,CNC-02,Short Shot,6,4
+2026-02-08,Shift-C,CNC-02,Flash/Burr,4,1
+2026-02-08,Shift-A,CNC-03,Tool Chatter,10,4
+2026-02-08,Shift-B,CNC-03,Flash/Burr,7,3
+2026-02-08,Shift-C,CNC-03,Tool Chatter,12,5
+2026-02-08,Shift-A,CNC-04,Tool Chatter,4,1
+2026-02-08,Shift-B,CNC-04,Surface Sink,6,3
+2026-02-08,Shift-C,CNC-04,Tool Chatter,6,2
+2026-02-09,Shift-A,IMM-01,Flash/Burr,18,7
+2026-02-09,Shift-B,IMM-01,Dimensional OOT,25,13
+2026-02-09,Shift-C,IMM-01,Flash/Burr,15,5
+2026-02-09,Shift-A,IMM-02,Tool Chatter,19,9
+2026-02-09,Shift-B,IMM-02,Flash/Burr,8,3
+2026-02-09,Shift-C,IMM-02,Flash/Burr,10,4
+2026-02-09,Shift-A,IMM-03,Flash/Burr,19,10
+2026-02-09,Shift-B,IMM-03,Tool Chatter,27,15
+2026-02-09,Shift-C,IMM-03,Flash/Burr,16,8
+2026-02-09,Shift-A,IMM-04,Tool Chatter,12,6
+2026-02-09,Shift-B,IMM-04,Flash/Burr,11,5
+2026-02-09,Shift-C,IMM-04,Tool Chatter,8,5
+2026-02-09,Shift-A,CNC-01,Tool Chatter,3,1
+2026-02-09,Shift-B,CNC-01,Dimensional OOT,3,2
+2026-02-09,Shift-C,CNC-01,Tool Chatter,6,3
+2026-02-09,Shift-A,CNC-02,Tool Chatter,2,1
+2026-02-09,Shift-B,CNC-02,Flash/Burr,5,2
+2026-02-09,Shift-C,CNC-02,Tool Chatter,4,1
+2026-02-09,Shift-A,CNC-03,Short Shot,13,6
+2026-02-09,Shift-B,CNC-03,Dimensional OOT,15,4
+2026-02-09,Shift-C,CNC-03,Short Shot,9,4
+2026-02-09,Shift-A,CNC-04,Tool Chatter,4,1
+2026-02-09,Shift-B,CNC-04,Short Shot,2,1
+2026-02-09,Shift-C,CNC-04,Flash/Burr,6,2
+2026-02-10,Shift-A,IMM-01,Short Shot,15,8
+2026-02-10,Shift-B,IMM-01,Tool Chatter,11,6
+2026-02-10,Shift-C,IMM-01,Tool Chatter,23,14
+2026-02-10,Shift-A,IMM-02,Tool Chatter,19,8
+2026-02-10,Shift-B,IMM-02,Dimensional OOT,19,8
+2026-02-10,Shift-C,IMM-02,Flash/Burr,19,6
+2026-02-10,Shift-A,IMM-03,Tool Chatter,19,9
+2026-02-10,Shift-B,IMM-03,Tool Chatter,25,16
+2026-02-10,Shift-C,IMM-03,Flash/Burr,17,5
+2026-02-10,Shift-A,IMM-04,Dimensional OOT,12,6
+2026-02-10,Shift-B,IMM-04,Surface Sink,14,4
+2026-02-10,Shift-C,IMM-04,Surface Sink,7,4
+2026-02-10,Shift-A,CNC-01,Surface Sink,5,2
+2026-02-10,Shift-B,CNC-01,Surface Sink,6,3
+2026-02-10,Shift-C,CNC-01,Flash/Burr,7,2
+2026-02-10,Shift-A,CNC-02,Surface Sink,3,2
+2026-02-10,Shift-B,CNC-02,Tool Chatter,4,2
+2026-02-10,Shift-C,CNC-02,Dimensional OOT,4,1
+2026-02-10,Shift-A,CNC-03,Surface Sink,9,6
+2026-02-10,Shift-B,CNC-03,Short Shot,7,4
+2026-02-10,Shift-C,CNC-03,Flash/Burr,13,5
+2026-02-10,Shift-A,CNC-04,Short Shot,4,2
+2026-02-10,Shift-B,CNC-04,Flash/Burr,5,1
+2026-02-10,Shift-C,CNC-04,Surface Sink,7,2
+2026-02-11,Shift-A,IMM-01,Tool Chatter,13,7
+2026-02-11,Shift-B,IMM-01,Tool Chatter,22,14
+2026-02-11,Shift-C,IMM-01,Short Shot,9,4
+2026-02-11,Shift-A,IMM-02,Short Shot,11,7
+2026-02-11,Shift-B,IMM-02,Dimensional OOT,5,3
+2026-02-11,Shift-C,IMM-02,Tool Chatter,16,8
+2026-02-11,Shift-A,IMM-03,Flash/Burr,16,8
+2026-02-11,Shift-B,IMM-03,Tool Chatter,17,5
+2026-02-11,Shift-C,IMM-03,Dimensional OOT,32,11
+2026-02-11,Shift-A,IMM-04,Surface Sink,8,3
+2026-02-11,Shift-B,IMM-04,Surface Sink,9,4
+2026-02-11,Shift-C,IMM-04,Tool Chatter,5,1
+2026-02-11,Shift-A,CNC-01,Dimensional OOT,3,1
+2026-02-11,Shift-B,CNC-01,Surface Sink,5,2
+2026-02-11,Shift-C,CNC-01,Short Shot,7,2
+2026-02-11,Shift-A,CNC-02,Flash/Burr,3,1
+2026-02-11,Shift-B,CNC-02,Tool Chatter,4,2
+2026-02-11,Shift-C,CNC-02,Tool Chatter,5,1
+2026-02-11,Shift-A,CNC-03,Surface Sink,13,4
+2026-02-11,Shift-B,CNC-03,Tool Chatter,8,5
+2026-02-11,Shift-C,CNC-03,Surface Sink,13,3
+2026-02-11,Shift-A,CNC-04,Flash/Burr,3,1
+2026-02-11,Shift-B,CNC-04,Tool Chatter,5,2
+2026-02-11,Shift-C,CNC-04,Surface Sink,6,4
+2026-02-12,Shift-A,IMM-01,Tool Chatter,8,4
+2026-02-12,Shift-B,IMM-01,Flash/Burr,10,6
+2026-02-12,Shift-C,IMM-01,Short Shot,18,8
+2026-02-12,Shift-A,IMM-02,Dimensional OOT,14,9
+2026-02-12,Shift-B,IMM-02,Surface Sink,13,6
+2026-02-12,Shift-C,IMM-02,Tool Chatter,14,7
+2026-02-12,Shift-A,IMM-03,Short Shot,30,12
+2026-02-12,Shift-B,IMM-03,Flash/Burr,24,11
+2026-02-12,Shift-C,IMM-03,Dimensional OOT,17,5
+2026-02-12,Shift-A,IMM-04,Flash/Burr,12,4
+2026-02-12,Shift-B,IMM-04,Short Shot,10,6
+2026-02-12,Shift-C,IMM-04,Flash/Burr,10,6
+2026-02-12,Shift-A,CNC-01,Tool Chatter,2,1
+2026-02-12,Shift-B,CNC-01,Tool Chatter,4,2
+2026-02-12,Shift-C,CNC-01,Tool Chatter,3,1
+2026-02-12,Shift-A,CNC-02,Short Shot,3,1
+2026-02-12,Shift-B,CNC-02,Dimensional OOT,5,2
+2026-02-12,Shift-C,CNC-02,Flash/Burr,2,1
+2026-02-12,Shift-A,CNC-03,Short Shot,7,3
+2026-02-12,Shift-B,CNC-03,Short Shot,9,5
+2026-02-12,Shift-C,CNC-03,Surface Sink,13,3
+2026-02-12,Shift-A,CNC-04,Flash/Burr,4,2
+2026-02-12,Shift-B,CNC-04,Tool Chatter,4,1
+2026-02-12,Shift-C,CNC-04,Dimensional OOT,6,2
+2026-02-13,Shift-A,IMM-01,Dimensional OOT,10,6
+2026-02-13,Shift-B,IMM-01,Tool Chatter,13,4
+2026-02-13,Shift-C,IMM-01,Tool Chatter,21,7
+2026-02-13,Shift-A,IMM-02,Tool Chatter,8,3
+2026-02-13,Shift-B,IMM-02,Short Shot,15,7
+2026-02-13,Shift-C,IMM-02,Short Shot,17,8
+2026-02-13,Shift-A,IMM-03,Flash/Burr,23,12
+2026-02-13,Shift-B,IMM-03,Surface Sink,20,8
+2026-02-13,Shift-C,IMM-03,Tool Chatter,23,9
+2026-02-13,Shift-A,IMM-04,Surface Sink,4,2
+2026-02-13,Shift-B,IMM-04,Short Shot,10,5
+2026-02-13,Shift-C,IMM-04,Tool Chatter,8,2
+2026-02-13,Shift-A,CNC-01,Short Shot,3,1
+2026-02-13,Shift-B,CNC-01,Short Shot,7,4
+2026-02-13,Shift-C,CNC-01,Flash/Burr,5,2
+2026-02-13,Shift-A,CNC-02,Flash/Burr,3,2
+2026-02-13,Shift-B,CNC-02,Surface Sink,6,2
+2026-02-13,Shift-C,CNC-02,Short Shot,3,2
+2026-02-13,Shift-A,CNC-03,Surface Sink,6,3
+2026-02-13,Shift-B,CNC-03,Surface Sink,9,3
+2026-02-13,Shift-C,CNC-03,Flash/Burr,11,5
+2026-02-13,Shift-A,CNC-04,Flash/Burr,4,1
+2026-02-13,Shift-B,CNC-04,Tool Chatter,5,2
+2026-02-13,Shift-C,CNC-04,Dimensional OOT,8,2
+2026-02-14,Shift-A,IMM-01,Flash/Burr,18,5
+2026-02-14,Shift-B,IMM-01,Flash/Burr,14,7
+2026-02-14,Shift-C,IMM-01,Dimensional OOT,13,7
+2026-02-14,Shift-A,IMM-02,Surface Sink,9,5
+2026-02-14,Shift-B,IMM-02,Short Shot,21,7
+2026-02-14,Shift-C,IMM-02,Dimensional OOT,15,7
+2026-02-14,Shift-A,IMM-03,Flash/Burr,21,13
+2026-02-14,Shift-B,IMM-03,Flash/Burr,21,6
+2026-02-14,Shift-C,IMM-03,Surface Sink,16,10
+2026-02-14,Shift-A,IMM-04,Flash/Burr,11,3
+2026-02-14,Shift-B,IMM-04,Dimensional OOT,9,4
+2026-02-14,Shift-C,IMM-04,Dimensional OOT,15,4
+2026-02-14,Shift-A,CNC-01,Tool Chatter,4,1
+2026-02-14,Shift-B,CNC-01,Tool Chatter,6,3
+2026-02-14,Shift-C,CNC-01,Surface Sink,4,2
+2026-02-14,Shift-A,CNC-02,Flash/Burr,4,1
+2026-02-14,Shift-B,CNC-02,Short Shot,2,1
+2026-02-14,Shift-C,CNC-02,Flash/Burr,5,2
+2026-02-14,Shift-A,CNC-03,Flash/Burr,5,3
+2026-02-14,Shift-B,CNC-03,Tool Chatter,11,4
+2026-02-14,Shift-C,CNC-03,Tool Chatter,6,2
+2026-02-14,Shift-A,CNC-04,Surface Sink,5,1
+2026-02-14,Shift-B,CNC-04,Flash/Burr,8,4
+2026-02-14,Shift-C,CNC-04,Tool Chatter,5,3
+2026-02-15,Shift-A,IMM-01,Surface Sink,21,7
+2026-02-15,Shift-B,IMM-01,Short Shot,14,7
+2026-02-15,Shift-C,IMM-01,Short Shot,19,5
+2026-02-15,Shift-A,IMM-02,Dimensional OOT,21,9
+2026-02-15,Shift-B,IMM-02,Tool Chatter,16,7
+2026-02-15,Shift-C,IMM-02,Flash/Burr,26,8
+2026-02-15,Shift-A,IMM-03,Surface Sink,17,5
+2026-02-15,Shift-B,IMM-03,Surface Sink,21,12
+2026-02-15,Shift-C,IMM-03,Tool Chatter,23,9
+2026-02-15,Shift-A,IMM-04,Flash/Burr,15,6
+2026-02-15,Shift-B,IMM-04,Flash/Burr,11,7
+2026-02-15,Shift-C,IMM-04,Dimensional OOT,17,11
+2026-02-15,Shift-A,CNC-01,Dimensional OOT,3,2
+2026-02-15,Shift-B,CNC-01,Surface Sink,2,1
+2026-02-15,Shift-C,CNC-01,Short Shot,6,4
+2026-02-15,Shift-A,CNC-02,Surface Sink,3,1
+2026-02-15,Shift-B,CNC-02,Flash/Burr,3,1
+2026-02-15,Shift-C,CNC-02,Tool Chatter,5,3
+2026-02-15,Shift-A,CNC-03,Flash/Burr,7,4
+2026-02-15,Shift-B,CNC-03,Surface Sink,10,5
+2026-02-15,Shift-C,CNC-03,Dimensional OOT,11,3
+2026-02-15,Shift-A,CNC-04,Dimensional OOT,7,3
+2026-02-15,Shift-B,CNC-04,Flash/Burr,7,4
+2026-02-15,Shift-C,CNC-04,Short Shot,7,4
+2026-02-16,Shift-A,IMM-01,Dimensional OOT,22,8
+2026-02-16,Shift-B,IMM-01,Flash/Burr,16,10
+2026-02-16,Shift-C,IMM-01,Surface Sink,25,9
+2026-02-16,Shift-A,IMM-02,Flash/Burr,13,4
+2026-02-16,Shift-B,IMM-02,Flash/Burr,15,6
+2026-02-16,Shift-C,IMM-02,Surface Sink,26,17
+2026-02-16,Shift-A,IMM-03,Tool Chatter,23,10
+2026-02-16,Shift-B,IMM-03,Flash/Burr,20,13
+2026-02-16,Shift-C,IMM-03,Dimensional OOT,36,20
+2026-02-16,Shift-A,IMM-04,Tool Chatter,13,5
+2026-02-16,Shift-B,IMM-04,Dimensional OOT,11,6
+2026-02-16,Shift-C,IMM-04,Short Shot,14,8
+2026-02-16,Shift-A,CNC-01,Surface Sink,4,1
+2026-02-16,Shift-B,CNC-01,Dimensional OOT,5,3
+2026-02-16,Shift-C,CNC-01,Flash/Burr,4,1
+2026-02-16,Shift-A,CNC-02,Tool Chatter,4,2
+2026-02-16,Shift-B,CNC-02,Flash/Burr,4,2
+2026-02-16,Shift-C,CNC-02,Dimensional OOT,5,2
+2026-02-16,Shift-A,CNC-03,Short Shot,8,2
+2026-02-16,Shift-B,CNC-03,Tool Chatter,9,4
+2026-02-16,Shift-C,CNC-03,Tool Chatter,12,7
+2026-02-16,Shift-A,CNC-04,Tool Chatter,5,3
+2026-02-16,Shift-B,CNC-04,Short Shot,7,2
+2026-02-16,Shift-C,CNC-04,Short Shot,7,3
+2026-02-17,Shift-A,IMM-01,Dimensional OOT,18,6
+2026-02-17,Shift-B,IMM-01,Flash/Burr,8,3
+2026-02-17,Shift-C,IMM-01,Tool Chatter,17,9
+2026-02-17,Shift-A,IMM-02,Tool Chatter,15,5
+2026-02-17,Shift-B,IMM-02,Dimensional OOT,18,8
+2026-02-17,Shift-C,IMM-02,Surface Sink,11,6
+2026-02-17,Shift-A,IMM-03,Surface Sink,16,5
+2026-02-17,Shift-B,IMM-03,Short Shot,23,14
+2026-02-17,Shift-C,IMM-03,Flash/Burr,23,8
+2026-02-17,Shift-A,IMM-04,Tool Chatter,12,7
+2026-02-17,Shift-B,IMM-04,Flash/Burr,9,5
+2026-02-17,Shift-C,IMM-04,Surface Sink,7,4
+2026-02-17,Shift-A,CNC-01,Short Shot,6,3
+2026-02-17,Shift-B,CNC-01,Tool Chatter,4,2
+2026-02-17,Shift-C,CNC-01,Dimensional OOT,6,4
+2026-02-17,Shift-A,CNC-02,Surface Sink,2,1
+2026-02-17,Shift-B,CNC-02,Short Shot,4,2
+2026-02-17,Shift-C,CNC-02,Surface Sink,3,2
+2026-02-17,Shift-A,CNC-03,Tool Chatter,10,4
+2026-02-17,Shift-B,CNC-03,Short Shot,2,1
+2026-02-17,Shift-C,CNC-03,Short Shot,8,5
+2026-02-17,Shift-A,CNC-04,Tool Chatter,6,4
+2026-02-17,Shift-B,CNC-04,Dimensional OOT,9,4
+2026-02-17,Shift-C,CNC-04,Short Shot,6,2
+2026-02-18,Shift-A,IMM-01,Tool Chatter,25,15
+2026-02-18,Shift-B,IMM-01,Dimensional OOT,15,8
+2026-02-18,Shift-C,IMM-01,Flash/Burr,23,10
+2026-02-18,Shift-A,IMM-02,Flash/Burr,16,4
+2026-02-18,Shift-B,IMM-02,Flash/Burr,21,9
+2026-02-18,Shift-C,IMM-02,Short Shot,19,9
+2026-02-18,Shift-A,IMM-03,Surface Sink,19,10
+2026-02-18,Shift-B,IMM-03,Tool Chatter,16,7
+2026-02-18,Shift-C,IMM-03,Flash/Burr,19,5
+2026-02-18,Shift-A,IMM-04,Flash/Burr,11,3
+2026-02-18,Shift-B,IMM-04,Surface Sink,17,8
+2026-02-18,Shift-C,IMM-04,Tool Chatter,12,6
+2026-02-18,Shift-A,CNC-01,Surface Sink,6,3
+2026-02-18,Shift-B,CNC-01,Flash/Burr,6,3
+2026-02-18,Shift-C,CNC-01,Tool Chatter,6,3
+2026-02-18,Shift-A,CNC-02,Surface Sink,5,2
+2026-02-18,Shift-B,CNC-02,Tool Chatter,2,1
+2026-02-18,Shift-C,CNC-02,Flash/Burr,6,4
+2026-02-18,Shift-A,CNC-03,Flash/Burr,6,4
+2026-02-18,Shift-B,CNC-03,Dimensional OOT,11,3
+2026-02-18,Shift-C,CNC-03,Dimensional OOT,13,4
+2026-02-18,Shift-A,CNC-04,Dimensional OOT,3,1
+2026-02-18,Shift-B,CNC-04,Short Shot,4,2
+2026-02-18,Shift-C,CNC-04,Short Shot,7,4
+2026-02-19,Shift-A,IMM-01,Tool Chatter,22,11
+2026-02-19,Shift-B,IMM-01,Short Shot,10,3
+2026-02-19,Shift-C,IMM-01,Dimensional OOT,21,12
+2026-02-19,Shift-A,IMM-02,Tool Chatter,13,8
+2026-02-19,Shift-B,IMM-02,Surface Sink,13,4
+2026-02-19,Shift-C,IMM-02,Dimensional OOT,18,8
+2026-02-19,Shift-A,IMM-03,Flash/Burr,4,2
+2026-02-19,Shift-B,IMM-03,Dimensional OOT,21,11
+2026-02-19,Shift-C,IMM-03,Dimensional OOT,39,17
+2026-02-19,Shift-A,IMM-04,Surface Sink,9,5
+2026-02-19,Shift-B,IMM-04,Tool Chatter,8,4
+2026-02-19,Shift-C,IMM-04,Dimensional OOT,14,5
+2026-02-19,Shift-A,CNC-01,Dimensional OOT,6,3
+2026-02-19,Shift-B,CNC-01,Flash/Burr,4,3
+2026-02-19,Shift-C,CNC-01,Flash/Burr,6,2
+2026-02-19,Shift-A,CNC-02,Tool Chatter,3,2
+2026-02-19,Shift-B,CNC-02,Surface Sink,3,1
+2026-02-19,Shift-C,CNC-02,Flash/Burr,4,2
+2026-02-19,Shift-A,CNC-03,Dimensional OOT,8,4
+2026-02-19,Shift-B,CNC-03,Surface Sink,11,6
+2026-02-19,Shift-C,CNC-03,Dimensional OOT,13,7
+2026-02-19,Shift-A,CNC-04,Tool Chatter,6,2
+2026-02-19,Shift-B,CNC-04,Tool Chatter,3,2
+2026-02-19,Shift-C,CNC-04,Surface Sink,6,2
+2026-02-20,Shift-A,IMM-01,Surface Sink,22,9
+2026-02-20,Shift-B,IMM-01,Tool Chatter,14,4
+2026-02-20,Shift-C,IMM-01,Surface Sink,17,4
+2026-02-20,Shift-A,IMM-02,Flash/Burr,22,13
+2026-02-20,Shift-B,IMM-02,Dimensional OOT,15,6
+2026-02-20,Shift-C,IMM-02,Short Shot,8,3
+2026-02-20,Shift-A,IMM-03,Surface Sink,23,6
+2026-02-20,Shift-B,IMM-03,Short Shot,21,12
+2026-02-20,Shift-C,IMM-03,Surface Sink,23,9
+2026-02-20,Shift-A,IMM-04,Dimensional OOT,9,3
+2026-02-20,Shift-B,IMM-04,Surface Sink,18,5
+2026-02-20,Shift-C,IMM-04,Short Shot,10,6
+2026-02-20,Shift-A,CNC-01,Dimensional OOT,4,2
+2026-02-20,Shift-B,CNC-01,Surface Sink,6,2
+2026-02-20,Shift-C,CNC-01,Flash/Burr,6,3
+2026-02-20,Shift-A,CNC-02,Tool Chatter,3,1
+2026-02-20,Shift-B,CNC-02,Flash/Burr,6,2
+2026-02-20,Shift-C,CNC-02,Surface Sink,5,3
+2026-02-20,Shift-A,CNC-03,Surface Sink,8,5
+2026-02-20,Shift-B,CNC-03,Flash/Burr,10,6
+2026-02-20,Shift-C,CNC-03,Short Shot,5,1
+2026-02-20,Shift-A,CNC-04,Short Shot,6,3
+2026-02-20,Shift-B,CNC-04,Tool Chatter,6,3
+2026-02-20,Shift-C,CNC-04,Flash/Burr,6,2
+2026-02-21,Shift-A,IMM-01,Surface Sink,17,5
+2026-02-21,Shift-B,IMM-01,Tool Chatter,14,5
+2026-02-21,Shift-C,IMM-01,Tool Chatter,8,4
+2026-02-21,Shift-A,IMM-02,Tool Chatter,20,8
+2026-02-21,Shift-B,IMM-02,Short Shot,19,11
+2026-02-21,Shift-C,IMM-02,Tool Chatter,13,7
+2026-02-21,Shift-A,IMM-03,Dimensional OOT,13,5
+2026-02-21,Shift-B,IMM-03,Surface Sink,27,16
+2026-02-21,Shift-C,IMM-03,Flash/Burr,24,11
+2026-02-21,Shift-A,IMM-04,Flash/Burr,4,2
+2026-02-21,Shift-B,IMM-04,Tool Chatter,9,5
+2026-02-21,Shift-C,IMM-04,Flash/Burr,14,6
+2026-02-21,Shift-A,CNC-01,Dimensional OOT,6,2
+2026-02-21,Shift-B,CNC-01,Flash/Burr,4,1
+2026-02-21,Shift-C,CNC-01,Flash/Burr,5,2
+2026-02-21,Shift-A,CNC-02,Surface Sink,4,1
+2026-02-21,Shift-B,CNC-02,Short Shot,2,1
+2026-02-21,Shift-C,CNC-02,Tool Chatter,5,2
+2026-02-21,Shift-A,CNC-03,Tool Chatter,13,7
+2026-02-21,Shift-B,CNC-03,Surface Sink,11,5
+2026-02-21,Shift-C,CNC-03,Tool Chatter,10,3
+2026-02-21,Shift-A,CNC-04,Short Shot,5,2
+2026-02-21,Shift-B,CNC-04,Surface Sink,5,3
+2026-02-21,Shift-C,CNC-04,Surface Sink,7,2
+2026-02-22,Shift-A,IMM-01,Short Shot,18,9
+2026-02-22,Shift-B,IMM-01,Tool Chatter,10,5
+2026-02-22,Shift-C,IMM-01,Flash/Burr,27,10
+2026-02-22,Shift-A,IMM-02,Tool Chatter,7,2
+2026-02-22,Shift-B,IMM-02,Short Shot,12,5
+2026-02-22,Shift-C,IMM-02,Short Shot,13,6
+2026-02-22,Shift-A,IMM-03,Tool Chatter,12,5
+2026-02-22,Shift-B,IMM-03,Surface Sink,16,9
+2026-02-22,Shift-C,IMM-03,Tool Chatter,16,4
+2026-02-22,Shift-A,IMM-04,Tool Chatter,13,5
+2026-02-22,Shift-B,IMM-04,Dimensional OOT,10,6
+2026-02-22,Shift-C,IMM-04,Dimensional OOT,10,4
+2026-02-22,Shift-A,CNC-01,Surface Sink,5,2
+2026-02-22,Shift-B,CNC-01,Surface Sink,4,2
+2026-02-22,Shift-C,CNC-01,Tool Chatter,5,2
+2026-02-22,Shift-A,CNC-02,Short Shot,3,2
+2026-02-22,Shift-B,CNC-02,Dimensional OOT,3,1
+2026-02-22,Shift-C,CNC-02,Tool Chatter,4,1
+2026-02-22,Shift-A,CNC-03,Surface Sink,4,2
+2026-02-22,Shift-B,CNC-03,Tool Chatter,10,4
+2026-02-22,Shift-C,CNC-03,Short Shot,9,3
+2026-02-22,Shift-A,CNC-04,Short Shot,4,2
+2026-02-22,Shift-B,CNC-04,Short Shot,6,2
+2026-02-22,Shift-C,CNC-04,Dimensional OOT,3,1
+2026-02-23,Shift-A,IMM-01,Short Shot,11,7
+2026-02-23,Shift-B,IMM-01,Flash/Burr,11,6
+2026-02-23,Shift-C,IMM-01,Short Shot,20,7
+2026-02-23,Shift-A,IMM-02,Flash/Burr,6,2
+2026-02-23,Shift-B,IMM-02,Surface Sink,14,6
+2026-02-23,Shift-C,IMM-02,Tool Chatter,12,3
+2026-02-23,Shift-A,IMM-03,Flash/Burr,22,8
+2026-02-23,Shift-B,IMM-03,Tool Chatter,14,8
+2026-02-23,Shift-C,IMM-03,Surface Sink,21,8
+2026-02-23,Shift-A,IMM-04,Dimensional OOT,11,6
+2026-02-23,Shift-B,IMM-04,Flash/Burr,12,8
+2026-02-23,Shift-C,IMM-04,Flash/Burr,18,6
+2026-02-23,Shift-A,CNC-01,Tool Chatter,4,2
+2026-02-23,Shift-B,CNC-01,Dimensional OOT,4,2
+2026-02-23,Shift-C,CNC-01,Flash/Burr,5,2
+2026-02-23,Shift-A,CNC-02,Flash/Burr,4,2
+2026-02-23,Shift-B,CNC-02,Tool Chatter,3,2
+2026-02-23,Shift-C,CNC-02,Surface Sink,4,1
+2026-02-23,Shift-A,CNC-03,Tool Chatter,10,4
+2026-02-23,Shift-B,CNC-03,Short Shot,14,8
+2026-02-23,Shift-C,CNC-03,Flash/Burr,11,6
+2026-02-23,Shift-A,CNC-04,Dimensional OOT,3,1
+2026-02-23,Shift-B,CNC-04,Dimensional OOT,7,3
+2026-02-23,Shift-C,CNC-04,Flash/Burr,7,4
+2026-02-24,Shift-A,IMM-01,Surface Sink,19,6
+2026-02-24,Shift-B,IMM-01,Flash/Burr,12,6
+2026-02-24,Shift-C,IMM-01,Dimensional OOT,18,10
+2026-02-24,Shift-A,IMM-02,Short Shot,18,5
+2026-02-24,Shift-B,IMM-02,Flash/Burr,15,9
+2026-02-24,Shift-C,IMM-02,Tool Chatter,15,9
+2026-02-24,Shift-A,IMM-03,Tool Chatter,12,4
+2026-02-24,Shift-B,IMM-03,Dimensional OOT,23,8
+2026-02-24,Shift-C,IMM-03,Flash/Burr,21,12
+2026-02-24,Shift-A,IMM-04,Flash/Burr,10,6
+2026-02-24,Shift-B,IMM-04,Dimensional OOT,9,4
+2026-02-24,Shift-C,IMM-04,Flash/Burr,12,4
+2026-02-24,Shift-A,CNC-01,Flash/Burr,4,2
+2026-02-24,Shift-B,CNC-01,Tool Chatter,5,3
+2026-02-24,Shift-C,CNC-01,Surface Sink,6,3
+2026-02-24,Shift-A,CNC-02,Dimensional OOT,4,3
+2026-02-24,Shift-B,CNC-02,Surface Sink,4,2
+2026-02-24,Shift-C,CNC-02,Short Shot,7,2
+2026-02-24,Shift-A,CNC-03,Dimensional OOT,8,3
+2026-02-24,Shift-B,CNC-03,Flash/Burr,7,3
+2026-02-24,Shift-C,CNC-03,Flash/Burr,15,7
+2026-02-24,Shift-A,CNC-04,Flash/Burr,4,2
+2026-02-24,Shift-B,CNC-04,Surface Sink,4,1
+2026-02-24,Shift-C,CNC-04,Surface Sink,7,2
+2026-02-25,Shift-A,IMM-01,Dimensional OOT,20,12
+2026-02-25,Shift-B,IMM-01,Short Shot,21,8
+2026-02-25,Shift-C,IMM-01,Short Shot,16,4
+2026-02-25,Shift-A,IMM-02,Short Shot,11,3
+2026-02-25,Shift-B,IMM-02,Dimensional OOT,13,6
+2026-02-25,Shift-C,IMM-02,Dimensional OOT,16,6
+2026-02-25,Shift-A,IMM-03,Tool Chatter,12,6
+2026-02-25,Shift-B,IMM-03,Tool Chatter,18,9
+2026-02-25,Shift-C,IMM-03,Tool Chatter,16,4
+2026-02-25,Shift-A,IMM-04,Flash/Burr,8,5
+2026-02-25,Shift-B,IMM-04,Tool Chatter,15,4
+2026-02-25,Shift-C,IMM-04,Dimensional OOT,12,4
+2026-02-25,Shift-A,CNC-01,Flash/Burr,5,3
+2026-02-25,Shift-B,CNC-01,Flash/Burr,3,1
+2026-02-25,Shift-C,CNC-01,Short Shot,4,1
+2026-02-25,Shift-A,CNC-02,Flash/Burr,3,2
+2026-02-25,Shift-B,CNC-02,Dimensional OOT,5,2
+2026-02-25,Shift-C,CNC-02,Flash/Burr,5,1
+2026-02-25,Shift-A,CNC-03,Flash/Burr,4,2
+2026-02-25,Shift-B,CNC-03,Dimensional OOT,12,7
+2026-02-25,Shift-C,CNC-03,Surface Sink,12,7
+2026-02-25,Shift-A,CNC-04,Surface Sink,6,4
+2026-02-25,Shift-B,CNC-04,Tool Chatter,8,2
+2026-02-25,Shift-C,CNC-04,Short Shot,7,4
+2026-02-26,Shift-A,IMM-01,Dimensional OOT,19,9
+2026-02-26,Shift-B,IMM-01,Tool Chatter,6,3
+2026-02-26,Shift-C,IMM-01,Surface Sink,15,8
+2026-02-26,Shift-A,IMM-02,Short Shot,21,9
+2026-02-26,Shift-B,IMM-02,Short Shot,10,6
+2026-02-26,Shift-C,IMM-02,Short Shot,11,6
+2026-02-26,Shift-A,IMM-03,Flash/Burr,12,7
+2026-02-26,Shift-B,IMM-03,Dimensional OOT,29,14
+2026-02-26,Shift-C,IMM-03,Surface Sink,19,8
+2026-02-26,Shift-A,IMM-04,Surface Sink,13,4
+2026-02-26,Shift-B,IMM-04,Short Shot,18,10
+2026-02-26,Shift-C,IMM-04,Flash/Burr,13,8
+2026-02-26,Shift-A,CNC-01,Short Shot,4,2
+2026-02-26,Shift-B,CNC-01,Tool Chatter,3,1
+2026-02-26,Shift-C,CNC-01,Surface Sink,7,3
+2026-02-26,Shift-A,CNC-02,Dimensional OOT,4,1
+2026-02-26,Shift-B,CNC-02,Dimensional OOT,6,3
+2026-02-26,Shift-C,CNC-02,Surface Sink,5,2
+2026-02-26,Shift-A,CNC-03,Tool Chatter,8,4
+2026-02-26,Shift-B,CNC-03,Surface Sink,11,3
+2026-02-26,Shift-C,CNC-03,Short Shot,9,5
+2026-02-26,Shift-A,CNC-04,Surface Sink,5,2
+2026-02-26,Shift-B,CNC-04,Short Shot,4,2
+2026-02-26,Shift-C,CNC-04,Surface Sink,5,3
+2026-02-27,Shift-A,IMM-01,Surface Sink,18,10
+2026-02-27,Shift-B,IMM-01,Tool Chatter,19,12
+2026-02-27,Shift-C,IMM-01,Dimensional OOT,13,8
+2026-02-27,Shift-A,IMM-02,Flash/Burr,16,10
+2026-02-27,Shift-B,IMM-02,Tool Chatter,15,5
+2026-02-27,Shift-C,IMM-02,Flash/Burr,18,8
+2026-02-27,Shift-A,IMM-03,Tool Chatter,10,4
+2026-02-27,Shift-B,IMM-03,Surface Sink,16,9
+2026-02-27,Shift-C,IMM-03,Dimensional OOT,20,12
+2026-02-27,Shift-A,IMM-04,Tool Chatter,12,7
+2026-02-27,Shift-B,IMM-04,Flash/Burr,9,5
+2026-02-27,Shift-C,IMM-04,Dimensional OOT,11,4
+2026-02-27,Shift-A,CNC-01,Tool Chatter,5,3
+2026-02-27,Shift-B,CNC-01,Flash/Burr,6,4
+2026-02-27,Shift-C,CNC-01,Short Shot,2,1
+2026-02-27,Shift-A,CNC-02,Flash/Burr,3,1
+2026-02-27,Shift-B,CNC-02,Tool Chatter,2,1
+2026-02-27,Shift-C,CNC-02,Flash/Burr,4,2
+2026-02-27,Shift-A,CNC-03,Surface Sink,6,2
+2026-02-27,Shift-B,CNC-03,Flash/Burr,9,3
+2026-02-27,Shift-C,CNC-03,Tool Chatter,8,4
+2026-02-27,Shift-A,CNC-04,Short Shot,5,2
+2026-02-27,Shift-B,CNC-04,Dimensional OOT,5,3
+2026-02-27,Shift-C,CNC-04,Flash/Burr,4,2
+2026-02-28,Shift-A,IMM-01,Dimensional OOT,19,5
+2026-02-28,Shift-B,IMM-01,Flash/Burr,12,5
+2026-02-28,Shift-C,IMM-01,Short Shot,14,6
+2026-02-28,Shift-A,IMM-02,Short Shot,6,3
+2026-02-28,Shift-B,IMM-02,Surface Sink,17,11
+2026-02-28,Shift-C,IMM-02,Dimensional OOT,26,14
+2026-02-28,Shift-A,IMM-03,Tool Chatter,16,7
+2026-02-28,Shift-B,IMM-03,Short Shot,20,12
+2026-02-28,Shift-C,IMM-03,Dimensional OOT,18,9
+2026-02-28,Shift-A,IMM-04,Flash/Burr,9,6
+2026-02-28,Shift-B,IMM-04,Dimensional OOT,11,4
+2026-02-28,Shift-C,IMM-04,Surface Sink,13,6
+2026-02-28,Shift-A,CNC-01,Short Shot,4,1
+2026-02-28,Shift-B,CNC-01,Flash/Burr,4,2
+2026-02-28,Shift-C,CNC-01,Short Shot,5,2
+2026-02-28,Shift-A,CNC-02,Surface Sink,2,1
+2026-02-28,Shift-B,CNC-02,Short Shot,4,2
+2026-02-28,Shift-C,CNC-02,Surface Sink,5,3
+2026-02-28,Shift-A,CNC-03,Flash/Burr,12,7
+2026-02-28,Shift-B,CNC-03,Short Shot,11,7
+2026-02-28,Shift-C,CNC-03,Flash/Burr,8,4
+2026-02-28,Shift-A,CNC-04,Short Shot,7,3
+2026-02-28,Shift-B,CNC-04,Surface Sink,7,4
+2026-02-28,Shift-C,CNC-04,Surface Sink,4,2
+2026-03-01,Shift-A,IMM-01,Flash/Burr,15,4
+2026-03-01,Shift-B,IMM-01,Short Shot,17,8
+2026-03-01,Shift-C,IMM-01,Surface Sink,17,8
+2026-03-01,Shift-A,IMM-02,Short Shot,13,3
+2026-03-01,Shift-B,IMM-02,Dimensional OOT,14,4
+2026-03-01,Shift-C,IMM-02,Flash/Burr,12,4
+2026-03-01,Shift-A,IMM-03,Tool Chatter,14,5
+2026-03-01,Shift-B,IMM-03,Flash/Burr,18,11
+2026-03-01,Shift-C,IMM-03,Short Shot,24,15
+2026-03-01,Shift-A,IMM-04,Surface Sink,8,5
+2026-03-01,Shift-B,IMM-04,Tool Chatter,13,3
+2026-03-01,Shift-C,IMM-04,Short Shot,16,8
+2026-03-01,Shift-A,CNC-01,Tool Chatter,2,1
+2026-03-01,Shift-B,CNC-01,Surface Sink,5,3
+2026-03-01,Shift-C,CNC-01,Flash/Burr,5,2
+2026-03-01,Shift-A,CNC-02,Dimensional OOT,4,2
+2026-03-01,Shift-B,CNC-02,Dimensional OOT,5,2
+2026-03-01,Shift-C,CNC-02,Short Shot,5,3
+2026-03-01,Shift-A,CNC-03,Flash/Burr,10,5
+2026-03-01,Shift-B,CNC-03,Tool Chatter,13,5
+2026-03-01,Shift-C,CNC-03,Short Shot,9,3
+2026-03-01,Shift-A,CNC-04,Short Shot,6,2
+2026-03-01,Shift-B,CNC-04,Flash/Burr,6,3
+2026-03-01,Shift-C,CNC-04,Surface Sink,7,3
+2026-03-02,Shift-A,IMM-01,Dimensional OOT,22,7
+2026-03-02,Shift-B,IMM-01,Flash/Burr,16,6
+2026-03-02,Shift-C,IMM-01,Surface Sink,19,12
+2026-03-02,Shift-A,IMM-02,Surface Sink,12,5
+2026-03-02,Shift-B,IMM-02,Tool Chatter,17,8
+2026-03-02,Shift-C,IMM-02,Short Shot,21,11
+2026-03-02,Shift-A,IMM-03,Tool Chatter,19,10
+2026-03-02,Shift-B,IMM-03,Dimensional OOT,13,4
+2026-03-02,Shift-C,IMM-03,Flash/Burr,21,9
+2026-03-02,Shift-A,IMM-04,Surface Sink,12,6
+2026-03-02,Shift-B,IMM-04,Surface Sink,16,5
+2026-03-02,Shift-C,IMM-04,Short Shot,12,6
+2026-03-02,Shift-A,CNC-01,Flash/Burr,4,1
+2026-03-02,Shift-B,CNC-01,Tool Chatter,4,1
+2026-03-02,Shift-C,CNC-01,Surface Sink,5,1
+2026-03-02,Shift-A,CNC-02,Tool Chatter,4,3
+2026-03-02,Shift-B,CNC-02,Short Shot,4,2
+2026-03-02,Shift-C,CNC-02,Flash/Burr,3,2
+2026-03-02,Shift-A,CNC-03,Short Shot,5,2
+2026-03-02,Shift-B,CNC-03,Flash/Burr,9,3
+2026-03-02,Shift-C,CNC-03,Tool Chatter,12,3
+2026-03-02,Shift-A,CNC-04,Tool Chatter,6,3
+2026-03-02,Shift-B,CNC-04,Flash/Burr,6,2
+2026-03-02,Shift-C,CNC-04,Dimensional OOT,7,4
+2026-03-03,Shift-A,IMM-01,Surface Sink,12,8
+2026-03-03,Shift-B,IMM-01,Surface Sink,17,8
+2026-03-03,Shift-C,IMM-01,Short Shot,8,2
+2026-03-03,Shift-A,IMM-02,Tool Chatter,13,5
+2026-03-03,Shift-B,IMM-02,Tool Chatter,13,6
+2026-03-03,Shift-C,IMM-02,Tool Chatter,15,4
+2026-03-03,Shift-A,IMM-03,Surface Sink,12,4
+2026-03-03,Shift-B,IMM-03,Short Shot,19,10
+2026-03-03,Shift-C,IMM-03,Surface Sink,19,9
+2026-03-03,Shift-A,IMM-04,Surface Sink,8,3
+2026-03-03,Shift-B,IMM-04,Short Shot,8,2
+2026-03-03,Shift-C,IMM-04,Tool Chatter,10,5
+2026-03-03,Shift-A,CNC-01,Dimensional OOT,3,1
+2026-03-03,Shift-B,CNC-01,Dimensional OOT,3,2
+2026-03-03,Shift-C,CNC-01,Short Shot,7,4
+2026-03-03,Shift-A,CNC-02,Surface Sink,6,3
+2026-03-03,Shift-B,CNC-02,Tool Chatter,4,2
+2026-03-03,Shift-C,CNC-02,Dimensional OOT,4,1
+2026-03-03,Shift-A,CNC-03,Flash/Burr,7,2
+2026-03-03,Shift-B,CNC-03,Tool Chatter,13,4
+2026-03-03,Shift-C,CNC-03,Surface Sink,8,4
+2026-03-03,Shift-A,CNC-04,Tool Chatter,6,3
+2026-03-03,Shift-B,CNC-04,Short Shot,3,1
+2026-03-03,Shift-C,CNC-04,Short Shot,7,4
+2026-03-04,Shift-A,IMM-01,Dimensional OOT,14,5
+2026-03-04,Shift-B,IMM-01,Tool Chatter,15,5
+2026-03-04,Shift-C,IMM-01,Flash/Burr,2,1
+2026-03-04,Shift-A,IMM-02,Flash/Burr,18,10
+2026-03-04,Shift-B,IMM-02,Dimensional OOT,8,2
+2026-03-04,Shift-C,IMM-02,Tool Chatter,19,11
+2026-03-04,Shift-A,IMM-03,Short Shot,14,6
+2026-03-04,Shift-B,IMM-03,Dimensional OOT,16,7
+2026-03-04,Shift-C,IMM-03,Surface Sink,19,10
+2026-03-04,Shift-A,IMM-04,Surface Sink,8,3
+2026-03-04,Shift-B,IMM-04,Short Shot,15,8
+2026-03-04,Shift-C,IMM-04,Surface Sink,11,7
+2026-03-04,Shift-A,CNC-01,Tool Chatter,5,2
+2026-03-04,Shift-B,CNC-01,Short Shot,6,2
+2026-03-04,Shift-C,CNC-01,Dimensional OOT,5,2
+2026-03-04,Shift-A,CNC-02,Short Shot,2,1
+2026-03-04,Shift-B,CNC-02,Short Shot,2,1
+2026-03-04,Shift-C,CNC-02,Tool Chatter,3,2
+2026-03-04,Shift-A,CNC-03,Tool Chatter,12,6
+2026-03-04,Shift-B,CNC-03,Tool Chatter,11,5
+2026-03-04,Shift-C,CNC-03,Dimensional OOT,9,6
+2026-03-04,Shift-A,CNC-04,Short Shot,7,2
+2026-03-04,Shift-B,CNC-04,Dimensional OOT,5,1
+2026-03-04,Shift-C,CNC-04,Dimensional OOT,9,4
+2026-03-05,Shift-A,IMM-01,Flash/Burr,10,6
+2026-03-05,Shift-B,IMM-01,Tool Chatter,18,7
+2026-03-05,Shift-C,IMM-01,Dimensional OOT,23,13
+2026-03-05,Shift-A,IMM-02,Short Shot,17,7
+2026-03-05,Shift-B,IMM-02,Dimensional OOT,9,5
+2026-03-05,Shift-C,IMM-02,Surface Sink,24,7
+2026-03-05,Shift-A,IMM-03,Flash/Burr,7,3
+2026-03-05,Shift-B,IMM-03,Flash/Burr,10,4
+2026-03-05,Shift-C,IMM-03,Dimensional OOT,23,14
+2026-03-05,Shift-A,IMM-04,Surface Sink,13,8
+2026-03-05,Shift-B,IMM-04,Surface Sink,7,4
+2026-03-05,Shift-C,IMM-04,Short Shot,14,6
+2026-03-05,Shift-A,CNC-01,Short Shot,7,2
+2026-03-05,Shift-B,CNC-01,Flash/Burr,4,2
+2026-03-05,Shift-C,CNC-01,Dimensional OOT,6,2
+2026-03-05,Shift-A,CNC-02,Short Shot,5,3
+2026-03-05,Shift-B,CNC-02,Dimensional OOT,3,1
+2026-03-05,Shift-C,CNC-02,Surface Sink,3,1
+2026-03-05,Shift-A,CNC-03,Tool Chatter,8,3
+2026-03-05,Shift-B,CNC-03,Tool Chatter,10,5
+2026-03-05,Shift-C,CNC-03,Short Shot,7,4
+2026-03-05,Shift-A,CNC-04,Dimensional OOT,7,3
+2026-03-05,Shift-B,CNC-04,Tool Chatter,9,3
+2026-03-05,Shift-C,CNC-04,Short Shot,9,2
+2026-03-06,Shift-A,IMM-01,Surface Sink,18,11
+2026-03-06,Shift-B,IMM-01,Surface Sink,9,4
+2026-03-06,Shift-C,IMM-01,Tool Chatter,14,8
+2026-03-06,Shift-A,IMM-02,Surface Sink,7,3
+2026-03-06,Shift-B,IMM-02,Surface Sink,18,8
+2026-03-06,Shift-C,IMM-02,Surface Sink,14,7
+2026-03-06,Shift-A,IMM-03,Tool Chatter,19,6
+2026-03-06,Shift-B,IMM-03,Tool Chatter,17,11
+2026-03-06,Shift-C,IMM-03,Tool Chatter,23,12
+2026-03-06,Shift-A,IMM-04,Dimensional OOT,7,2
+2026-03-06,Shift-B,IMM-04,Dimensional OOT,13,4
+2026-03-06,Shift-C,IMM-04,Tool Chatter,9,3
+2026-03-06,Shift-A,CNC-01,Flash/Burr,4,2
+2026-03-06,Shift-B,CNC-01,Flash/Burr,6,3
+2026-03-06,Shift-C,CNC-01,Short Shot,4,1
+2026-03-06,Shift-A,CNC-02,Dimensional OOT,4,1
+2026-03-06,Shift-B,CNC-02,Tool Chatter,4,1
+2026-03-06,Shift-C,CNC-02,Short Shot,4,1
+2026-03-06,Shift-A,CNC-03,Short Shot,15,8
+2026-03-06,Shift-B,CNC-03,Dimensional OOT,10,5
+2026-03-06,Shift-C,CNC-03,Short Shot,10,4
+2026-03-06,Shift-A,CNC-04,Flash/Burr,5,3
+2026-03-06,Shift-B,CNC-04,Short Shot,8,3
+2026-03-06,Shift-C,CNC-04,Tool Chatter,7,2
+2026-03-07,Shift-A,IMM-01,Flash/Burr,19,10
+2026-03-07,Shift-B,IMM-01,Short Shot,12,3
+2026-03-07,Shift-C,IMM-01,Dimensional OOT,19,10
+2026-03-07,Shift-A,IMM-02,Dimensional OOT,14,8
+2026-03-07,Shift-B,IMM-02,Surface Sink,8,3
+2026-03-07,Shift-C,IMM-02,Tool Chatter,19,7
+2026-03-07,Shift-A,IMM-03,Surface Sink,26,11
+2026-03-07,Shift-B,IMM-03,Short Shot,14,5
+2026-03-07,Shift-C,IMM-03,Flash/Burr,21,6
+2026-03-07,Shift-A,IMM-04,Tool Chatter,11,5
+2026-03-07,Shift-B,IMM-04,Dimensional OOT,11,6
+2026-03-07,Shift-C,IMM-04,Surface Sink,12,8
+2026-03-07,Shift-A,CNC-01,Flash/Burr,7,2
+2026-03-07,Shift-B,CNC-01,Short Shot,6,2
+2026-03-07,Shift-C,CNC-01,Surface Sink,5,1
+2026-03-07,Shift-A,CNC-02,Short Shot,6,2
+2026-03-07,Shift-B,CNC-02,Flash/Burr,4,3
+2026-03-07,Shift-C,CNC-02,Tool Chatter,5,2
+2026-03-07,Shift-A,CNC-03,Dimensional OOT,9,3
+2026-03-07,Shift-B,CNC-03,Flash/Burr,7,2
+2026-03-07,Shift-C,CNC-03,Short Shot,15,9
+2026-03-07,Shift-A,CNC-04,Short Shot,4,2
+2026-03-07,Shift-B,CNC-04,Flash/Burr,4,2
+2026-03-07,Shift-C,CNC-04,Surface Sink,8,3
+2026-03-08,Shift-A,IMM-01,Dimensional OOT,4,2
+2026-03-08,Shift-B,IMM-01,Short Shot,13,7
+2026-03-08,Shift-C,IMM-01,Short Shot,12,6
+2026-03-08,Shift-A,IMM-02,Short Shot,17,10
+2026-03-08,Shift-B,IMM-02,Dimensional OOT,13,6
+2026-03-08,Shift-C,IMM-02,Dimensional OOT,19,6
+2026-03-08,Shift-A,IMM-03,Flash/Burr,17,8
+2026-03-08,Shift-B,IMM-03,Surface Sink,10,3
+2026-03-08,Shift-C,IMM-03,Tool Chatter,30,9
+2026-03-08,Shift-A,IMM-04,Dimensional OOT,13,4
+2026-03-08,Shift-B,IMM-04,Tool Chatter,13,5
+2026-03-08,Shift-C,IMM-04,Short Shot,15,9
+2026-03-08,Shift-A,CNC-01,Dimensional OOT,5,1
+2026-03-08,Shift-B,CNC-01,Dimensional OOT,4,2
+2026-03-08,Shift-C,CNC-01,Tool Chatter,6,3
+2026-03-08,Shift-A,CNC-02,Dimensional OOT,2,1
+2026-03-08,Shift-B,CNC-02,Tool Chatter,4,1
+2026-03-08,Shift-C,CNC-02,Surface Sink,6,3
+2026-03-08,Shift-A,CNC-03,Flash/Burr,8,5
+2026-03-08,Shift-B,CNC-03,Flash/Burr,10,5
+2026-03-08,Shift-C,CNC-03,Tool Chatter,11,3
+2026-03-08,Shift-A,CNC-04,Dimensional OOT,4,2
+2026-03-08,Shift-B,CNC-04,Flash/Burr,7,3
+2026-03-08,Shift-C,CNC-04,Tool Chatter,5,2
+2026-03-09,Shift-A,IMM-01,Short Shot,12,7
+2026-03-09,Shift-B,IMM-01,Dimensional OOT,5,2
+2026-03-09,Shift-C,IMM-01,Surface Sink,21,6
+2026-03-09,Shift-A,IMM-02,Surface Sink,15,6
+2026-03-09,Shift-B,IMM-02,Surface Sink,16,9
+2026-03-09,Shift-C,IMM-02,Dimensional OOT,19,9
+2026-03-09,Shift-A,IMM-03,Tool Chatter,18,5
+2026-03-09,Shift-B,IMM-03,Short Shot,15,7
+2026-03-09,Shift-C,IMM-03,Flash/Burr,18,6
+2026-03-09,Shift-A,IMM-04,Short Shot,7,3
+2026-03-09,Shift-B,IMM-04,Flash/Burr,12,8
+2026-03-09,Shift-C,IMM-04,Surface Sink,11,5
+2026-03-09,Shift-A,CNC-01,Short Shot,5,3
+2026-03-09,Shift-B,CNC-01,Tool Chatter,5,2
+2026-03-09,Shift-C,CNC-01,Dimensional OOT,5,3
+2026-03-09,Shift-A,CNC-02,Dimensional OOT,4,3
+2026-03-09,Shift-B,CNC-02,Tool Chatter,2,1
+2026-03-09,Shift-C,CNC-02,Dimensional OOT,4,2
+2026-03-09,Shift-A,CNC-03,Surface Sink,9,4
+2026-03-09,Shift-B,CNC-03,Short Shot,10,3
+2026-03-09,Shift-C,CNC-03,Short Shot,6,2
+2026-03-09,Shift-A,CNC-04,Tool Chatter,8,2
+2026-03-09,Shift-B,CNC-04,Surface Sink,8,4
+2026-03-09,Shift-C,CNC-04,Surface Sink,8,5
+2026-03-10,Shift-A,IMM-01,Dimensional OOT,23,6
+2026-03-10,Shift-B,IMM-01,Tool Chatter,19,10
+2026-03-10,Shift-C,IMM-01,Tool Chatter,17,7
+2026-03-10,Shift-A,IMM-02,Short Shot,17,8
+2026-03-10,Shift-B,IMM-02,Flash/Burr,21,10
+2026-03-10,Shift-C,IMM-02,Short Shot,16,8
+2026-03-10,Shift-A,IMM-03,Flash/Burr,23,8
+2026-03-10,Shift-B,IMM-03,Short Shot,8,5
+2026-03-10,Shift-C,IMM-03,Tool Chatter,13,5
+2026-03-10,Shift-A,IMM-04,Flash/Burr,10,3
+2026-03-10,Shift-B,IMM-04,Short Shot,10,3
+2026-03-10,Shift-C,IMM-04,Surface Sink,11,6
+2026-03-10,Shift-A,CNC-01,Short Shot,4,1
+2026-03-10,Shift-B,CNC-01,Flash/Burr,3,1
+2026-03-10,Shift-C,CNC-01,Flash/Burr,5,2
+2026-03-10,Shift-A,CNC-02,Dimensional OOT,4,2
+2026-03-10,Shift-B,CNC-02,Dimensional OOT,4,2
+2026-03-10,Shift-C,CNC-02,Tool Chatter,6,4
+2026-03-10,Shift-A,CNC-03,Surface Sink,8,5
+2026-03-10,Shift-B,CNC-03,Dimensional OOT,9,4
+2026-03-10,Shift-C,CNC-03,Short Shot,10,5
+2026-03-10,Shift-A,CNC-04,Dimensional OOT,7,3
+2026-03-10,Shift-B,CNC-04,Short Shot,7,4
+2026-03-10,Shift-C,CNC-04,Short Shot,3,1
+2026-03-11,Shift-A,IMM-01,Tool Chatter,15,10
+2026-03-11,Shift-B,IMM-01,Short Shot,19,11
+2026-03-11,Shift-C,IMM-01,Tool Chatter,26,11
+2026-03-11,Shift-A,IMM-02,Dimensional OOT,9,4
+2026-03-11,Shift-B,IMM-02,Flash/Burr,9,5
+2026-03-11,Shift-C,IMM-02,Dimensional OOT,16,8
+2026-03-11,Shift-A,IMM-03,Tool Chatter,19,12
+2026-03-11,Shift-B,IMM-03,Surface Sink,28,10
+2026-03-11,Shift-C,IMM-03,Short Shot,7,4
+2026-03-11,Shift-A,IMM-04,Tool Chatter,10,4
+2026-03-11,Shift-B,IMM-04,Dimensional OOT,10,5
+2026-03-11,Shift-C,IMM-04,Surface Sink,12,6
+2026-03-11,Shift-A,CNC-01,Short Shot,3,1
+2026-03-11,Shift-B,CNC-01,Flash/Burr,8,4
+2026-03-11,Shift-C,CNC-01,Flash/Burr,4,2
+2026-03-11,Shift-A,CNC-02,Flash/Burr,5,3
+2026-03-11,Shift-B,CNC-02,Dimensional OOT,4,3
+2026-03-11,Shift-C,CNC-02,Flash/Burr,5,2
+2026-03-11,Shift-A,CNC-03,Tool Chatter,10,5
+2026-03-11,Shift-B,CNC-03,Flash/Burr,12,6
+2026-03-11,Shift-C,CNC-03,Dimensional OOT,17,5
+2026-03-11,Shift-A,CNC-04,Dimensional OOT,5,2
+2026-03-11,Shift-B,CNC-04,Surface Sink,3,1
+2026-03-11,Shift-C,CNC-04,Dimensional OOT,3,1
+2026-03-12,Shift-A,IMM-01,Surface Sink,17,11
+2026-03-12,Shift-B,IMM-01,Short Shot,13,4
+2026-03-12,Shift-C,IMM-01,Flash/Burr,15,5
+2026-03-12,Shift-A,IMM-02,Surface Sink,18,8
+2026-03-12,Shift-B,IMM-02,Surface Sink,14,8
+2026-03-12,Shift-C,IMM-02,Tool Chatter,13,4
+2026-03-12,Shift-A,IMM-03,Dimensional OOT,24,13
+2026-03-12,Shift-B,IMM-03,Tool Chatter,19,6
+2026-03-12,Shift-C,IMM-03,Short Shot,15,6
+2026-03-12,Shift-A,IMM-04,Tool Chatter,11,4
+2026-03-12,Shift-B,IMM-04,Dimensional OOT,10,4
+2026-03-12,Shift-C,IMM-04,Tool Chatter,13,8
+2026-03-12,Shift-A,CNC-01,Dimensional OOT,4,2
+2026-03-12,Shift-B,CNC-01,Short Shot,6,4
+2026-03-12,Shift-C,CNC-01,Dimensional OOT,7,3
+2026-03-12,Shift-A,CNC-02,Dimensional OOT,4,2
+2026-03-12,Shift-B,CNC-02,Dimensional OOT,5,2
+2026-03-12,Shift-C,CNC-02,Surface Sink,7,2
+2026-03-12,Shift-A,CNC-03,Flash/Burr,11,6
+2026-03-12,Shift-B,CNC-03,Surface Sink,11,3
+2026-03-12,Shift-C,CNC-03,Tool Chatter,7,4
+2026-03-12,Shift-A,CNC-04,Dimensional OOT,5,3
+2026-03-12,Shift-B,CNC-04,Surface Sink,5,2
+2026-03-12,Shift-C,CNC-04,Surface Sink,7,4
+2026-03-13,Shift-A,IMM-01,Surface Sink,10,5
+2026-03-13,Shift-B,IMM-01,Short Shot,20,9
+2026-03-13,Shift-C,IMM-01,Dimensional OOT,19,6
+2026-03-13,Shift-A,IMM-02,Tool Chatter,16,8
+2026-03-13,Shift-B,IMM-02,Surface Sink,9,6
+2026-03-13,Shift-C,IMM-02,Tool Chatter,18,11
+2026-03-13,Shift-A,IMM-03,Surface Sink,20,8
+2026-03-13,Shift-B,IMM-03,Surface Sink,21,7
+2026-03-13,Shift-C,IMM-03,Flash/Burr,9,4
+2026-03-13,Shift-A,IMM-04,Surface Sink,12,6
+2026-03-13,Shift-B,IMM-04,Tool Chatter,6,3
+2026-03-13,Shift-C,IMM-04,Tool Chatter,11,5
+2026-03-13,Shift-A,CNC-01,Dimensional OOT,4,2
+2026-03-13,Shift-B,CNC-01,Tool Chatter,7,3
+2026-03-13,Shift-C,CNC-01,Short Shot,5,3
+2026-03-13,Shift-A,CNC-02,Dimensional OOT,2,1
+2026-03-13,Shift-B,CNC-02,Short Shot,3,1
+2026-03-13,Shift-C,CNC-02,Surface Sink,4,2
+2026-03-13,Shift-A,CNC-03,Dimensional OOT,14,6
+2026-03-13,Shift-B,CNC-03,Flash/Burr,13,7
+2026-03-13,Shift-C,CNC-03,Short Shot,15,6
+2026-03-13,Shift-A,CNC-04,Dimensional OOT,4,2
+2026-03-13,Shift-B,CNC-04,Short Shot,5,2
+2026-03-13,Shift-C,CNC-04,Short Shot,10,4
+2026-03-14,Shift-A,IMM-01,Short Shot,13,7
+2026-03-14,Shift-B,IMM-01,Tool Chatter,16,8
+2026-03-14,Shift-C,IMM-01,Short Shot,19,10
+2026-03-14,Shift-A,IMM-02,Short Shot,13,3
+2026-03-14,Shift-B,IMM-02,Dimensional OOT,19,7
+2026-03-14,Shift-C,IMM-02,Surface Sink,17,6
+2026-03-14,Shift-A,IMM-03,Surface Sink,17,8
+2026-03-14,Shift-B,IMM-03,Short Shot,25,10
+2026-03-14,Shift-C,IMM-03,Tool Chatter,16,8
+2026-03-14,Shift-A,IMM-04,Short Shot,5,1
+2026-03-14,Shift-B,IMM-04,Dimensional OOT,12,6
+2026-03-14,Shift-C,IMM-04,Flash/Burr,16,6
+2026-03-14,Shift-A,CNC-01,Surface Sink,4,2
+2026-03-14,Shift-B,CNC-01,Dimensional OOT,4,2
+2026-03-14,Shift-C,CNC-01,Surface Sink,6,3
+2026-03-14,Shift-A,CNC-02,Surface Sink,1,0
+2026-03-14,Shift-B,CNC-02,Dimensional OOT,4,1
+2026-03-14,Shift-C,CNC-02,Short Shot,4,2
+2026-03-14,Shift-A,CNC-03,Short Shot,14,8
+2026-03-14,Shift-B,CNC-03,Flash/Burr,13,5
+2026-03-14,Shift-C,CNC-03,Flash/Burr,15,5
+2026-03-14,Shift-A,CNC-04,Surface Sink,4,2
+2026-03-14,Shift-B,CNC-04,Tool Chatter,6,2
+2026-03-14,Shift-C,CNC-04,Flash/Burr,7,2
+2026-03-15,Shift-A,IMM-01,Dimensional OOT,11,7
+2026-03-15,Shift-B,IMM-01,Flash/Burr,13,4
+2026-03-15,Shift-C,IMM-01,Tool Chatter,16,7
+2026-03-15,Shift-A,IMM-02,Short Shot,9,4
+2026-03-15,Shift-B,IMM-02,Surface Sink,24,10
+2026-03-15,Shift-C,IMM-02,Short Shot,16,5
+2026-03-15,Shift-A,IMM-03,Short Shot,17,11
+2026-03-15,Shift-B,IMM-03,Tool Chatter,22,8
+2026-03-15,Shift-C,IMM-03,Surface Sink,17,7
+2026-03-15,Shift-A,IMM-04,Dimensional OOT,7,4
+2026-03-15,Shift-B,IMM-04,Flash/Burr,15,9
+2026-03-15,Shift-C,IMM-04,Flash/Burr,14,4
+2026-03-15,Shift-A,CNC-01,Flash/Burr,4,2
+2026-03-15,Shift-B,CNC-01,Surface Sink,4,2
+2026-03-15,Shift-C,CNC-01,Tool Chatter,1,1
+2026-03-15,Shift-A,CNC-02,Flash/Burr,5,1
+2026-03-15,Shift-B,CNC-02,Surface Sink,5,2
+2026-03-15,Shift-C,CNC-02,Tool Chatter,5,2
+2026-03-15,Shift-A,CNC-03,Surface Sink,11,6
+2026-03-15,Shift-B,CNC-03,Flash/Burr,15,6
+2026-03-15,Shift-C,CNC-03,Flash/Burr,13,8
+2026-03-15,Shift-A,CNC-04,Dimensional OOT,5,3
+2026-03-15,Shift-B,CNC-04,Surface Sink,6,4
+2026-03-15,Shift-C,CNC-04,Surface Sink,7,4
+2026-03-16,Shift-A,IMM-01,Dimensional OOT,18,5
+2026-03-16,Shift-B,IMM-01,Flash/Burr,14,7
+2026-03-16,Shift-C,IMM-01,Tool Chatter,12,7
+2026-03-16,Shift-A,IMM-02,Tool Chatter,12,7
+2026-03-16,Shift-B,IMM-02,Surface Sink,17,7
+2026-03-16,Shift-C,IMM-02,Surface Sink,16,5
+2026-03-16,Shift-A,IMM-03,Surface Sink,30,13
+2026-03-16,Shift-B,IMM-03,Short Shot,6,3
+2026-03-16,Shift-C,IMM-03,Surface Sink,16,4
+2026-03-16,Shift-A,IMM-04,Short Shot,7,3
+2026-03-16,Shift-B,IMM-04,Tool Chatter,11,7
+2026-03-16,Shift-C,IMM-04,Dimensional OOT,11,6
+2026-03-16,Shift-A,CNC-01,Surface Sink,5,2
+2026-03-16,Shift-B,CNC-01,Dimensional OOT,4,1
+2026-03-16,Shift-C,CNC-01,Short Shot,7,3
+2026-03-16,Shift-A,CNC-02,Dimensional OOT,6,2
+2026-03-16,Shift-B,CNC-02,Dimensional OOT,4,2
+2026-03-16,Shift-C,CNC-02,Flash/Burr,5,3
+2026-03-16,Shift-A,CNC-03,Surface Sink,8,2
+2026-03-16,Shift-B,CNC-03,Short Shot,12,6
+2026-03-16,Shift-C,CNC-03,Dimensional OOT,15,5
+2026-03-16,Shift-A,CNC-04,Flash/Burr,4,2
+2026-03-16,Shift-B,CNC-04,Tool Chatter,8,3
+2026-03-16,Shift-C,CNC-04,Dimensional OOT,8,5
+2026-03-17,Shift-A,IMM-01,Tool Chatter,21,12
+2026-03-17,Shift-B,IMM-01,Surface Sink,11,4
+2026-03-17,Shift-C,IMM-01,Tool Chatter,11,6
+2026-03-17,Shift-A,IMM-02,Dimensional OOT,16,6
+2026-03-17,Shift-B,IMM-02,Dimensional OOT,13,5
+2026-03-17,Shift-C,IMM-02,Short Shot,24,12
+2026-03-17,Shift-A,IMM-03,Surface Sink,25,7
+2026-03-17,Shift-B,IMM-03,Tool Chatter,26,17
+2026-03-17,Shift-C,IMM-03,Tool Chatter,19,11
+2026-03-17,Shift-A,IMM-04,Flash/Burr,6,4
+2026-03-17,Shift-B,IMM-04,Dimensional OOT,12,7
+2026-03-17,Shift-C,IMM-04,Flash/Burr,9,3
+2026-03-17,Shift-A,CNC-01,Flash/Burr,4,1
+2026-03-17,Shift-B,CNC-01,Short Shot,4,2
+2026-03-17,Shift-C,CNC-01,Flash/Burr,5,3
+2026-03-17,Shift-A,CNC-02,Flash/Burr,3,1
+2026-03-17,Shift-B,CNC-02,Dimensional OOT,5,3
+2026-03-17,Shift-C,CNC-02,Surface Sink,2,1
+2026-03-17,Shift-A,CNC-03,Short Shot,8,4
+2026-03-17,Shift-B,CNC-03,Tool Chatter,5,3
+2026-03-17,Shift-C,CNC-03,Surface Sink,7,4
+2026-03-17,Shift-A,CNC-04,Dimensional OOT,3,2
+2026-03-17,Shift-B,CNC-04,Flash/Burr,5,2
+2026-03-17,Shift-C,CNC-04,Flash/Burr,7,4
+2026-03-18,Shift-A,IMM-01,Flash/Burr,16,6
+2026-03-18,Shift-B,IMM-01,Dimensional OOT,13,7
+2026-03-18,Shift-C,IMM-01,Tool Chatter,17,6
+2026-03-18,Shift-A,IMM-02,Surface Sink,23,12
+2026-03-18,Shift-B,IMM-02,Surface Sink,17,5
+2026-03-18,Shift-C,IMM-02,Flash/Burr,11,6
+2026-03-18,Shift-A,IMM-03,Tool Chatter,13,4
+2026-03-18,Shift-B,IMM-03,Short Shot,11,6
+2026-03-18,Shift-C,IMM-03,Surface Sink,20,6
+2026-03-18,Shift-A,IMM-04,Surface Sink,3,1
+2026-03-18,Shift-B,IMM-04,Surface Sink,12,8
+2026-03-18,Shift-C,IMM-04,Surface Sink,10,4
+2026-03-18,Shift-A,CNC-01,Short Shot,6,3
+2026-03-18,Shift-B,CNC-01,Surface Sink,3,2
+2026-03-18,Shift-C,CNC-01,Tool Chatter,4,2
+2026-03-18,Shift-A,CNC-02,Tool Chatter,4,2
+2026-03-18,Shift-B,CNC-02,Dimensional OOT,4,2
+2026-03-18,Shift-C,CNC-02,Flash/Burr,4,1
+2026-03-18,Shift-A,CNC-03,Dimensional OOT,13,6
+2026-03-18,Shift-B,CNC-03,Surface Sink,7,2
+2026-03-18,Shift-C,CNC-03,Surface Sink,14,8
+2026-03-18,Shift-A,CNC-04,Surface Sink,7,4
+2026-03-18,Shift-B,CNC-04,Tool Chatter,4,1
+2026-03-18,Shift-C,CNC-04,Tool Chatter,7,4
+2026-03-19,Shift-A,IMM-01,Short Shot,22,8
+2026-03-19,Shift-B,IMM-01,Short Shot,19,5
+2026-03-19,Shift-C,IMM-01,Dimensional OOT,18,7
+2026-03-19,Shift-A,IMM-02,Short Shot,10,5
+2026-03-19,Shift-B,IMM-02,Tool Chatter,31,16
+2026-03-19,Shift-C,IMM-02,Dimensional OOT,15,8
+2026-03-19,Shift-A,IMM-03,Flash/Burr,15,5
+2026-03-19,Shift-B,IMM-03,Short Shot,9,3
+2026-03-19,Shift-C,IMM-03,Tool Chatter,17,9
+2026-03-19,Shift-A,IMM-04,Dimensional OOT,13,4
+2026-03-19,Shift-B,IMM-04,Tool Chatter,12,3
+2026-03-19,Shift-C,IMM-04,Surface Sink,6,3
+2026-03-19,Shift-A,CNC-01,Tool Chatter,2,1
+2026-03-19,Shift-B,CNC-01,Tool Chatter,3,1
+2026-03-19,Shift-C,CNC-01,Surface Sink,6,3
+2026-03-19,Shift-A,CNC-02,Tool Chatter,5,2
+2026-03-19,Shift-B,CNC-02,Flash/Burr,4,2
+2026-03-19,Shift-C,CNC-02,Flash/Burr,5,1
+2026-03-19,Shift-A,CNC-03,Surface Sink,14,7
+2026-03-19,Shift-B,CNC-03,Flash/Burr,6,4
+2026-03-19,Shift-C,CNC-03,Short Shot,10,3
+2026-03-19,Shift-A,CNC-04,Short Shot,4,2
+2026-03-19,Shift-B,CNC-04,Surface Sink,6,4
+2026-03-19,Shift-C,CNC-04,Short Shot,5,2
+2026-03-20,Shift-A,IMM-01,Surface Sink,12,8
+2026-03-20,Shift-B,IMM-01,Dimensional OOT,23,6
+2026-03-20,Shift-C,IMM-01,Dimensional OOT,15,4
+2026-03-20,Shift-A,IMM-02,Dimensional OOT,14,6
+2026-03-20,Shift-B,IMM-02,Dimensional OOT,8,4
+2026-03-20,Shift-C,IMM-02,Flash/Burr,14,7
+2026-03-20,Shift-A,IMM-03,Tool Chatter,13,7
+2026-03-20,Shift-B,IMM-03,Tool Chatter,19,12
+2026-03-20,Shift-C,IMM-03,Dimensional OOT,16,9
+2026-03-20,Shift-A,IMM-04,Short Shot,6,3
+2026-03-20,Shift-B,IMM-04,Dimensional OOT,6,3
+2026-03-20,Shift-C,IMM-04,Dimensional OOT,10,5
+2026-03-20,Shift-A,CNC-01,Tool Chatter,2,1
+2026-03-20,Shift-B,CNC-01,Flash/Burr,5,3
+2026-03-20,Shift-C,CNC-01,Surface Sink,6,2
+2026-03-20,Shift-A,CNC-02,Dimensional OOT,4,2
+2026-03-20,Shift-B,CNC-02,Flash/Burr,4,3
+2026-03-20,Shift-C,CNC-02,Surface Sink,3,1
+2026-03-20,Shift-A,CNC-03,Flash/Burr,9,4
+2026-03-20,Shift-B,CNC-03,Tool Chatter,7,3
+2026-03-20,Shift-C,CNC-03,Flash/Burr,8,3
+2026-03-20,Shift-A,CNC-04,Short Shot,6,2
+2026-03-20,Shift-B,CNC-04,Tool Chatter,7,3
+2026-03-20,Shift-C,CNC-04,Tool Chatter,9,2
+2026-03-21,Shift-A,IMM-01,Tool Chatter,7,2
+2026-03-21,Shift-B,IMM-01,Tool Chatter,20,6
+2026-03-21,Shift-C,IMM-01,Short Shot,18,7
+2026-03-21,Shift-A,IMM-02,Short Shot,11,7
+2026-03-21,Shift-B,IMM-02,Surface Sink,20,8
+2026-03-21,Shift-C,IMM-02,Flash/Burr,24,14
+2026-03-21,Shift-A,IMM-03,Short Shot,15,9
+2026-03-21,Shift-B,IMM-03,Short Shot,15,8
+2026-03-21,Shift-C,IMM-03,Flash/Burr,18,11
+2026-03-21,Shift-A,IMM-04,Short Shot,8,4
+2026-03-21,Shift-B,IMM-04,Flash/Burr,14,7
+2026-03-21,Shift-C,IMM-04,Tool Chatter,13,7
+2026-03-21,Shift-A,CNC-01,Surface Sink,4,2
+2026-03-21,Shift-B,CNC-01,Flash/Burr,5,2
+2026-03-21,Shift-C,CNC-01,Flash/Burr,5,2
+2026-03-21,Shift-A,CNC-02,Flash/Burr,2,1
+2026-03-21,Shift-B,CNC-02,Dimensional OOT,4,2
+2026-03-21,Shift-C,CNC-02,Flash/Burr,5,3
+2026-03-21,Shift-A,CNC-03,Dimensional OOT,9,4
+2026-03-21,Shift-B,CNC-03,Tool Chatter,5,2
+2026-03-21,Shift-C,CNC-03,Dimensional OOT,10,3
+2026-03-21,Shift-A,CNC-04,Tool Chatter,7,4
+2026-03-21,Shift-B,CNC-04,Short Shot,6,2
+2026-03-21,Shift-C,CNC-04,Tool Chatter,5,3
+2026-03-22,Shift-A,IMM-01,Tool Chatter,13,5
+2026-03-22,Shift-B,IMM-01,Dimensional OOT,17,8
+2026-03-22,Shift-C,IMM-01,Dimensional OOT,13,4
+2026-03-22,Shift-A,IMM-02,Dimensional OOT,15,8
+2026-03-22,Shift-B,IMM-02,Tool Chatter,20,9
+2026-03-22,Shift-C,IMM-02,Short Shot,12,7
+2026-03-22,Shift-A,IMM-03,Tool Chatter,15,5
+2026-03-22,Shift-B,IMM-03,Flash/Burr,21,7
+2026-03-22,Shift-C,IMM-03,Surface Sink,14,5
+2026-03-22,Shift-A,IMM-04,Tool Chatter,8,4
+2026-03-22,Shift-B,IMM-04,Dimensional OOT,14,4
+2026-03-22,Shift-C,IMM-04,Tool Chatter,9,4
+2026-03-22,Shift-A,CNC-01,Dimensional OOT,3,2
+2026-03-22,Shift-B,CNC-01,Short Shot,3,2
+2026-03-22,Shift-C,CNC-01,Surface Sink,9,3
+2026-03-22,Shift-A,CNC-02,Short Shot,4,2
+2026-03-22,Shift-B,CNC-02,Short Shot,6,2
+2026-03-22,Shift-C,CNC-02,Flash/Burr,6,2
+2026-03-22,Shift-A,CNC-03,Dimensional OOT,11,4
+2026-03-22,Shift-B,CNC-03,Tool Chatter,11,4
+2026-03-22,Shift-C,CNC-03,Surface Sink,9,3
+2026-03-22,Shift-A,CNC-04,Surface Sink,6,2
+2026-03-22,Shift-B,CNC-04,Flash/Burr,4,1
+2026-03-22,Shift-C,CNC-04,Flash/Burr,4,2
+2026-03-23,Shift-A,IMM-01,Short Shot,13,4
+2026-03-23,Shift-B,IMM-01,Surface Sink,12,4
+2026-03-23,Shift-C,IMM-01,Tool Chatter,13,7
+2026-03-23,Shift-A,IMM-02,Short Shot,11,3
+2026-03-23,Shift-B,IMM-02,Flash/Burr,12,7
+2026-03-23,Shift-C,IMM-02,Short Shot,16,7
+2026-03-23,Shift-A,IMM-03,Surface Sink,32,14
+2026-03-23,Shift-B,IMM-03,Tool Chatter,19,6
+2026-03-23,Shift-C,IMM-03,Short Shot,20,7
+2026-03-23,Shift-A,IMM-04,Tool Chatter,5,3
+2026-03-23,Shift-B,IMM-04,Dimensional OOT,13,8
+2026-03-23,Shift-C,IMM-04,Short Shot,16,9
+2026-03-23,Shift-A,CNC-01,Flash/Burr,4,1
+2026-03-23,Shift-B,CNC-01,Tool Chatter,5,2
+2026-03-23,Shift-C,CNC-01,Dimensional OOT,6,2
+2026-03-23,Shift-A,CNC-02,Dimensional OOT,4,2
+2026-03-23,Shift-B,CNC-02,Flash/Burr,3,1
+2026-03-23,Shift-C,CNC-02,Surface Sink,3,2
+2026-03-23,Shift-A,CNC-03,Surface Sink,5,3
+2026-03-23,Shift-B,CNC-03,Short Shot,11,6
+2026-03-23,Shift-C,CNC-03,Flash/Burr,7,2
+2026-03-23,Shift-A,CNC-04,Short Shot,4,3
+2026-03-23,Shift-B,CNC-04,Dimensional OOT,5,1
+2026-03-23,Shift-C,CNC-04,Short Shot,5,2
+2026-03-24,Shift-A,IMM-01,Short Shot,17,6
+2026-03-24,Shift-B,IMM-01,Dimensional OOT,15,6
+2026-03-24,Shift-C,IMM-01,Dimensional OOT,20,12
+2026-03-24,Shift-A,IMM-02,Tool Chatter,18,9
+2026-03-24,Shift-B,IMM-02,Surface Sink,16,4
+2026-03-24,Shift-C,IMM-02,Flash/Burr,14,9
+2026-03-24,Shift-A,IMM-03,Short Shot,12,3
+2026-03-24,Shift-B,IMM-03,Short Shot,26,10
+2026-03-24,Shift-C,IMM-03,Dimensional OOT,19,12
+2026-03-24,Shift-A,IMM-04,Flash/Burr,14,7
+2026-03-24,Shift-B,IMM-04,Dimensional OOT,10,4
+2026-03-24,Shift-C,IMM-04,Flash/Burr,19,7
+2026-03-24,Shift-A,CNC-01,Surface Sink,5,3
+2026-03-24,Shift-B,CNC-01,Tool Chatter,3,1
+2026-03-24,Shift-C,CNC-01,Surface Sink,7,4
+2026-03-24,Shift-A,CNC-02,Short Shot,3,1
+2026-03-24,Shift-B,CNC-02,Short Shot,6,3
+2026-03-24,Shift-C,CNC-02,Short Shot,5,2
+2026-03-24,Shift-A,CNC-03,Surface Sink,10,6
+2026-03-24,Shift-B,CNC-03,Surface Sink,11,7
+2026-03-24,Shift-C,CNC-03,Short Shot,13,7
+2026-03-24,Shift-A,CNC-04,Dimensional OOT,4,1
+2026-03-24,Shift-B,CNC-04,Surface Sink,7,4
+2026-03-24,Shift-C,CNC-04,Flash/Burr,5,3
+2026-03-25,Shift-A,IMM-01,Flash/Burr,16,10
+2026-03-25,Shift-B,IMM-01,Short Shot,11,6
+2026-03-25,Shift-C,IMM-01,Dimensional OOT,25,10
+2026-03-25,Shift-A,IMM-02,Dimensional OOT,21,12
+2026-03-25,Shift-B,IMM-02,Flash/Burr,11,7
+2026-03-25,Shift-C,IMM-02,Flash/Burr,17,7
+2026-03-25,Shift-A,IMM-03,Surface Sink,21,6
+2026-03-25,Shift-B,IMM-03,Flash/Burr,23,11
+2026-03-25,Shift-C,IMM-03,Flash/Burr,20,8
+2026-03-25,Shift-A,IMM-04,Surface Sink,12,7
+2026-03-25,Shift-B,IMM-04,Short Shot,10,4
+2026-03-25,Shift-C,IMM-04,Surface Sink,19,12
+2026-03-25,Shift-A,CNC-01,Surface Sink,1,1
+2026-03-25,Shift-B,CNC-01,Dimensional OOT,5,3
+2026-03-25,Shift-C,CNC-01,Short Shot,5,2
+2026-03-25,Shift-A,CNC-02,Tool Chatter,4,2
+2026-03-25,Shift-B,CNC-02,Tool Chatter,8,2
+2026-03-25,Shift-C,CNC-02,Dimensional OOT,6,3
+2026-03-25,Shift-A,CNC-03,Short Shot,8,5
+2026-03-25,Shift-B,CNC-03,Surface Sink,8,2
+2026-03-25,Shift-C,CNC-03,Dimensional OOT,11,7
+2026-03-25,Shift-A,CNC-04,Flash/Burr,4,2
+2026-03-25,Shift-B,CNC-04,Surface Sink,4,1
+2026-03-25,Shift-C,CNC-04,Flash/Burr,5,2
+2026-03-26,Shift-A,IMM-01,Flash/Burr,7,4
+2026-03-26,Shift-B,IMM-01,Short Shot,20,7
+2026-03-26,Shift-C,IMM-01,Surface Sink,12,3
+2026-03-26,Shift-A,IMM-02,Short Shot,13,5
+2026-03-26,Shift-B,IMM-02,Dimensional OOT,17,10
+2026-03-26,Shift-C,IMM-02,Short Shot,27,16
+2026-03-26,Shift-A,IMM-03,Dimensional OOT,15,4
+2026-03-26,Shift-B,IMM-03,Surface Sink,13,5
+2026-03-26,Shift-C,IMM-03,Short Shot,29,15
+2026-03-26,Shift-A,IMM-04,Tool Chatter,10,4
+2026-03-26,Shift-B,IMM-04,Short Shot,7,4
+2026-03-26,Shift-C,IMM-04,Surface Sink,16,8
+2026-03-26,Shift-A,CNC-01,Short Shot,3,1
+2026-03-26,Shift-B,CNC-01,Short Shot,5,3
+2026-03-26,Shift-C,CNC-01,Surface Sink,5,1
+2026-03-26,Shift-A,CNC-02,Surface Sink,6,2
+2026-03-26,Shift-B,CNC-02,Short Shot,4,3
+2026-03-26,Shift-C,CNC-02,Tool Chatter,5,2
+2026-03-26,Shift-A,CNC-03,Tool Chatter,9,2
+2026-03-26,Shift-B,CNC-03,Short Shot,11,5
+2026-03-26,Shift-C,CNC-03,Tool Chatter,14,8
+2026-03-26,Shift-A,CNC-04,Dimensional OOT,6,2
+2026-03-26,Shift-B,CNC-04,Short Shot,3,2
+2026-03-26,Shift-C,CNC-04,Short Shot,6,4
+2026-03-27,Shift-A,IMM-01,Short Shot,17,10
+2026-03-27,Shift-B,IMM-01,Surface Sink,16,6
+2026-03-27,Shift-C,IMM-01,Flash/Burr,23,6
+2026-03-27,Shift-A,IMM-02,Flash/Burr,14,7
+2026-03-27,Shift-B,IMM-02,Tool Chatter,9,4
+2026-03-27,Shift-C,IMM-02,Short Shot,16,10
+2026-03-27,Shift-A,IMM-03,Short Shot,24,11
+2026-03-27,Shift-B,IMM-03,Surface Sink,17,11
+2026-03-27,Shift-C,IMM-03,Short Shot,20,5
+2026-03-27,Shift-A,IMM-04,Surface Sink,15,6
+2026-03-27,Shift-B,IMM-04,Tool Chatter,13,7
+2026-03-27,Shift-C,IMM-04,Flash/Burr,15,4
+2026-03-27,Shift-A,CNC-01,Dimensional OOT,5,3
+2026-03-27,Shift-B,CNC-01,Short Shot,4,2
+2026-03-27,Shift-C,CNC-01,Dimensional OOT,4,1
+2026-03-27,Shift-A,CNC-02,Short Shot,2,1
+2026-03-27,Shift-B,CNC-02,Dimensional OOT,5,2
+2026-03-27,Shift-C,CNC-02,Flash/Burr,3,2
+2026-03-27,Shift-A,CNC-03,Flash/Burr,6,3
+2026-03-27,Shift-B,CNC-03,Tool Chatter,8,2
+2026-03-27,Shift-C,CNC-03,Surface Sink,8,4
+2026-03-27,Shift-A,CNC-04,Dimensional OOT,4,1
+2026-03-27,Shift-B,CNC-04,Surface Sink,4,2
+2026-03-27,Shift-C,CNC-04,Dimensional OOT,8,5
+2026-03-28,Shift-A,IMM-01,Short Shot,15,8
+2026-03-28,Shift-B,IMM-01,Flash/Burr,11,3
+2026-03-28,Shift-C,IMM-01,Flash/Burr,28,9
+2026-03-28,Shift-A,IMM-02,Flash/Burr,13,8
+2026-03-28,Shift-B,IMM-02,Tool Chatter,13,8
+2026-03-28,Shift-C,IMM-02,Flash/Burr,14,8
+2026-03-28,Shift-A,IMM-03,Surface Sink,26,12
+2026-03-28,Shift-B,IMM-03,Short Shot,24,15
+2026-03-28,Shift-C,IMM-03,Dimensional OOT,23,13
+2026-03-28,Shift-A,IMM-04,Short Shot,8,3
+2026-03-28,Shift-B,IMM-04,Short Shot,8,2
+2026-03-28,Shift-C,IMM-04,Flash/Burr,11,6
+2026-03-28,Shift-A,CNC-01,Flash/Burr,4,2
+2026-03-28,Shift-B,CNC-01,Flash/Burr,2,1
+2026-03-28,Shift-C,CNC-01,Flash/Burr,5,2
+2026-03-28,Shift-A,CNC-02,Dimensional OOT,3,1
+2026-03-28,Shift-B,CNC-02,Surface Sink,5,2
+2026-03-28,Shift-C,CNC-02,Dimensional OOT,3,1
+2026-03-28,Shift-A,CNC-03,Short Shot,12,5
+2026-03-28,Shift-B,CNC-03,Surface Sink,10,5
+2026-03-28,Shift-C,CNC-03,Surface Sink,15,7
+2026-03-28,Shift-A,CNC-04,Flash/Burr,6,2
+2026-03-28,Shift-B,CNC-04,Dimensional OOT,7,4
+2026-03-28,Shift-C,CNC-04,Tool Chatter,4,1
+2026-03-29,Shift-A,IMM-01,Surface Sink,15,7
+2026-03-29,Shift-B,IMM-01,Flash/Burr,8,2
+2026-03-29,Shift-C,IMM-01,Short Shot,13,8
+2026-03-29,Shift-A,IMM-02,Surface Sink,17,10
+2026-03-29,Shift-B,IMM-02,Tool Chatter,12,5
+2026-03-29,Shift-C,IMM-02,Tool Chatter,14,4
+2026-03-29,Shift-A,IMM-03,Surface Sink,15,8
+2026-03-29,Shift-B,IMM-03,Dimensional OOT,28,10
+2026-03-29,Shift-C,IMM-03,Short Shot,27,16
+2026-03-29,Shift-A,IMM-04,Tool Chatter,10,4
+2026-03-29,Shift-B,IMM-04,Flash/Burr,18,9
+2026-03-29,Shift-C,IMM-04,Tool Chatter,16,7
+2026-03-29,Shift-A,CNC-01,Dimensional OOT,1,0
+2026-03-29,Shift-B,CNC-01,Dimensional OOT,4,2
+2026-03-29,Shift-C,CNC-01,Short Shot,4,2
+2026-03-29,Shift-A,CNC-02,Surface Sink,3,1
+2026-03-29,Shift-B,CNC-02,Short Shot,4,2
+2026-03-29,Shift-C,CNC-02,Surface Sink,4,2
+2026-03-29,Shift-A,CNC-03,Tool Chatter,15,10
+2026-03-29,Shift-B,CNC-03,Dimensional OOT,7,2
+2026-03-29,Shift-C,CNC-03,Flash/Burr,11,4
+2026-03-29,Shift-A,CNC-04,Short Shot,7,4
+2026-03-29,Shift-B,CNC-04,Flash/Burr,4,1
+2026-03-29,Shift-C,CNC-04,Surface Sink,7,2
+2025-10-18,Shift-A,IMM-01,Flash/Burr,-8,2
+2026-02-05,Shift-B,CNC-99,Tool Chatter,12,4

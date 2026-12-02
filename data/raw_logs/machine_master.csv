@@ -1,0 +1,9 @@
+machine_id,machine_name,line_type,ideal_cycle_sec,rated_kw,fixed_overhead_inr_hr,std_crew_size
+IMM-01,Ferromatik 250T Press,Injection Moulding,28.0,42.0,920.0,2
+IMM-02,Engel 350T Press,Injection Moulding,34.0,56.0,1180.0,2
+IMM-03,Toshiba 450T Press,Injection Moulding,42.0,74.0,1450.0,3
+IMM-04,Haitian 650T Press,Injection Moulding,54.0,98.0,1850.0,3
+CNC-01,Haas VF-3 VMC,CNC Machining,75.0,24.0,1050.0,1
+CNC-02,DMG Mori 5-Axis VMC,CNC Machining,95.0,31.0,1620.0,1
+CNC-03,Mazak CNC Turning Ctr,CNC Machining,48.0,21.0,880.0,1
+CNC-04,Makino Wire EDM,CNC Machining,110.0,18.0,1340.0,1
