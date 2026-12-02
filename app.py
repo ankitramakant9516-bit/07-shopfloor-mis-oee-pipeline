@@ -82,7 +82,7 @@ with tab1:
         height=430,
     )
     fig_trend.add_hline(y=85, line_dash="dash", line_color="#1E8449", annotation_text="World-Class 85%")
-    col1.plotly_chart(fig_trend, use_container_width=True)
+    col1.plotly_chart(fig_trend, width="stretch")
 
     lb_filt = leaderboard[leaderboard["machine_id"].isin(selected_machines)].sort_values("oee")
     fig_lb = px.bar(
@@ -97,9 +97,9 @@ with tab1:
         height=430,
     )
     fig_lb.add_vline(x=85, line_dash="dash", line_color="#1E8449")
-    col2.plotly_chart(fig_lb, use_container_width=True)
+    col2.plotly_chart(fig_lb, width="stretch")
 
-    st.dataframe(leaderboard[leaderboard["machine_id"].isin(selected_machines)], use_container_width=True, hide_index=True)
+    st.dataframe(leaderboard[leaderboard["machine_id"].isin(selected_machines)], width="stretch", hide_index=True)
 
 with tab2:
     col_a, col_b = st.columns([1.3, 1])
@@ -125,7 +125,7 @@ with tab2:
         legend=dict(orientation="h", y=-0.25),
         height=430,
     )
-    col_a.plotly_chart(fig_p, use_container_width=True)
+    col_a.plotly_chart(fig_p, width="stretch")
 
     fig_sh = px.bar(
         shifts,
@@ -135,7 +135,7 @@ with tab2:
         title="Shift-Wise OEE Decomposition (Day vs. Evening vs. Night)",
         height=430,
     )
-    col_b.plotly_chart(fig_sh, use_container_width=True)
+    col_b.plotly_chart(fig_sh, width="stretch")
 
 with tab3:
     fig_ovr = go.Figure()
@@ -166,8 +166,8 @@ with tab3:
         yaxis2=dict(title="INR / Good Unit", overlaying="y", side="right"),
         height=440,
     )
-    st.plotly_chart(fig_ovr, use_container_width=True)
-    st.dataframe(monthly_ovr, use_container_width=True, hide_index=True)
+    st.plotly_chart(fig_ovr, width="stretch")
+    st.dataframe(monthly_ovr, width="stretch", hide_index=True)
 
 with tab4:
     anom_filt = anomalies[
@@ -176,4 +176,4 @@ with tab4:
         & (anomalies["shift_date"] <= date_range[1])
     ]
     st.subheader(f"Flagged Operational Anomalies ({len(anom_filt)} Machine-Days)")
-    st.dataframe(anom_filt, use_container_width=True, hide_index=True)
+    st.dataframe(anom_filt, width="stretch", hide_index=True)
